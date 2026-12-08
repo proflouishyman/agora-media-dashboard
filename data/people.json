@@ -106,6 +106,112 @@
     ]
   },
   {
+    "id": "no-tracked-person",
+    "name": "(no tracked person)",
+    "kind": "unmatched",
+    "tracked": false,
+    "title": "",
+    "profile_url": null,
+    "photo_url": null,
+    "categories": [],
+    "is_ces": false,
+    "mentions_total": 398,
+    "mentions_in_digest": 0,
+    "reach_proxy": 1374,
+    "first_mention_date": "2026-11-16",
+    "last_mention_date": "2026-12-08",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "unknown": 398
+    },
+    "top_sources": [
+      {
+        "source": "Youtube",
+        "count": 86
+      },
+      {
+        "source": "Springer",
+        "count": 22
+      },
+      {
+        "source": "EUROPE SAYS",
+        "count": 10
+      },
+      {
+        "source": "Substack",
+        "count": 8
+      },
+      {
+        "source": "LinkedIn",
+        "count": 7
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 64,
+        "reach": 194
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 140,
+        "reach": 721
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 169,
+        "reach": 359
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 25,
+        "reach": 100
+      }
+    ]
+  },
+  {
     "id": "snf-agora-institute",
     "name": "SNF Agora Institute",
     "kind": "org",
@@ -223,16 +329,16 @@
       "Continuing Faculty + Fellows"
     ],
     "is_ces": false,
-    "mentions_total": 122,
-    "mentions_in_digest": 58,
-    "reach_proxy": 1270,
+    "mentions_total": 144,
+    "mentions_in_digest": 63,
+    "reach_proxy": 1295,
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-11-20",
+    "last_mention_date": "2026-12-07",
     "sentiment": {
       "positive": 14,
-      "neutral": 18,
-      "negative": 8,
-      "unknown": 82
+      "neutral": 19,
+      "negative": 9,
+      "unknown": 102
     },
     "top_sources": [
       {
@@ -241,19 +347,19 @@
       },
       {
         "source": "Substack",
-        "count": 14
+        "count": 17
       },
       {
         "source": "Youtube",
-        "count": 7
+        "count": 11
+      },
+      {
+        "source": "Gazeta Wyborcza",
+        "count": 8
       },
       {
         "source": "YouTube",
         "count": 6
-      },
-      {
-        "source": "Gazeta Wyborcza",
-        "count": 5
       }
     ],
     "weekly": [
@@ -299,23 +405,23 @@
       },
       {
         "week_start": "2026-11-16",
-        "count": 8,
-        "reach": 8
+        "count": 10,
+        "reach": 10
       },
       {
         "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
+        "count": 9,
+        "reach": 12
       },
       {
         "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
+        "count": 9,
+        "reach": 9
       },
       {
         "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
+        "count": 2,
+        "reach": 2
       }
     ]
   },
@@ -437,16 +543,16 @@
       "Core Faculty"
     ],
     "is_ces": false,
-    "mentions_total": 78,
-    "mentions_in_digest": 20,
-    "reach_proxy": 421,
+    "mentions_total": 82,
+    "mentions_in_digest": 22,
+    "reach_proxy": 425,
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-11-19",
+    "last_mention_date": "2026-12-04",
     "sentiment": {
       "positive": 13,
-      "neutral": 7,
+      "neutral": 8,
       "negative": 0,
-      "unknown": 58
+      "unknown": 61
     },
     "top_sources": [
       {
@@ -459,7 +565,7 @@
       },
       {
         "source": "LinkedIn",
-        "count": 2
+        "count": 3
       },
       {
         "source": "Substack",
@@ -513,8 +619,8 @@
       },
       {
         "week_start": "2026-11-16",
-        "count": 43,
-        "reach": 43
+        "count": 45,
+        "reach": 45
       },
       {
         "week_start": "2026-11-23",
@@ -523,8 +629,8 @@
       },
       {
         "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
+        "count": 2,
+        "reach": 2
       },
       {
         "week_start": "2026-12-07",
@@ -636,6 +742,114 @@
         "week_start": "2026-12-07",
         "count": 0,
         "reach": 0
+      }
+    ]
+  },
+  {
+    "id": "henry-farrell",
+    "name": "Henry Farrell",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "SNF Agora Institute Professor of International Affairs at SAIS",
+    "profile_url": "https://snfagora.jhu.edu/directory/henry-farrell/",
+    "photo_url": null,
+    "categories": [
+      "Core Faculty"
+    ],
+    "is_ces": true,
+    "mentions_total": 72,
+    "mentions_in_digest": 50,
+    "reach_proxy": 118,
+    "first_mention_date": "2026-07-04",
+    "last_mention_date": "2026-12-07",
+    "sentiment": {
+      "positive": 5,
+      "neutral": 17,
+      "negative": 1,
+      "unknown": 49
+    },
+    "top_sources": [
+      {
+        "source": "Youtube",
+        "count": 11
+      },
+      {
+        "source": "The New York Times",
+        "count": 6
+      },
+      {
+        "source": "Twitter",
+        "count": 5
+      },
+      {
+        "source": "Substack",
+        "count": 3
+      },
+      {
+        "source": "Bloomberg",
+        "count": 2
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 4,
+        "reach": 15
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 2,
+        "reach": 4
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 4,
+        "reach": 14
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 2,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 2,
+        "reach": 4
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 2,
+        "reach": 3
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 2,
+        "reach": 3
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 2,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 5,
+        "reach": 5
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 8,
+        "reach": 8
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 3,
+        "reach": 3
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 1,
+        "reach": 1
       }
     ]
   },
@@ -852,114 +1066,6 @@
     ]
   },
   {
-    "id": "henry-farrell",
-    "name": "Henry Farrell",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "SNF Agora Institute Professor of International Affairs at SAIS",
-    "profile_url": "https://snfagora.jhu.edu/directory/henry-farrell/",
-    "photo_url": null,
-    "categories": [
-      "Core Faculty"
-    ],
-    "is_ces": true,
-    "mentions_total": 57,
-    "mentions_in_digest": 42,
-    "reach_proxy": 103,
-    "first_mention_date": "2026-07-04",
-    "last_mention_date": "2026-11-18",
-    "sentiment": {
-      "positive": 5,
-      "neutral": 14,
-      "negative": 1,
-      "unknown": 37
-    },
-    "top_sources": [
-      {
-        "source": "The New York Times",
-        "count": 6
-      },
-      {
-        "source": "Youtube",
-        "count": 6
-      },
-      {
-        "source": "Twitter",
-        "count": 5
-      },
-      {
-        "source": "Substack",
-        "count": 3
-      },
-      {
-        "source": "Folha de S.Paulo",
-        "count": 2
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 4,
-        "reach": 15
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 2,
-        "reach": 4
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 4,
-        "reach": 14
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 2,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 2,
-        "reach": 4
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 2,
-        "reach": 3
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 2,
-        "reach": 3
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 2,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 2,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
     "id": "yascha-mounk",
     "name": "Yascha Mounk",
     "kind": "faculty",
@@ -971,16 +1077,16 @@
       "Continuing Faculty + Fellows"
     ],
     "is_ces": false,
-    "mentions_total": 56,
-    "mentions_in_digest": 23,
-    "reach_proxy": 247,
+    "mentions_total": 58,
+    "mentions_in_digest": 25,
+    "reach_proxy": 249,
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-11-11",
+    "last_mention_date": "2026-11-24",
     "sentiment": {
       "positive": 2,
-      "neutral": 17,
+      "neutral": 18,
       "negative": 2,
-      "unknown": 35
+      "unknown": 36
     },
     "top_sources": [
       {
@@ -1047,13 +1153,13 @@
       },
       {
         "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       },
       {
         "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       },
       {
         "week_start": "2026-11-30",
@@ -1064,6 +1170,114 @@
         "week_start": "2026-12-07",
         "count": 0,
         "reach": 0
+      }
+    ]
+  },
+  {
+    "id": "yuen-yuen-ang",
+    "name": "Yuen Yuen Ang",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Alfred Chandler Chair Professor of Political Economy",
+    "profile_url": "https://snfagora.jhu.edu/directory/yuen-yuen-ang/",
+    "photo_url": "images/people/yuen-yuen-ang.jpg",
+    "categories": [
+      "Core Faculty"
+    ],
+    "is_ces": true,
+    "mentions_total": 53,
+    "mentions_in_digest": 35,
+    "reach_proxy": 102,
+    "first_mention_date": "2026-07-04",
+    "last_mention_date": "2026-12-07",
+    "sentiment": {
+      "positive": 6,
+      "neutral": 11,
+      "negative": 0,
+      "unknown": 36
+    },
+    "top_sources": [
+      {
+        "source": "Twitter",
+        "count": 6
+      },
+      {
+        "source": "YouTube",
+        "count": 3
+      },
+      {
+        "source": "Head Topics",
+        "count": 2
+      },
+      {
+        "source": "Question Chine",
+        "count": 2
+      },
+      {
+        "source": "Revista Fórum",
+        "count": 2
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 2,
+        "reach": 3
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 2,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 5,
+        "reach": 22
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 2,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 8,
+        "reach": 15
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 3,
+        "reach": 5
       }
     ]
   },
@@ -1079,25 +1293,25 @@
       "Core Faculty"
     ],
     "is_ces": false,
-    "mentions_total": 50,
-    "mentions_in_digest": 35,
-    "reach_proxy": 99,
+    "mentions_total": 52,
+    "mentions_in_digest": 37,
+    "reach_proxy": 102,
     "first_mention_date": "2026-07-08",
-    "last_mention_date": "2026-11-16",
+    "last_mention_date": "2026-12-05",
     "sentiment": {
-      "positive": 9,
+      "positive": 10,
       "neutral": 12,
       "negative": 1,
-      "unknown": 28
+      "unknown": 29
     },
     "top_sources": [
       {
-        "source": "Twitter",
+        "source": "Substack",
         "count": 6
       },
       {
-        "source": "Substack",
-        "count": 5
+        "source": "Twitter",
+        "count": 6
       },
       {
         "source": "LinkedIn",
@@ -1155,8 +1369,8 @@
       },
       {
         "week_start": "2026-11-16",
-        "count": 1,
-        "reach": 1
+        "count": 2,
+        "reach": 3
       },
       {
         "week_start": "2026-11-23",
@@ -1165,8 +1379,8 @@
       },
       {
         "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       },
       {
         "week_start": "2026-12-07",
@@ -1187,14 +1401,14 @@
       "Affiliated Faculty"
     ],
     "is_ces": false,
-    "mentions_total": 49,
-    "mentions_in_digest": 15,
-    "reach_proxy": 78,
+    "mentions_total": 50,
+    "mentions_in_digest": 16,
+    "reach_proxy": 79,
     "first_mention_date": "2026-07-03",
     "last_mention_date": "2026-12-08",
     "sentiment": {
       "positive": 6,
-      "neutral": 13,
+      "neutral": 14,
       "negative": 1,
       "unknown": 29
     },
@@ -1278,222 +1492,8 @@
       },
       {
         "week_start": "2026-12-07",
-        "count": 3,
-        "reach": 3
-      }
-    ]
-  },
-  {
-    "id": "no-tracked-person",
-    "name": "(no tracked person)",
-    "kind": "unmatched",
-    "tracked": false,
-    "title": "",
-    "profile_url": null,
-    "photo_url": null,
-    "categories": [],
-    "is_ces": false,
-    "mentions_total": 47,
-    "mentions_in_digest": 0,
-    "reach_proxy": 200,
-    "first_mention_date": "2026-11-16",
-    "last_mention_date": "2026-12-08",
-    "sentiment": {
-      "positive": 0,
-      "neutral": 0,
-      "negative": 0,
-      "unknown": 47
-    },
-    "top_sources": [
-      {
-        "source": "EUROPE SAYS",
-        "count": 4
-      },
-      {
-        "source": "Youtube",
-        "count": 3
-      },
-      {
-        "source": "MSN Brasil",
-        "count": 2
-      },
-      {
-        "source": "Women We Admire",
-        "count": 2
-      },
-      {
-        "source": "A Tarde",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 30,
-        "reach": 156
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 17,
-        "reach": 44
-      }
-    ]
-  },
-  {
-    "id": "yuen-yuen-ang",
-    "name": "Yuen Yuen Ang",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Alfred Chandler Chair Professor of Political Economy",
-    "profile_url": "https://snfagora.jhu.edu/directory/yuen-yuen-ang/",
-    "photo_url": "images/people/yuen-yuen-ang.jpg",
-    "categories": [
-      "Core Faculty"
-    ],
-    "is_ces": true,
-    "mentions_total": 42,
-    "mentions_in_digest": 32,
-    "reach_proxy": 83,
-    "first_mention_date": "2026-07-04",
-    "last_mention_date": "2026-12-07",
-    "sentiment": {
-      "positive": 6,
-      "neutral": 10,
-      "negative": 0,
-      "unknown": 26
-    },
-    "top_sources": [
-      {
-        "source": "Twitter",
-        "count": 6
-      },
-      {
-        "source": "YouTube",
-        "count": 3
-      },
-      {
-        "source": "Head Topics",
-        "count": 2
-      },
-      {
-        "source": "Revista Fórum",
-        "count": 2
-      },
-      {
-        "source": "Asia Times",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 2,
-        "reach": 3
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 2,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 5,
-        "reach": 22
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 2,
-        "reach": 3
+        "count": 4,
+        "reach": 4
       }
     ]
   },
@@ -1721,14 +1721,14 @@
       "Continuing Faculty + Fellows"
     ],
     "is_ces": false,
-    "mentions_total": 33,
-    "mentions_in_digest": 24,
-    "reach_proxy": 2962,
+    "mentions_total": 34,
+    "mentions_in_digest": 25,
+    "reach_proxy": 2964,
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-11-18",
+    "last_mention_date": "2026-11-20",
     "sentiment": {
       "positive": 8,
-      "neutral": 9,
+      "neutral": 10,
       "negative": 0,
       "unknown": 16
     },
@@ -1797,8 +1797,8 @@
       },
       {
         "week_start": "2026-11-16",
-        "count": 2,
-        "reach": 2
+        "count": 3,
+        "reach": 4
       },
       {
         "week_start": "2026-11-23",
@@ -2041,14 +2041,14 @@
       "Core Faculty"
     ],
     "is_ces": true,
-    "mentions_total": 29,
-    "mentions_in_digest": 16,
-    "reach_proxy": 47,
+    "mentions_total": 30,
+    "mentions_in_digest": 17,
+    "reach_proxy": 48,
     "first_mention_date": "2026-07-10",
-    "last_mention_date": "2026-11-18",
+    "last_mention_date": "2026-11-20",
     "sentiment": {
       "positive": 6,
-      "neutral": 12,
+      "neutral": 13,
       "negative": 0,
       "unknown": 11
     },
@@ -2059,7 +2059,7 @@
       },
       {
         "source": "LinkedIn",
-        "count": 3
+        "count": 4
       },
       {
         "source": "Youtube",
@@ -2117,8 +2117,8 @@
       },
       {
         "week_start": "2026-11-16",
-        "count": 2,
-        "reach": 2
+        "count": 3,
+        "reach": 3
       },
       {
         "week_start": "2026-11-23",
@@ -2244,6 +2244,222 @@
     ]
   },
   {
+    "id": "peter-pomerantsev",
+    "name": "Peter Pomerantsev",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "SNF Agora Senior Fellow",
+    "profile_url": "https://snfagora.jhu.edu/directory/peter-pomerantsev/",
+    "photo_url": "images/people/peter-pomerantsev.jpg",
+    "categories": [
+      "Continuing Faculty + Fellows"
+    ],
+    "is_ces": false,
+    "mentions_total": 25,
+    "mentions_in_digest": 13,
+    "reach_proxy": 45,
+    "first_mention_date": "2026-08-12",
+    "last_mention_date": "2026-12-08",
+    "sentiment": {
+      "positive": 4,
+      "neutral": 1,
+      "negative": 0,
+      "unknown": 20
+    },
+    "top_sources": [
+      {
+        "source": "Twitter",
+        "count": 9
+      },
+      {
+        "source": "Youtube",
+        "count": 2
+      },
+      {
+        "source": "ARCHYDE",
+        "count": 1
+      },
+      {
+        "source": "Adevarul.ro",
+        "count": 1
+      },
+      {
+        "source": "Alles over boeken en schrijvers",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 3,
+        "reach": 4
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 3,
+        "reach": 3
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 2,
+        "reach": 5
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 2,
+        "reach": 2
+      }
+    ]
+  },
+  {
+    "id": "ruth-braunstein",
+    "name": "Ruth Braunstein",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "SNF Agora Institute Professor of Sociology",
+    "profile_url": "https://snfagora.jhu.edu/directory/ruth-braunstein/",
+    "photo_url": null,
+    "categories": [
+      "Core Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 24,
+    "mentions_in_digest": 21,
+    "reach_proxy": 43,
+    "first_mention_date": "2026-07-04",
+    "last_mention_date": "2026-12-07",
+    "sentiment": {
+      "positive": 9,
+      "neutral": 7,
+      "negative": 0,
+      "unknown": 8
+    },
+    "top_sources": [
+      {
+        "source": "LinkedIn",
+        "count": 4
+      },
+      {
+        "source": "Baltimore Fishbowl",
+        "count": 3
+      },
+      {
+        "source": "The Johns Hopkins News-Letter",
+        "count": 2
+      },
+      {
+        "source": "Twitter",
+        "count": 2
+      },
+      {
+        "source": "Bluesky",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 4,
+        "reach": 6
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 5,
+        "reach": 5
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 1,
+        "reach": 1
+      }
+    ]
+  },
+  {
     "id": "namesake-noise-match-johns-hopkins-higher-education",
     "name": "Namesake/noise match: Johns Hopkins, Higher Education",
     "kind": "unmatched",
@@ -2350,173 +2566,63 @@
     ]
   },
   {
-    "id": "peter-pomerantsev",
-    "name": "Peter Pomerantsev",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "SNF Agora Senior Fellow",
-    "profile_url": "https://snfagora.jhu.edu/directory/peter-pomerantsev/",
-    "photo_url": "images/people/peter-pomerantsev.jpg",
-    "categories": [
-      "Continuing Faculty + Fellows"
-    ],
-    "is_ces": false,
-    "mentions_total": 23,
-    "mentions_in_digest": 12,
-    "reach_proxy": 43,
-    "first_mention_date": "2026-08-12",
-    "last_mention_date": "2026-12-08",
-    "sentiment": {
-      "positive": 4,
-      "neutral": 0,
-      "negative": 0,
-      "unknown": 19
-    },
-    "top_sources": [
-      {
-        "source": "Twitter",
-        "count": 9
-      },
-      {
-        "source": "Youtube",
-        "count": 2
-      },
-      {
-        "source": "ARCHYDE",
-        "count": 1
-      },
-      {
-        "source": "Adevarul.ro",
-        "count": 1
-      },
-      {
-        "source": "Alles over boeken en schrijvers",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 3,
-        "reach": 4
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 3,
-        "reach": 3
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 2,
-        "reach": 5
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 1,
-        "reach": 1
-      }
-    ]
-  },
-  {
-    "id": "ruth-braunstein",
-    "name": "Ruth Braunstein",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "SNF Agora Institute Professor of Sociology",
-    "profile_url": "https://snfagora.jhu.edu/directory/ruth-braunstein/",
+    "id": "eliot-cohen",
+    "name": "Eliot Cohen",
+    "kind": "unmatched",
+    "tracked": false,
+    "title": "",
+    "profile_url": null,
     "photo_url": null,
-    "categories": [
-      "Core Faculty"
-    ],
+    "categories": [],
     "is_ces": false,
-    "mentions_total": 22,
-    "mentions_in_digest": 19,
-    "reach_proxy": 41,
-    "first_mention_date": "2026-07-04",
-    "last_mention_date": "2026-11-10",
+    "mentions_total": 20,
+    "mentions_in_digest": 13,
+    "reach_proxy": 22,
+    "first_mention_date": "2026-08-01",
+    "last_mention_date": "2026-11-28",
     "sentiment": {
-      "positive": 8,
-      "neutral": 6,
+      "positive": 5,
+      "neutral": 4,
       "negative": 0,
-      "unknown": 8
+      "unknown": 11
     },
     "top_sources": [
       {
-        "source": "LinkedIn",
+        "source": "Le Monde",
         "count": 4
       },
       {
-        "source": "Baltimore Fishbowl",
-        "count": 2
+        "source": "Substack",
+        "count": 3
       },
       {
-        "source": "The Johns Hopkins News-Letter",
-        "count": 2
+        "source": "Youtube",
+        "count": 3
       },
       {
-        "source": "Twitter",
-        "count": 2
+        "source": "Bambaram di Padida",
+        "count": 1
       },
       {
-        "source": "Bluesky",
+        "source": "Civitas Institute",
         "count": 1
       }
     ],
     "weekly": [
       {
         "week_start": "2026-09-21",
-        "count": 4,
-        "reach": 6
+        "count": 0,
+        "reach": 0
       },
       {
         "week_start": "2026-09-28",
-        "count": 5,
-        "reach": 5
+        "count": 0,
+        "reach": 0
       },
       {
         "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       },
       {
         "week_start": "2026-10-12",
@@ -2525,13 +2631,13 @@
       },
       {
         "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       },
       {
         "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       },
       {
         "week_start": "2026-11-02",
@@ -2545,13 +2651,13 @@
       },
       {
         "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
+        "count": 5,
+        "reach": 6
       },
       {
         "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
+        "count": 5,
+        "reach": 5
       },
       {
         "week_start": "2026-11-30",
@@ -2888,6 +2994,114 @@
     ]
   },
   {
+    "id": "leah-wright",
+    "name": "Leah Wright",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "SNF Agora Institute Associate Professor of History",
+    "profile_url": "https://snfagora.jhu.edu/directory/leah-wright/",
+    "photo_url": "images/people/leah-wright.jpg",
+    "categories": [
+      "Core Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 15,
+    "mentions_in_digest": 8,
+    "reach_proxy": 27,
+    "first_mention_date": "2026-07-17",
+    "last_mention_date": "2026-12-02",
+    "sentiment": {
+      "positive": 2,
+      "neutral": 2,
+      "negative": 0,
+      "unknown": 11
+    },
+    "top_sources": [
+      {
+        "source": "The New York Times",
+        "count": 3
+      },
+      {
+        "source": "Twitter",
+        "count": 3
+      },
+      {
+        "source": "Youtube",
+        "count": 3
+      },
+      {
+        "source": "Bluesky",
+        "count": 2
+      },
+      {
+        "source": "AsAm News",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 3,
+        "reach": 9
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 2,
+        "reach": 3
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 4,
+        "reach": 4
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      }
+    ]
+  },
+  {
     "id": "martha-s-jones",
     "name": "Martha S. Jones",
     "kind": "faculty",
@@ -2996,45 +3210,47 @@
     ]
   },
   {
-    "id": "eliot-cohen",
-    "name": "Eliot Cohen",
-    "kind": "unmatched",
-    "tracked": false,
-    "title": "",
-    "profile_url": null,
+    "id": "jeremy-wallace",
+    "name": "Jeremy Wallace",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Professor of China Studies at Johns Hopkins School of Advanced International Studies (SAIS)",
+    "profile_url": "https://snfagora.jhu.edu/directory/jeremy-wallace/",
     "photo_url": null,
-    "categories": [],
+    "categories": [
+      "Affiliated Faculty"
+    ],
     "is_ces": false,
     "mentions_total": 14,
-    "mentions_in_digest": 8,
-    "reach_proxy": 16,
-    "first_mention_date": "2026-08-01",
-    "last_mention_date": "2026-11-20",
+    "mentions_in_digest": 7,
+    "reach_proxy": 28,
+    "first_mention_date": "2026-08-14",
+    "last_mention_date": "2026-11-23",
     "sentiment": {
-      "positive": 4,
-      "neutral": 0,
+      "positive": 1,
+      "neutral": 4,
       "negative": 0,
-      "unknown": 10
+      "unknown": 9
     },
     "top_sources": [
       {
-        "source": "Substack",
-        "count": 3
+        "source": "Youtube",
+        "count": 5
       },
       {
-        "source": "Youtube",
+        "source": "Dissent Magazine",
         "count": 2
       },
       {
-        "source": "Bambaram di Padida",
-        "count": 1
+        "source": "The New Republic",
+        "count": 2
       },
       {
-        "source": "Civitas Institute",
-        "count": 1
+        "source": "Twitter",
+        "count": 2
       },
       {
-        "source": "Civitas Outlook",
+        "source": "Carbon Brief",
         "count": 1
       }
     ],
@@ -3051,8 +3267,8 @@
       },
       {
         "week_start": "2026-10-05",
-        "count": 1,
-        "reach": 1
+        "count": 0,
+        "reach": 0
       },
       {
         "week_start": "2026-10-12",
@@ -3061,18 +3277,18 @@
       },
       {
         "week_start": "2026-10-19",
-        "count": 1,
-        "reach": 1
+        "count": 0,
+        "reach": 0
       },
       {
         "week_start": "2026-10-26",
         "count": 1,
-        "reach": 1
+        "reach": 2
       },
       {
         "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       },
       {
         "week_start": "2026-11-09",
@@ -3081,13 +3297,13 @@
       },
       {
         "week_start": "2026-11-16",
-        "count": 4,
-        "reach": 5
+        "count": 5,
+        "reach": 13
       },
       {
         "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       },
       {
         "week_start": "2026-11-30",
@@ -3299,6 +3515,222 @@
         "week_start": "2026-11-30",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      }
+    ]
+  },
+  {
+    "id": "emily-white",
+    "name": "Emily White",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "SNF Agora Fellow, Impact Concerts & Data",
+    "profile_url": "https://snfagora.jhu.edu/directory/emily-white/",
+    "photo_url": "images/people/emily-white.jpeg",
+    "categories": [
+      "Continuing Faculty + Fellows"
+    ],
+    "is_ces": false,
+    "mentions_total": 13,
+    "mentions_in_digest": 3,
+    "reach_proxy": 13,
+    "first_mention_date": "2026-07-17",
+    "last_mention_date": "2026-12-05",
+    "sentiment": {
+      "positive": 2,
+      "neutral": 0,
+      "negative": 0,
+      "unknown": 11
+    },
+    "top_sources": [
+      {
+        "source": "WAND-TV",
+        "count": 7
+      },
+      {
+        "source": "The Berkshire Edge",
+        "count": 2
+      },
+      {
+        "source": "LinkedIn",
+        "count": 1
+      },
+      {
+        "source": "Substack (Friday Power Lunch)",
+        "count": 1
+      },
+      {
+        "source": "Youtube",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 2,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      }
+    ]
+  },
+  {
+    "id": "andre-nogueira",
+    "name": "André Nogueira",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Assistant Professor, Johns Hopkins School of Nursing",
+    "profile_url": "https://snfagora.jhu.edu/directory/andre-nogueira/",
+    "photo_url": null,
+    "categories": [
+      "Affiliated Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 12,
+    "mentions_in_digest": 0,
+    "reach_proxy": 14,
+    "first_mention_date": "2026-07-02",
+    "last_mention_date": "2026-12-06",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "unknown": 11
+    },
+    "top_sources": [
+      {
+        "source": "G1",
+        "count": 3
+      },
+      {
+        "source": "Acritica",
+        "count": 1
+      },
+      {
+        "source": "Agência GBC",
+        "count": 1
+      },
+      {
+        "source": "Brasil em Folhas",
+        "count": 1
+      },
+      {
+        "source": "Diário de Coimbra",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 2,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 2,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 6,
+        "reach": 9
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 1,
+        "reach": 1
       },
       {
         "week_start": "2026-12-07",
@@ -3520,155 +3952,47 @@
     ]
   },
   {
-    "id": "emily-white",
-    "name": "Emily White",
+    "id": "eugene-scott",
+    "name": "Eugene Scott",
     "kind": "faculty",
     "tracked": true,
-    "title": "SNF Agora Fellow, Impact Concerts & Data",
-    "profile_url": "https://snfagora.jhu.edu/directory/emily-white/",
-    "photo_url": "images/people/emily-white.jpeg",
+    "title": "SNF Agora Visiting Fellow, AY25-26",
+    "profile_url": "https://snfagora.jhu.edu/directory/eugene-scott/",
+    "photo_url": "images/people/eugene-scott.jpg",
     "categories": [
-      "Continuing Faculty + Fellows"
+      "Visiting Fellows"
     ],
     "is_ces": false,
     "mentions_total": 11,
-    "mentions_in_digest": 3,
-    "reach_proxy": 11,
-    "first_mention_date": "2026-07-17",
-    "last_mention_date": "2026-11-16",
-    "sentiment": {
-      "positive": 2,
-      "neutral": 0,
-      "negative": 0,
-      "unknown": 9
-    },
-    "top_sources": [
-      {
-        "source": "WAND-TV",
-        "count": 5
-      },
-      {
-        "source": "The Berkshire Edge",
-        "count": 2
-      },
-      {
-        "source": "LinkedIn",
-        "count": 1
-      },
-      {
-        "source": "Substack (Friday Power Lunch)",
-        "count": 1
-      },
-      {
-        "source": "Youtube",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 2,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "jeremy-wallace",
-    "name": "Jeremy Wallace",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Professor of China Studies at Johns Hopkins School of Advanced International Studies (SAIS)",
-    "profile_url": "https://snfagora.jhu.edu/directory/jeremy-wallace/",
-    "photo_url": null,
-    "categories": [
-      "Affiliated Faculty"
-    ],
-    "is_ces": false,
-    "mentions_total": 11,
-    "mentions_in_digest": 6,
-    "reach_proxy": 25,
-    "first_mention_date": "2026-08-14",
-    "last_mention_date": "2026-11-18",
+    "mentions_in_digest": 9,
+    "reach_proxy": 15,
+    "first_mention_date": "2026-07-13",
+    "last_mention_date": "2026-11-25",
     "sentiment": {
       "positive": 1,
-      "neutral": 3,
+      "neutral": 5,
       "negative": 0,
-      "unknown": 7
+      "unknown": 5
     },
     "top_sources": [
       {
-        "source": "Dissent Magazine",
+        "source": "Hub - Johns Hopkins University",
         "count": 2
       },
       {
-        "source": "The New Republic",
+        "source": "POLITICO",
         "count": 2
       },
       {
-        "source": "Twitter",
+        "source": "The Boston Globe",
         "count": 2
       },
       {
-        "source": "Youtube",
-        "count": 2
+        "source": "Bluesky",
+        "count": 1
       },
       {
-        "source": "Carbon Brief",
+        "source": "EUROPE SAYS",
         "count": 1
       }
     ],
@@ -3700,28 +4024,28 @@
       },
       {
         "week_start": "2026-10-26",
-        "count": 1,
-        "reach": 2
+        "count": 0,
+        "reach": 0
       },
       {
         "week_start": "2026-11-02",
-        "count": 1,
-        "reach": 1
+        "count": 0,
+        "reach": 0
       },
       {
         "week_start": "2026-11-09",
-        "count": 1,
-        "reach": 1
+        "count": 0,
+        "reach": 0
       },
       {
         "week_start": "2026-11-16",
-        "count": 3,
-        "reach": 11
+        "count": 0,
+        "reach": 0
       },
       {
         "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       },
       {
         "week_start": "2026-11-30",
@@ -3921,222 +4245,6 @@
         "week_start": "2026-11-02",
         "count": 0,
         "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "eugene-scott",
-    "name": "Eugene Scott",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "SNF Agora Visiting Fellow, AY25-26",
-    "profile_url": "https://snfagora.jhu.edu/directory/eugene-scott/",
-    "photo_url": "images/people/eugene-scott.jpg",
-    "categories": [
-      "Visiting Fellows"
-    ],
-    "is_ces": false,
-    "mentions_total": 10,
-    "mentions_in_digest": 8,
-    "reach_proxy": 14,
-    "first_mention_date": "2026-07-13",
-    "last_mention_date": "2026-09-17",
-    "sentiment": {
-      "positive": 1,
-      "neutral": 5,
-      "negative": 0,
-      "unknown": 4
-    },
-    "top_sources": [
-      {
-        "source": "Hub - Johns Hopkins University",
-        "count": 2
-      },
-      {
-        "source": "POLITICO",
-        "count": 2
-      },
-      {
-        "source": "The Boston Globe",
-        "count": 2
-      },
-      {
-        "source": "Bluesky",
-        "count": 1
-      },
-      {
-        "source": "Twitter",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "leah-wright",
-    "name": "Leah Wright",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "SNF Agora Institute Associate Professor of History",
-    "profile_url": "https://snfagora.jhu.edu/directory/leah-wright/",
-    "photo_url": "images/people/leah-wright.jpg",
-    "categories": [
-      "Core Faculty"
-    ],
-    "is_ces": false,
-    "mentions_total": 10,
-    "mentions_in_digest": 6,
-    "reach_proxy": 22,
-    "first_mention_date": "2026-07-17",
-    "last_mention_date": "2026-11-02",
-    "sentiment": {
-      "positive": 2,
-      "neutral": 2,
-      "negative": 0,
-      "unknown": 6
-    },
-    "top_sources": [
-      {
-        "source": "The New York Times",
-        "count": 3
-      },
-      {
-        "source": "Twitter",
-        "count": 3
-      },
-      {
-        "source": "Bluesky",
-        "count": 1
-      },
-      {
-        "source": "PJ Media",
-        "count": 1
-      },
-      {
-        "source": "The Emancipator",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 3,
-        "reach": 9
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 2,
-        "reach": 3
       },
       {
         "week_start": "2026-11-09",
@@ -4808,6 +4916,222 @@
     ]
   },
   {
+    "id": "nina-hall",
+    "name": "Nina Hall",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Assistant Professor in International Relations",
+    "profile_url": "https://snfagora.jhu.edu/directory/nina-hall/",
+    "photo_url": null,
+    "categories": [
+      "Affiliated Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 8,
+    "mentions_in_digest": 4,
+    "reach_proxy": 10,
+    "first_mention_date": "2026-08-04",
+    "last_mention_date": "2026-11-27",
+    "sentiment": {
+      "positive": 1,
+      "neutral": 2,
+      "negative": 0,
+      "unknown": 5
+    },
+    "top_sources": [
+      {
+        "source": "Zero",
+        "count": 2
+      },
+      {
+        "source": "Dagens.se",
+        "count": 1
+      },
+      {
+        "source": "MSN Deutschland",
+        "count": 1
+      },
+      {
+        "source": "MSN NZ",
+        "count": 1
+      },
+      {
+        "source": "Radio City Fujiko",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 3,
+        "reach": 5
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      }
+    ]
+  },
+  {
+    "id": "ben-cardin",
+    "name": "Ben Cardin",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Distinguished Senior Fellow",
+    "profile_url": "https://snfagora.jhu.edu/directory/ben-cardin/",
+    "photo_url": "images/people/ben-cardin.jpg",
+    "categories": [
+      "Continuing Faculty + Fellows"
+    ],
+    "is_ces": false,
+    "mentions_total": 7,
+    "mentions_in_digest": 5,
+    "reach_proxy": 10,
+    "first_mention_date": "2026-09-24",
+    "last_mention_date": "2026-11-20",
+    "sentiment": {
+      "positive": 3,
+      "neutral": 2,
+      "negative": 0,
+      "unknown": 2
+    },
+    "top_sources": [
+      {
+        "source": "Youtube",
+        "count": 2
+      },
+      {
+        "source": "Baltimore Fishbowl",
+        "count": 1
+      },
+      {
+        "source": "Bytes Europe",
+        "count": 1
+      },
+      {
+        "source": "N2O Records",
+        "count": 1
+      },
+      {
+        "source": "Surprise Sports",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 2,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 2,
+        "reach": 3
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 1,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 1,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      }
+    ]
+  },
+  {
     "id": "ling-chen",
     "name": "Ling Chen",
     "kind": "faculty",
@@ -5232,114 +5556,6 @@
         "week_start": "2026-12-07",
         "count": 1,
         "reach": 1
-      }
-    ]
-  },
-  {
-    "id": "ben-cardin",
-    "name": "Ben Cardin",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Distinguished Senior Fellow",
-    "profile_url": "https://snfagora.jhu.edu/directory/ben-cardin/",
-    "photo_url": "images/people/ben-cardin.jpg",
-    "categories": [
-      "Continuing Faculty + Fellows"
-    ],
-    "is_ces": false,
-    "mentions_total": 6,
-    "mentions_in_digest": 4,
-    "reach_proxy": 8,
-    "first_mention_date": "2026-09-24",
-    "last_mention_date": "2026-11-09",
-    "sentiment": {
-      "positive": 2,
-      "neutral": 2,
-      "negative": 0,
-      "unknown": 2
-    },
-    "top_sources": [
-      {
-        "source": "Youtube",
-        "count": 2
-      },
-      {
-        "source": "Baltimore Fishbowl",
-        "count": 1
-      },
-      {
-        "source": "N2O Records",
-        "count": 1
-      },
-      {
-        "source": "Surprise Sports",
-        "count": 1
-      },
-      {
-        "source": "The Johns Hopkins News-Letter",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 2,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 2,
-        "reach": 3
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 1,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
       }
     ]
   },
@@ -5974,114 +6190,6 @@
     ]
   },
   {
-    "id": "andre-nogueira",
-    "name": "André Nogueira",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Assistant Professor, Johns Hopkins School of Nursing",
-    "profile_url": "https://snfagora.jhu.edu/directory/andre-nogueira/",
-    "photo_url": null,
-    "categories": [
-      "Affiliated Faculty"
-    ],
-    "is_ces": false,
-    "mentions_total": 5,
-    "mentions_in_digest": 0,
-    "reach_proxy": 4,
-    "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-10-29",
-    "sentiment": {
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "unknown": 4
-    },
-    "top_sources": [
-      {
-        "source": "Diário de Coimbra",
-        "count": 1
-      },
-      {
-        "source": "Roda Viva Jornal",
-        "count": 1
-      },
-      {
-        "source": "Sampi Piracicaba",
-        "count": 1
-      },
-      {
-        "source": "VIAMORENA",
-        "count": 1
-      },
-      {
-        "source": "Vatican News",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 2,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 2,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
     "id": "benjamin-storey",
     "name": "Benjamin Storey",
     "kind": "faculty",
@@ -6393,6 +6501,114 @@
         "week_start": "2026-11-30",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      }
+    ]
+  },
+  {
+    "id": "trevor-brown",
+    "name": "Trevor Brown",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Postdoctoral Fellow",
+    "profile_url": "https://snfagora.jhu.edu/directory/trevor-brown/",
+    "photo_url": null,
+    "categories": [
+      "Postdoctoral + Student Fellows"
+    ],
+    "is_ces": true,
+    "mentions_total": 5,
+    "mentions_in_digest": 1,
+    "reach_proxy": 9,
+    "first_mention_date": "2026-07-08",
+    "last_mention_date": "2026-12-04",
+    "sentiment": {
+      "positive": 1,
+      "neutral": 1,
+      "negative": 0,
+      "unknown": 3
+    },
+    "top_sources": [
+      {
+        "source": "Athleisure Mag",
+        "count": 1
+      },
+      {
+        "source": "Awards Radar",
+        "count": 1
+      },
+      {
+        "source": "Oregon News",
+        "count": 1
+      },
+      {
+        "source": "Red Lake Nation News",
+        "count": 1
+      },
+      {
+        "source": "Variety Australia",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 1,
+        "reach": 1
       },
       {
         "week_start": "2026-12-07",
@@ -6910,106 +7126,6 @@
     ]
   },
   {
-    "id": "nina-hall",
-    "name": "Nina Hall",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Assistant Professor in International Relations",
-    "profile_url": "https://snfagora.jhu.edu/directory/nina-hall/",
-    "photo_url": null,
-    "categories": [
-      "Affiliated Faculty"
-    ],
-    "is_ces": false,
-    "mentions_total": 4,
-    "mentions_in_digest": 3,
-    "reach_proxy": 4,
-    "first_mention_date": "2026-08-04",
-    "last_mention_date": "2026-10-06",
-    "sentiment": {
-      "positive": 1,
-      "neutral": 1,
-      "negative": 0,
-      "unknown": 2
-    },
-    "top_sources": [
-      {
-        "source": "Zero",
-        "count": 2
-      },
-      {
-        "source": "Radio City Fujiko",
-        "count": 1
-      },
-      {
-        "source": "Substack (E-International Relations)",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
     "id": "ronald-j-daniels",
     "name": "Ronald J. Daniels",
     "kind": "unmatched",
@@ -7212,110 +7328,6 @@
     ]
   },
   {
-    "id": "trevor-brown",
-    "name": "Trevor Brown",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Postdoctoral Fellow",
-    "profile_url": "https://snfagora.jhu.edu/directory/trevor-brown/",
-    "photo_url": null,
-    "categories": [
-      "Postdoctoral + Student Fellows"
-    ],
-    "is_ces": true,
-    "mentions_total": 4,
-    "mentions_in_digest": 1,
-    "reach_proxy": 8,
-    "first_mention_date": "2026-07-08",
-    "last_mention_date": "2026-11-05",
-    "sentiment": {
-      "positive": 1,
-      "neutral": 1,
-      "negative": 0,
-      "unknown": 2
-    },
-    "top_sources": [
-      {
-        "source": "Athleisure Mag",
-        "count": 1
-      },
-      {
-        "source": "Awards Radar",
-        "count": 1
-      },
-      {
-        "source": "Oregon News",
-        "count": 1
-      },
-      {
-        "source": "Variety Australia",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
     "id": "agora",
     "name": "agora",
     "kind": "unmatched",
@@ -7399,6 +7411,106 @@
         "week_start": "2026-11-16",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      }
+    ]
+  },
+  {
+    "id": "john-sarbanes",
+    "name": "John Sarbanes",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Distinguished Practitioner in Residence",
+    "profile_url": "https://snfagora.jhu.edu/directory/john-sarbanes/",
+    "photo_url": null,
+    "categories": [
+      "Continuing Faculty + Fellows"
+    ],
+    "is_ces": false,
+    "mentions_total": 3,
+    "mentions_in_digest": 3,
+    "reach_proxy": 6,
+    "first_mention_date": "2026-10-28",
+    "last_mention_date": "2026-11-20",
+    "sentiment": {
+      "positive": 1,
+      "neutral": 2,
+      "negative": 0,
+      "unknown": 0
+    },
+    "top_sources": [
+      {
+        "source": "Baltimore Fishbowl",
+        "count": 1
+      },
+      {
+        "source": "Bytes Europe",
+        "count": 1
+      },
+      {
+        "source": "Youtube",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 1,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 1,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 1,
+        "reach": 2
       },
       {
         "week_start": "2026-11-23",
@@ -8642,102 +8754,6 @@
         "week_start": "2026-11-09",
         "count": 0,
         "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "john-sarbanes",
-    "name": "John Sarbanes",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Distinguished Practitioner in Residence",
-    "profile_url": "https://snfagora.jhu.edu/directory/john-sarbanes/",
-    "photo_url": null,
-    "categories": [
-      "Continuing Faculty + Fellows"
-    ],
-    "is_ces": false,
-    "mentions_total": 2,
-    "mentions_in_digest": 2,
-    "reach_proxy": 4,
-    "first_mention_date": "2026-10-28",
-    "last_mention_date": "2026-11-09",
-    "sentiment": {
-      "positive": 0,
-      "neutral": 2,
-      "negative": 0,
-      "unknown": 0
-    },
-    "top_sources": [
-      {
-        "source": "Baltimore Fishbowl",
-        "count": 1
-      },
-      {
-        "source": "Youtube",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 1,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 1,
-        "reach": 2
       },
       {
         "week_start": "2026-11-16",
@@ -11896,6 +11912,98 @@
     ]
   },
   {
+    "id": "dan-honig",
+    "name": "Dan Honig",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Associate Professor of Public Policy at University College London",
+    "profile_url": "https://snfagora.jhu.edu/directory/dan-honig/",
+    "photo_url": "images/people/dan-honig.jpg",
+    "categories": [
+      "Affiliated Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 1,
+    "mentions_in_digest": 1,
+    "reach_proxy": 1,
+    "first_mention_date": "2026-11-27",
+    "last_mention_date": "2026-11-27",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "unknown": 0
+    },
+    "top_sources": [
+      {
+        "source": "Foreign Policy",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      }
+    ]
+  },
+  {
     "id": "daniel-sabet",
     "name": "Daniel Sabet",
     "kind": "faculty",
@@ -13442,6 +13550,98 @@
     ]
   },
   {
+    "id": "adria-lawrence-2",
+    "name": "Kathryn Falb",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Assistant Professor of International Health, Bloomberg School of Public Health, Johns Hopkins University",
+    "profile_url": "https://snfagora.jhu.edu/directory/adria-lawrence-2/",
+    "photo_url": "images/people/adria-lawrence-2.jpeg",
+    "categories": [
+      "Affiliated Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 1,
+    "mentions_in_digest": 1,
+    "reach_proxy": 1,
+    "first_mention_date": "2026-11-27",
+    "last_mention_date": "2026-11-27",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "unknown": 0
+    },
+    "top_sources": [
+      {
+        "source": "Focus On Africa",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      }
+    ]
+  },
+  {
     "id": "martha-jones",
     "name": "Martha Jones",
     "kind": "unmatched",
@@ -13523,6 +13723,98 @@
         "week_start": "2026-11-30",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      }
+    ]
+  },
+  {
+    "id": "mary-bruce",
+    "name": "Mary Bruce",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Assistant Director of Public Programming",
+    "profile_url": "https://snfagora.jhu.edu/directory/mary-bruce/",
+    "photo_url": null,
+    "categories": [
+      "Staff"
+    ],
+    "is_ces": false,
+    "mentions_total": 1,
+    "mentions_in_digest": 0,
+    "reach_proxy": 1,
+    "first_mention_date": "2026-12-04",
+    "last_mention_date": "2026-12-04",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "unknown": 1
+    },
+    "top_sources": [
+      {
+        "source": "The Messenger",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 1,
+        "reach": 1
       },
       {
         "week_start": "2026-12-07",
@@ -21186,6 +21478,98 @@
     ]
   },
   {
+    "id": "rosy-sunshine-galvan",
+    "name": "Rosy Sunshine Galvan",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "SNF Agora Visiting Fellow, AY25-26",
+    "profile_url": "https://snfagora.jhu.edu/directory/rosy-sunshine-galvan/",
+    "photo_url": null,
+    "categories": [
+      "Visiting Fellows"
+    ],
+    "is_ces": false,
+    "mentions_total": 1,
+    "mentions_in_digest": 1,
+    "reach_proxy": 1,
+    "first_mention_date": "2026-12-02",
+    "last_mention_date": "2026-12-02",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "unknown": 0
+    },
+    "top_sources": [
+      {
+        "source": "Baltimore Fishbowl",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      }
+    ]
+  },
+  {
     "id": "sara-johnson",
     "name": "Sara Johnson",
     "kind": "faculty",
@@ -22081,93 +22465,6 @@
       "Postdoctoral + Student Fellows"
     ],
     "is_ces": true,
-    "mentions_total": 0,
-    "mentions_in_digest": 0,
-    "reach_proxy": 0,
-    "first_mention_date": null,
-    "last_mention_date": null,
-    "sentiment": {
-      "positive": 0,
-      "neutral": 0,
-      "negative": 0,
-      "unknown": 0
-    },
-    "top_sources": [],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "dan-honig",
-    "name": "Dan Honig",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Associate Professor of Public Policy at University College London",
-    "profile_url": "https://snfagora.jhu.edu/directory/dan-honig/",
-    "photo_url": "images/people/dan-honig.jpg",
-    "categories": [
-      "Affiliated Faculty"
-    ],
-    "is_ces": false,
     "mentions_total": 0,
     "mentions_in_digest": 0,
     "reach_proxy": 0,
@@ -23375,93 +23672,6 @@
     ]
   },
   {
-    "id": "adria-lawrence-2",
-    "name": "Kathryn Falb",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Assistant Professor of International Health, Bloomberg School of Public Health, Johns Hopkins University",
-    "profile_url": "https://snfagora.jhu.edu/directory/adria-lawrence-2/",
-    "photo_url": "images/people/adria-lawrence-2.jpeg",
-    "categories": [
-      "Affiliated Faculty"
-    ],
-    "is_ces": false,
-    "mentions_total": 0,
-    "mentions_in_digest": 0,
-    "reach_proxy": 0,
-    "first_mention_date": null,
-    "last_mention_date": null,
-    "sentiment": {
-      "positive": 0,
-      "neutral": 0,
-      "negative": 0,
-      "unknown": 0
-    },
-    "top_sources": [],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
     "id": "kelly-milo",
     "name": "Kelly Milo",
     "kind": "faculty",
@@ -23990,93 +24200,6 @@
     "tracked": true,
     "title": "Sr. Academic Program Coordinator",
     "profile_url": "https://snfagora.jhu.edu/directory/lisa-folda/",
-    "photo_url": null,
-    "categories": [
-      "Staff"
-    ],
-    "is_ces": false,
-    "mentions_total": 0,
-    "mentions_in_digest": 0,
-    "reach_proxy": 0,
-    "first_mention_date": null,
-    "last_mention_date": null,
-    "sentiment": {
-      "positive": 0,
-      "neutral": 0,
-      "negative": 0,
-      "unknown": 0
-    },
-    "top_sources": [],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "mary-bruce",
-    "name": "Mary Bruce",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Assistant Director of Public Programming",
-    "profile_url": "https://snfagora.jhu.edu/directory/mary-bruce/",
     "photo_url": null,
     "categories": [
       "Staff"
@@ -24952,93 +25075,6 @@
       "Affiliated Faculty"
     ],
     "is_ces": true,
-    "mentions_total": 0,
-    "mentions_in_digest": 0,
-    "reach_proxy": 0,
-    "first_mention_date": null,
-    "last_mention_date": null,
-    "sentiment": {
-      "positive": 0,
-      "neutral": 0,
-      "negative": 0,
-      "unknown": 0
-    },
-    "top_sources": [],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "rosy-sunshine-galvan",
-    "name": "Rosy Sunshine Galvan",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "SNF Agora Visiting Fellow, AY25-26",
-    "profile_url": "https://snfagora.jhu.edu/directory/rosy-sunshine-galvan/",
-    "photo_url": null,
-    "categories": [
-      "Visiting Fellows"
-    ],
-    "is_ces": false,
     "mentions_total": 0,
     "mentions_in_digest": 0,
     "reach_proxy": 0,

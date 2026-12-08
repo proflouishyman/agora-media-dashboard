@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T12:26:46-05:00",
+  "generated_at": "2026-12-08T13:17:07-05:00",
   "generated_date": "2026-12-08",
   "pipeline_live_since": "2026-07-31",
   "db_snapshot": {
@@ -147,11 +147,27 @@
       "2026-11-18",
       "2026-11-19",
       "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26",
+      "2026-11-27",
+      "2026-11-28",
+      "2026-11-29",
+      "2026-11-30",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-03",
+      "2026-12-04",
+      "2026-12-05",
+      "2026-12-06",
       "2026-12-07",
       "2026-12-08"
     ],
-    "total_mentions": 2257,
-    "total_raw_documents": 14594,
+    "total_mentions": 2706,
+    "total_raw_documents": 17832,
     "total_tracked_people": 100,
     "total_ces_people": 17
   },
@@ -159,23 +175,27 @@
     "all": {
       "label": "SNF Agora Institute",
       "people": 100,
-      "mentions": 2257
+      "mentions": 2706
     },
     "ces": {
       "label": "Center for Economy and Society",
       "people": 17,
-      "mentions": 158
+      "mentions": 186
     }
   },
   "data_quality": {
     "mentions_missing_url": 393,
     "mentions_no_text_captured": 90,
-    "mentions_sentiment_unknown": 1863,
-    "mentions_shareable": 1845,
+    "mentions_sentiment_unknown": 2285,
+    "mentions_shareable": 2294,
     "unmatched_persons": [
       {
         "person": "Johns Hopkins",
         "mentions": 440
+      },
+      {
+        "person": "(no tracked person)",
+        "mentions": 398
       },
       {
         "person": "unknown",
@@ -192,10 +212,6 @@
       {
         "person": "Namesake/noise match: higher education, Johns Hopkins",
         "mentions": 61
-      },
-      {
-        "person": "(no tracked person)",
-        "mentions": 47
       },
       {
         "person": "Namesake/noise match: Higher Education, Johns Hopkins",
@@ -222,12 +238,12 @@
         "mentions": 23
       },
       {
-        "person": "Namesake/noise match: agora, Johns Hopkins",
-        "mentions": 17
+        "person": "Eliot Cohen",
+        "mentions": 20
       },
       {
-        "person": "Eliot Cohen",
-        "mentions": 14
+        "person": "Namesake/noise match: agora, Johns Hopkins",
+        "mentions": 17
       },
       {
         "person": "Unattributed (institutional keyword only)",
