@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-11-20T07:05:11-05:00",
+  "generated_at": "2026-12-08T12:26:46-05:00",
   "window": {
     "start": "2026-07-02",
-    "end": "2026-11-20"
+    "end": "2026-12-08"
   },
   "scopes": {
     "all": {
       "totals": {
-        "mentions": 2230,
-        "in_digest": 496,
-        "reach_proxy": 13244,
+        "mentions": 2257,
+        "in_digest": 501,
+        "reach_proxy": 13300,
         "people_covered": 225,
         "people_tracked": 100,
-        "sources": 861,
+        "sources": 877,
         "negative": 17
       },
       "deltas": {
-        "week_start": "2026-11-09",
-        "prev_week_start": "2026-11-02",
+        "week_start": "2026-11-30",
+        "prev_week_start": "2026-11-23",
         "mentions": {
-          "current": 116,
-          "previous": 159,
-          "change": -43,
-          "pct_change": -27.0
+          "current": 0,
+          "previous": 0,
+          "change": 0,
+          "pct_change": null
         },
         "reach_proxy": {
-          "current": 198,
-          "previous": 432,
-          "change": -234,
-          "pct_change": -54.2
+          "current": 0,
+          "previous": 0,
+          "change": 0,
+          "pct_change": null
         },
         "people_covered": {
-          "current": 57,
-          "previous": 57,
+          "current": 0,
+          "previous": 0,
           "change": 0,
-          "pct_change": 0.0
+          "pct_change": null
         }
       },
       "daily": [
@@ -1031,6 +1031,132 @@
           "reach": 3,
           "in_digest": 3,
           "observed": true
+        },
+        {
+          "date": "2026-11-21",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-11-22",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-11-23",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-11-24",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-11-25",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-11-26",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-11-27",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-11-28",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-11-29",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-12-01",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-12-03",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-12-04",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-12-05",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-12-06",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-12-07",
+          "count": 13,
+          "reach": 38,
+          "in_digest": 2,
+          "observed": true
+        },
+        {
+          "date": "2026-12-08",
+          "count": 14,
+          "reach": 18,
+          "in_digest": 3,
+          "observed": true
         }
       ],
       "weekly": [
@@ -1306,13 +1432,52 @@
             "negative": 0,
             "unknown": 107
           }
+        },
+        {
+          "week_start": "2026-11-23",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "people": 0,
+          "sentiment": {
+            "positive": 0,
+            "neutral": 0,
+            "negative": 0,
+            "unknown": 0
+          }
+        },
+        {
+          "week_start": "2026-11-30",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "people": 0,
+          "sentiment": {
+            "positive": 0,
+            "neutral": 0,
+            "negative": 0,
+            "unknown": 0
+          }
+        },
+        {
+          "week_start": "2026-12-07",
+          "count": 27,
+          "reach": 56,
+          "in_digest": 5,
+          "people": 8,
+          "sentiment": {
+            "positive": 0,
+            "neutral": 2,
+            "negative": 0,
+            "unknown": 25
+          }
         }
       ],
       "sentiment": {
         "positive": 140,
-        "neutral": 235,
+        "neutral": 237,
         "negative": 17,
-        "unknown": 1838
+        "unknown": 1863
       },
       "top_people": [
         {
@@ -1325,8 +1490,8 @@
         {
           "person_id": "snf-agora-institute",
           "name": "SNF Agora Institute",
-          "count": 146,
-          "reach": 1350,
+          "count": 147,
+          "reach": 1351,
           "is_ces": false
         },
         {
@@ -1389,14 +1554,14 @@
       "top_sources": [
         {
           "source": "Twitter",
-          "count": 394,
-          "reach": 6312,
+          "count": 396,
+          "reach": 6314,
           "is_other": false
         },
         {
           "source": "Youtube",
-          "count": 180,
-          "reach": 188,
+          "count": 182,
+          "reach": 190,
           "is_other": false
         },
         {
@@ -1412,15 +1577,15 @@
           "is_other": false
         },
         {
-          "source": "N2O Records",
-          "count": 53,
-          "reach": 55,
+          "source": "Substack",
+          "count": 54,
+          "reach": 68,
           "is_other": false
         },
         {
-          "source": "Substack",
+          "source": "N2O Records",
           "count": 53,
-          "reach": 67,
+          "reach": 55,
           "is_other": false
         },
         {
@@ -1437,27 +1602,27 @@
         },
         {
           "source": "Other",
-          "count": 1359,
-          "reach": 6412,
+          "count": 1381,
+          "reach": 6463,
           "is_other": true
         }
       ],
       "source_types": [
         {
           "source_type": "online news",
-          "count": 1240
+          "count": 1261
         },
         {
           "source_type": "social network",
-          "count": 391
+          "count": 393
         },
         {
           "source_type": "blog",
-          "count": 84
+          "count": 86
         },
         {
           "source_type": "unresolved",
-          "count": 515
+          "count": 517
         }
       ],
       "negative_stories": [
@@ -1497,8 +1662,8 @@
           "positive": 28,
           "neutral": 42,
           "negative": 3,
-          "unknown": 73,
-          "total": 146
+          "unknown": 74,
+          "total": 147
         },
         {
           "row_label": "Anne Applebaum",
@@ -1597,8 +1762,18 @@
           "positive": 6,
           "neutral": 13,
           "negative": 1,
-          "unknown": 26,
-          "total": 46
+          "unknown": 29,
+          "total": 49
+        },
+        {
+          "row_label": "(no tracked person)",
+          "person_id": "no-tracked-person",
+          "is_ces": false,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "unknown": 47,
+          "total": 47
         },
         {
           "row_label": "Yuen Yuen Ang",
@@ -1607,8 +1782,8 @@
           "positive": 6,
           "neutral": 10,
           "negative": 0,
-          "unknown": 24,
-          "total": 40
+          "unknown": 26,
+          "total": 42
         },
         {
           "row_label": "Namesake/noise match: Higher Education, Johns Hopkins",
@@ -1661,16 +1836,6 @@
           "total": 32
         },
         {
-          "row_label": "(no tracked person)",
-          "person_id": "no-tracked-person",
-          "is_ces": false,
-          "positive": 0,
-          "neutral": 0,
-          "negative": 0,
-          "unknown": 30,
-          "total": 30
-        },
-        {
           "row_label": "Louis Hyman",
           "person_id": "louis-hyman",
           "is_ces": true,
@@ -1707,8 +1872,8 @@
           "positive": 4,
           "neutral": 0,
           "negative": 0,
-          "unknown": 18,
-          "total": 22
+          "unknown": 19,
+          "total": 23
         },
         {
           "row_label": "Ruth Braunstein",
@@ -1741,6 +1906,16 @@
           "total": 17
         },
         {
+          "row_label": "Denise Dresser",
+          "person_id": "denise-dresser",
+          "is_ces": false,
+          "positive": 0,
+          "neutral": 2,
+          "negative": 0,
+          "unknown": 13,
+          "total": 15
+        },
+        {
           "row_label": "Martha S. Jones",
           "person_id": "martha-s-jones",
           "is_ces": false,
@@ -1749,16 +1924,6 @@
           "negative": 0,
           "unknown": 5,
           "total": 15
-        },
-        {
-          "row_label": "Denise Dresser",
-          "person_id": "denise-dresser",
-          "is_ces": false,
-          "positive": 0,
-          "neutral": 2,
-          "negative": 0,
-          "unknown": 12,
-          "total": 14
         },
         {
           "row_label": "Eliot Cohen",
@@ -1961,6 +2126,16 @@
           "total": 7
         },
         {
+          "row_label": "Angus Burgin",
+          "person_id": "angus-burgin",
+          "is_ces": true,
+          "positive": 1,
+          "neutral": 1,
+          "negative": 0,
+          "unknown": 4,
+          "total": 6
+        },
+        {
           "row_label": "Ben Cardin",
           "person_id": "ben-cardin",
           "is_ces": false,
@@ -2041,16 +2216,6 @@
           "total": 5
         },
         {
-          "row_label": "Angus Burgin",
-          "person_id": "angus-burgin",
-          "is_ces": true,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "unknown": 4,
-          "total": 5
-        },
-        {
           "row_label": "Benjamin Storey",
           "person_id": "benjamin-storey",
           "is_ces": false,
@@ -2058,6 +2223,16 @@
           "neutral": 1,
           "negative": 0,
           "unknown": 4,
+          "total": 5
+        },
+        {
+          "row_label": "Leah Wright Rigueur",
+          "person_id": "leah-wright-rigueur",
+          "is_ces": false,
+          "positive": 0,
+          "neutral": 2,
+          "negative": 0,
+          "unknown": 3,
           "total": 5
         },
         {
@@ -2098,16 +2273,6 @@
           "neutral": 0,
           "negative": 0,
           "unknown": 4,
-          "total": 4
-        },
-        {
-          "row_label": "Leah Wright Rigueur",
-          "person_id": "leah-wright-rigueur",
-          "is_ces": false,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "unknown": 3,
           "total": 4
         },
         {
@@ -3735,34 +3900,34 @@
         {
           "row_label": "online news",
           "positive": 45,
-          "neutral": 142,
+          "neutral": 144,
           "negative": 5,
-          "unknown": 1048,
-          "total": 1240
+          "unknown": 1067,
+          "total": 1261
         },
         {
           "row_label": "social network",
           "positive": 62,
           "neutral": 72,
           "negative": 1,
-          "unknown": 256,
-          "total": 391
+          "unknown": 258,
+          "total": 393
         },
         {
           "row_label": "blog",
           "positive": 9,
           "neutral": 9,
           "negative": 1,
-          "unknown": 65,
-          "total": 84
+          "unknown": 67,
+          "total": 86
         },
         {
           "row_label": "unresolved",
           "positive": 24,
           "neutral": 12,
           "negative": 10,
-          "unknown": 469,
-          "total": 515
+          "unknown": 471,
+          "total": 517
         }
       ],
       "sentiment_examples": {
@@ -5432,34 +5597,34 @@
     },
     "ces": {
       "totals": {
-        "mentions": 155,
-        "in_digest": 110,
-        "reach_proxy": 273,
+        "mentions": 158,
+        "in_digest": 112,
+        "reach_proxy": 277,
         "people_covered": 11,
         "people_tracked": 17,
-        "sources": 91,
+        "sources": 94,
         "negative": 1
       },
       "deltas": {
-        "week_start": "2026-11-09",
-        "prev_week_start": "2026-11-02",
+        "week_start": "2026-11-30",
+        "prev_week_start": "2026-11-23",
         "mentions": {
-          "current": 3,
-          "previous": 6,
-          "change": -3,
-          "pct_change": -50.0
+          "current": 0,
+          "previous": 0,
+          "change": 0,
+          "pct_change": null
         },
         "reach_proxy": {
-          "current": 3,
-          "previous": 8,
-          "change": -5,
-          "pct_change": -62.5
+          "current": 0,
+          "previous": 0,
+          "change": 0,
+          "pct_change": null
         },
         "people_covered": {
-          "current": 2,
-          "previous": 3,
-          "change": -1,
-          "pct_change": -33.3
+          "current": 0,
+          "previous": 0,
+          "change": 0,
+          "pct_change": null
         }
       },
       "daily": [
@@ -6456,6 +6621,132 @@
           "reach": 0,
           "in_digest": 0,
           "observed": true
+        },
+        {
+          "date": "2026-11-21",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-11-22",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-11-23",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-11-24",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-11-25",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-11-26",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-11-27",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-11-28",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-11-29",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-12-01",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-12-03",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-12-04",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-12-05",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-12-06",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": false
+        },
+        {
+          "date": "2026-12-07",
+          "count": 2,
+          "reach": 3,
+          "in_digest": 1,
+          "observed": true
+        },
+        {
+          "date": "2026-12-08",
+          "count": 1,
+          "reach": 1,
+          "in_digest": 1,
+          "observed": true
         }
       ],
       "weekly": [
@@ -6731,13 +7022,52 @@
             "negative": 0,
             "unknown": 7
           }
+        },
+        {
+          "week_start": "2026-11-23",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "people": 0,
+          "sentiment": {
+            "positive": 0,
+            "neutral": 0,
+            "negative": 0,
+            "unknown": 0
+          }
+        },
+        {
+          "week_start": "2026-11-30",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "people": 0,
+          "sentiment": {
+            "positive": 0,
+            "neutral": 0,
+            "negative": 0,
+            "unknown": 0
+          }
+        },
+        {
+          "week_start": "2026-12-07",
+          "count": 3,
+          "reach": 4,
+          "in_digest": 2,
+          "people": 2,
+          "sentiment": {
+            "positive": 0,
+            "neutral": 1,
+            "negative": 0,
+            "unknown": 2
+          }
         }
       ],
       "sentiment": {
         "positive": 23,
-        "neutral": 43,
+        "neutral": 44,
         "negative": 1,
-        "unknown": 88
+        "unknown": 90
       },
       "top_people": [
         {
@@ -6750,8 +7080,8 @@
         {
           "person_id": "yuen-yuen-ang",
           "name": "Yuen Yuen Ang",
-          "count": 40,
-          "reach": 80,
+          "count": 42,
+          "reach": 83,
           "is_ces": true
         },
         {
@@ -6769,17 +7099,17 @@
           "is_ces": true
         },
         {
+          "person_id": "angus-burgin",
+          "name": "Angus Burgin",
+          "count": 6,
+          "reach": 6,
+          "is_ces": true
+        },
+        {
           "person_id": "steven-teles",
           "name": "Steven Teles",
           "count": 6,
           "reach": 10,
-          "is_ces": true
-        },
-        {
-          "person_id": "angus-burgin",
-          "name": "Angus Burgin",
-          "count": 5,
-          "reach": 5,
           "is_ces": true
         },
         {
@@ -6862,15 +7192,15 @@
         },
         {
           "source": "Other",
-          "count": 95,
-          "reach": 183,
+          "count": 98,
+          "reach": 187,
           "is_other": true
         }
       ],
       "source_types": [
         {
           "source_type": "online news",
-          "count": 83
+          "count": 85
         },
         {
           "source_type": "social network",
@@ -6878,7 +7208,7 @@
         },
         {
           "source_type": "blog",
-          "count": 6
+          "count": 7
         },
         {
           "source_type": "unresolved",
@@ -6906,8 +7236,8 @@
           "positive": 6,
           "neutral": 10,
           "negative": 0,
-          "unknown": 24,
-          "total": 40
+          "unknown": 26,
+          "total": 42
         },
         {
           "row_label": "Louis Hyman",
@@ -6930,6 +7260,16 @@
           "total": 8
         },
         {
+          "row_label": "Angus Burgin",
+          "person_id": "angus-burgin",
+          "is_ces": true,
+          "positive": 1,
+          "neutral": 1,
+          "negative": 0,
+          "unknown": 4,
+          "total": 6
+        },
+        {
           "row_label": "Steven Teles",
           "person_id": "steven-teles",
           "is_ces": true,
@@ -6938,16 +7278,6 @@
           "negative": 0,
           "unknown": 3,
           "total": 6
-        },
-        {
-          "row_label": "Angus Burgin",
-          "person_id": "angus-burgin",
-          "is_ces": true,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "unknown": 4,
-          "total": 5
         },
         {
           "row_label": "Trevor Brown",
@@ -7004,10 +7334,10 @@
         {
           "row_label": "online news",
           "positive": 13,
-          "neutral": 27,
+          "neutral": 28,
           "negative": 1,
-          "unknown": 42,
-          "total": 83
+          "unknown": 43,
+          "total": 85
         },
         {
           "row_label": "social network",
@@ -7022,8 +7352,8 @@
           "positive": 2,
           "neutral": 2,
           "negative": 0,
-          "unknown": 2,
-          "total": 6
+          "unknown": 3,
+          "total": 7
         },
         {
           "row_label": "unresolved",

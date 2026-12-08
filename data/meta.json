@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-20T07:05:11-05:00",
-  "generated_date": "2026-11-20",
+  "generated_at": "2026-12-08T12:26:46-05:00",
+  "generated_date": "2026-12-08",
   "pipeline_live_since": "2026-07-31",
   "db_snapshot": {
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-11-20",
+    "last_mention_date": "2026-12-08",
     "observed_dates": [
       "2026-07-02",
       "2026-07-03",
@@ -146,10 +146,12 @@
       "2026-11-17",
       "2026-11-18",
       "2026-11-19",
-      "2026-11-20"
+      "2026-11-20",
+      "2026-12-07",
+      "2026-12-08"
     ],
-    "total_mentions": 2230,
-    "total_raw_documents": 14540,
+    "total_mentions": 2257,
+    "total_raw_documents": 14594,
     "total_tracked_people": 100,
     "total_ces_people": 17
   },
@@ -157,19 +159,19 @@
     "all": {
       "label": "SNF Agora Institute",
       "people": 100,
-      "mentions": 2230
+      "mentions": 2257
     },
     "ces": {
       "label": "Center for Economy and Society",
       "people": 17,
-      "mentions": 155
+      "mentions": 158
     }
   },
   "data_quality": {
-    "mentions_missing_url": 391,
+    "mentions_missing_url": 393,
     "mentions_no_text_captured": 90,
-    "mentions_sentiment_unknown": 1838,
-    "mentions_shareable": 1820,
+    "mentions_sentiment_unknown": 1863,
+    "mentions_shareable": 1845,
     "unmatched_persons": [
       {
         "person": "Johns Hopkins",
@@ -192,6 +194,10 @@
         "mentions": 61
       },
       {
+        "person": "(no tracked person)",
+        "mentions": 47
+      },
+      {
         "person": "Namesake/noise match: Higher Education, Johns Hopkins",
         "mentions": 39
       },
@@ -206,10 +212,6 @@
       {
         "person": "None (keyword noise)",
         "mentions": 32
-      },
-      {
-        "person": "(no tracked person)",
-        "mentions": 30
       },
       {
         "person": "Namesake/noise match: agora, Hopkins",
@@ -276,6 +278,10 @@
         "mentions": 6
       },
       {
+        "person": "Leah Wright Rigueur",
+        "mentions": 5
+      },
+      {
         "person": "Namesake/noise match: Higher education, Johns Hopkins",
         "mentions": 5
       },
@@ -285,10 +291,6 @@
       },
       {
         "person": "Johns Hopkins University",
-        "mentions": 4
-      },
-      {
-        "person": "Leah Wright Rigueur",
         "mentions": 4
       },
       {
