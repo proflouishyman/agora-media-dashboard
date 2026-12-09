@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-08T13:17:07-05:00",
-  "count": 105,
+  "generated_at": "2026-12-09T07:05:07-05:00",
+  "count": 106,
   "picks": [
+    {
+      "id": 124,
+      "mention_id": 2719,
+      "digest_date": "2026-12-08",
+      "person": "Yuen Yuen Ang",
+      "person_id": "yuen-yuen-ang",
+      "person_ids": [
+        "yuen-yuen-ang"
+      ],
+      "is_ces": true,
+      "punchy_title": "Institutions first, growth follows: Yuen Yuen Ang in Dawn",
+      "headline": "Institutions first, growth follows: Yuen Yuen Ang in Dawn",
+      "pull_quote": "Johns Hopkins political economist Yuen Yuen Ang has shed new light on how ...",
+      "rationale": "Johns Hopkins political economist Yuen Yuen Ang has shed new light on how ...",
+      "url": "https://www.dawn.com/news/2050030/ad-astra-pakistan",
+      "story_url": "https://www.dawn.com/news/2050030/ad-astra-pakistan",
+      "created_at": "2026-12-09 12:05:04",
+      "posts": [
+        {
+          "platform": "x",
+          "label": "X/Twitter",
+          "text": "Dawn on Ad Astra, Pakistan: Johns Hopkins political economist Yuen Yuen Ang's work on why institutions come first and growth follows. https://www.dawn.com/news/2050030/ad-astra-pakistan",
+          "chars": 185,
+          "char_limit": 280,
+          "compose_url": "https://twitter.com/intent/tweet?text=Dawn%20on%20Ad%20Astra%2C%20Pakistan%3A%20Johns%20Hopkins%20political%20economist%20Yuen%20Yuen%20Ang%27s%20work%20on%20why%20institutions%20come%20first%20and%20growth%20follows.%20https%3A//www.dawn.com/news/2050030/ad-astra-pakistan"
+        },
+        {
+          "platform": "bluesky",
+          "label": "Bluesky",
+          "text": "In Dawn: Johns Hopkins political economist Yuen Yuen Ang and the argument that institutions come first and growth follows. https://www.dawn.com/news/2050030/ad-astra-pakistan",
+          "chars": 174,
+          "char_limit": 300,
+          "compose_url": "https://bsky.app/intent/compose?text=In%20Dawn%3A%20Johns%20Hopkins%20political%20economist%20Yuen%20Yuen%20Ang%20and%20the%20argument%20that%20institutions%20come%20first%20and%20growth%20follows.%20https%3A//www.dawn.com/news/2050030/ad-astra-pakistan"
+        }
+      ]
+    },
     {
       "id": 123,
       "mention_id": 2234,

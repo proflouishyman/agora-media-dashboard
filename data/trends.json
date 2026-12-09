@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-08T13:17:07-05:00",
+  "generated_at": "2026-12-09T07:05:07-05:00",
   "window": {
     "start": "2026-07-02",
-    "end": "2026-12-08"
+    "end": "2026-12-09"
   },
   "scopes": {
     "all": {
       "totals": {
-        "mentions": 2706,
-        "in_digest": 544,
-        "reach_proxy": 14592,
-        "people_covered": 229,
+        "mentions": 2720,
+        "in_digest": 547,
+        "reach_proxy": 14649,
+        "people_covered": 232,
         "people_tracked": 100,
-        "sources": 1034,
+        "sources": 1040,
         "negative": 18
       },
       "deltas": {
@@ -1153,9 +1153,16 @@
         },
         {
           "date": "2026-12-08",
-          "count": 14,
-          "reach": 18,
-          "in_digest": 3,
+          "count": 22,
+          "reach": 26,
+          "in_digest": 5,
+          "observed": true
+        },
+        {
+          "date": "2026-12-09",
+          "count": 6,
+          "reach": 49,
+          "in_digest": 1,
           "observed": true
         }
       ],
@@ -1461,23 +1468,23 @@
         },
         {
           "week_start": "2026-12-07",
-          "count": 42,
-          "reach": 120,
-          "in_digest": 9,
-          "people": 11,
+          "count": 56,
+          "reach": 177,
+          "in_digest": 12,
+          "people": 17,
           "sentiment": {
-            "positive": 0,
-            "neutral": 6,
+            "positive": 1,
+            "neutral": 8,
             "negative": 0,
-            "unknown": 36
+            "unknown": 47
           }
         }
       ],
       "sentiment": {
-        "positive": 145,
-        "neutral": 258,
+        "positive": 146,
+        "neutral": 260,
         "negative": 18,
-        "unknown": 2285
+        "unknown": 2296
       },
       "top_people": [
         {
@@ -1511,8 +1518,8 @@
         {
           "person_id": "unknown",
           "name": "unknown",
-          "count": 89,
-          "reach": 116,
+          "count": 90,
+          "reach": 117,
           "is_ces": false
         },
         {
@@ -1554,20 +1561,20 @@
       "top_sources": [
         {
           "source": "Twitter",
-          "count": 399,
-          "reach": 6319,
+          "count": 400,
+          "reach": 6320,
           "is_other": false
         },
         {
           "source": "Youtube",
-          "count": 280,
-          "reach": 288,
+          "count": 282,
+          "reach": 290,
           "is_other": false
         },
         {
           "source": "Springer",
-          "count": 84,
-          "reach": 84,
+          "count": 85,
+          "reach": 85,
           "is_other": false
         },
         {
@@ -1578,8 +1585,8 @@
         },
         {
           "source": "Substack",
-          "count": 65,
-          "reach": 80,
+          "count": 66,
+          "reach": 81,
           "is_other": false
         },
         {
@@ -1602,19 +1609,19 @@
         },
         {
           "source": "Other",
-          "count": 1678,
-          "reach": 7583,
+          "count": 1687,
+          "reach": 7635,
           "is_other": true
         }
       ],
       "source_types": [
         {
           "source_type": "online news",
-          "count": 1577
+          "count": 1588
         },
         {
           "source_type": "social network",
-          "count": 507
+          "count": 509
         },
         {
           "source_type": "blog",
@@ -1622,7 +1629,7 @@
         },
         {
           "source_type": "unresolved",
-          "count": 523
+          "count": 524
         }
       ],
       "negative_stories": [
@@ -1693,8 +1700,8 @@
           "positive": 0,
           "neutral": 0,
           "negative": 0,
-          "unknown": 89,
-          "total": 89
+          "unknown": 90,
+          "total": 90
         },
         {
           "row_label": "Hahrie Han",
@@ -1760,11 +1767,11 @@
           "row_label": "Yuen Yuen Ang",
           "person_id": "yuen-yuen-ang",
           "is_ces": true,
-          "positive": 6,
+          "positive": 7,
           "neutral": 11,
           "negative": 0,
           "unknown": 36,
-          "total": 53
+          "total": 54
         },
         {
           "row_label": "Lilliana Mason",
@@ -1873,8 +1880,8 @@
           "positive": 9,
           "neutral": 7,
           "negative": 0,
-          "unknown": 8,
-          "total": 24
+          "unknown": 9,
+          "total": 25
         },
         {
           "row_label": "Namesake/noise match: Johns Hopkins, Higher Education",
@@ -1891,10 +1898,10 @@
           "person_id": "eliot-cohen",
           "is_ces": false,
           "positive": 5,
-          "neutral": 4,
+          "neutral": 5,
           "negative": 0,
           "unknown": 11,
-          "total": 20
+          "total": 21
         },
         {
           "row_label": "Amy Binder",
@@ -2117,6 +2124,16 @@
           "total": 8
         },
         {
+          "row_label": "Angus Burgin",
+          "person_id": "angus-burgin",
+          "is_ces": true,
+          "positive": 1,
+          "neutral": 2,
+          "negative": 0,
+          "unknown": 4,
+          "total": 7
+        },
+        {
           "row_label": "Ben Cardin",
           "person_id": "ben-cardin",
           "is_ces": false,
@@ -2155,16 +2172,6 @@
           "negative": 0,
           "unknown": 7,
           "total": 7
-        },
-        {
-          "row_label": "Angus Burgin",
-          "person_id": "angus-burgin",
-          "is_ces": true,
-          "positive": 1,
-          "neutral": 1,
-          "negative": 0,
-          "unknown": 4,
-          "total": 6
         },
         {
           "row_label": "Christopher Krupenye",
@@ -2347,6 +2354,16 @@
           "total": 4
         },
         {
+          "row_label": "Higher Education",
+          "person_id": "higher-education",
+          "is_ces": false,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "unknown": 3,
+          "total": 3
+        },
+        {
           "row_label": "John Sarbanes",
           "person_id": "john-sarbanes",
           "is_ces": false,
@@ -2445,6 +2462,26 @@
           "negative": 0,
           "unknown": 1,
           "total": 3
+        },
+        {
+          "row_label": "federal research funding",
+          "person_id": "federal-research-funding",
+          "is_ces": false,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "unknown": 3,
+          "total": 3
+        },
+        {
+          "row_label": "Agora",
+          "person_id": "agora",
+          "is_ces": false,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "unknown": 2,
+          "total": 2
         },
         {
           "row_label": "Andre Nogueira",
@@ -2717,6 +2754,16 @@
           "total": 2
         },
         {
+          "row_label": "higher education",
+          "person_id": "higher-education",
+          "is_ces": false,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "unknown": 2,
+          "total": 2
+        },
+        {
           "row_label": "(unidentified Visiting Fellow)",
           "person_id": "unidentified-visiting-fellow",
           "is_ces": false,
@@ -2739,16 +2786,6 @@
         {
           "row_label": "Adria Lawrence",
           "person_id": "adria-lawrence",
-          "is_ces": false,
-          "positive": 0,
-          "neutral": 0,
-          "negative": 0,
-          "unknown": 1,
-          "total": 1
-        },
-        {
-          "row_label": "Agora",
-          "person_id": "agora",
           "is_ces": false,
           "positive": 0,
           "neutral": 0,
@@ -3940,19 +3977,19 @@
       "source_type_sentiment_crosstab": [
         {
           "row_label": "online news",
-          "positive": 49,
-          "neutral": 161,
+          "positive": 50,
+          "neutral": 163,
           "negative": 6,
-          "unknown": 1361,
-          "total": 1577
+          "unknown": 1369,
+          "total": 1588
         },
         {
           "row_label": "social network",
           "positive": 63,
           "neutral": 76,
           "negative": 1,
-          "unknown": 367,
-          "total": 507
+          "unknown": 369,
+          "total": 509
         },
         {
           "row_label": "blog",
@@ -3967,8 +4004,8 @@
           "positive": 24,
           "neutral": 12,
           "negative": 10,
-          "unknown": 477,
-          "total": 523
+          "unknown": 478,
+          "total": 524
         }
       ],
       "sentiment_examples": {
@@ -4200,6 +4237,16 @@
         },
         "positive": {
           "stories": [
+            {
+              "id": 2719,
+              "person": "Yuen Yuen Ang",
+              "person_id": "yuen-yuen-ang",
+              "is_ces": true,
+              "title": "Ad Astra, Pakistan",
+              "url": "https://www.dawn.com/news/2050030/ad-astra-pakistan",
+              "source": "Dawn.com",
+              "date": "2026-12-08"
+            },
             {
               "id": 2442,
               "person": "Eliot Cohen",
@@ -5661,6 +5708,10 @@
               "count": 12
             },
             {
+              "keyphrase": "country",
+              "count": 8
+            },
+            {
               "keyphrase": "author",
               "count": 8
             },
@@ -5670,10 +5721,6 @@
             },
             {
               "keyphrase": "person",
-              "count": 7
-            },
-            {
-              "keyphrase": "country",
               "count": 7
             },
             {
@@ -5698,12 +5745,12 @@
     },
     "ces": {
       "totals": {
-        "mentions": 186,
-        "in_digest": 124,
-        "reach_proxy": 313,
+        "mentions": 188,
+        "in_digest": 125,
+        "reach_proxy": 358,
         "people_covered": 11,
         "people_tracked": 17,
-        "sources": 111,
+        "sources": 113,
         "negative": 1
       },
       "deltas": {
@@ -6844,9 +6891,16 @@
         },
         {
           "date": "2026-12-08",
+          "count": 2,
+          "reach": 2,
+          "in_digest": 2,
+          "observed": true
+        },
+        {
+          "date": "2026-12-09",
           "count": 1,
-          "reach": 1,
-          "in_digest": 1,
+          "reach": 44,
+          "in_digest": 0,
           "observed": true
         }
       ],
@@ -7152,21 +7206,21 @@
         },
         {
           "week_start": "2026-12-07",
-          "count": 5,
-          "reach": 7,
-          "in_digest": 3,
+          "count": 7,
+          "reach": 52,
+          "in_digest": 4,
           "people": 3,
           "sentiment": {
-            "positive": 0,
-            "neutral": 2,
+            "positive": 1,
+            "neutral": 3,
             "negative": 0,
             "unknown": 3
           }
         }
       ],
       "sentiment": {
-        "positive": 23,
-        "neutral": 49,
+        "positive": 24,
+        "neutral": 50,
         "negative": 1,
         "unknown": 113
       },
@@ -7181,8 +7235,8 @@
         {
           "person_id": "yuen-yuen-ang",
           "name": "Yuen Yuen Ang",
-          "count": 53,
-          "reach": 102,
+          "count": 54,
+          "reach": 103,
           "is_ces": true
         },
         {
@@ -7202,8 +7256,8 @@
         {
           "person_id": "angus-burgin",
           "name": "Angus Burgin",
-          "count": 6,
-          "reach": 6,
+          "count": 7,
+          "reach": 50,
           "is_ces": true
         },
         {
@@ -7293,15 +7347,15 @@
         },
         {
           "source": "Other",
-          "count": 120,
-          "reach": 204,
+          "count": 122,
+          "reach": 249,
           "is_other": true
         }
       ],
       "source_types": [
         {
           "source_type": "online news",
-          "count": 106
+          "count": 108
         },
         {
           "source_type": "social network",
@@ -7334,11 +7388,11 @@
           "row_label": "Yuen Yuen Ang",
           "person_id": "yuen-yuen-ang",
           "is_ces": true,
-          "positive": 6,
+          "positive": 7,
           "neutral": 11,
           "negative": 0,
           "unknown": 36,
-          "total": 53
+          "total": 54
         },
         {
           "row_label": "Louis Hyman",
@@ -7365,10 +7419,10 @@
           "person_id": "angus-burgin",
           "is_ces": true,
           "positive": 1,
-          "neutral": 1,
+          "neutral": 2,
           "negative": 0,
           "unknown": 4,
-          "total": 6
+          "total": 7
         },
         {
           "row_label": "Steven Teles",
@@ -7434,11 +7488,11 @@
       "source_type_sentiment_crosstab": [
         {
           "row_label": "online news",
-          "positive": 13,
-          "neutral": 31,
+          "positive": 14,
+          "neutral": 32,
           "negative": 1,
           "unknown": 61,
-          "total": 106
+          "total": 108
         },
         {
           "row_label": "social network",
@@ -7524,6 +7578,16 @@
         },
         "positive": {
           "stories": [
+            {
+              "id": 2719,
+              "person": "Yuen Yuen Ang",
+              "person_id": "yuen-yuen-ang",
+              "is_ces": true,
+              "title": "Ad Astra, Pakistan",
+              "url": "https://www.dawn.com/news/2050030/ad-astra-pakistan",
+              "source": "Dawn.com",
+              "date": "2026-12-08"
+            },
             {
               "id": 1938,
               "person": "Trevor Brown",
@@ -7773,6 +7837,10 @@
               "count": 3
             },
             {
+              "keyphrase": "country",
+              "count": 2
+            },
+            {
               "keyphrase": "democracy",
               "count": 2
             },
@@ -7790,10 +7858,6 @@
             },
             {
               "keyphrase": "aei fellowship program awards",
-              "count": 2
-            },
-            {
-              "keyphrase": "affirmative action",
               "count": 2
             }
           ]

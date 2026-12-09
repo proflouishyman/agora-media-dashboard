@@ -435,25 +435,25 @@
     "photo_url": null,
     "categories": [],
     "is_ces": false,
-    "mentions_total": 89,
+    "mentions_total": 90,
     "mentions_in_digest": 0,
-    "reach_proxy": 116,
+    "reach_proxy": 117,
     "first_mention_date": "2026-09-14",
-    "last_mention_date": "2026-09-18",
+    "last_mention_date": "2026-12-09",
     "sentiment": {
       "positive": 0,
       "neutral": 0,
       "negative": 0,
-      "unknown": 89
+      "unknown": 90
     },
     "top_sources": [
       {
-        "source": "Youtube",
+        "source": "Twitter",
         "count": 7
       },
       {
-        "source": "Twitter",
-        "count": 6
+        "source": "Youtube",
+        "count": 7
       },
       {
         "source": "Springer",
@@ -526,8 +526,8 @@
       },
       {
         "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       }
     ]
   },
@@ -1185,13 +1185,13 @@
       "Core Faculty"
     ],
     "is_ces": true,
-    "mentions_total": 53,
-    "mentions_in_digest": 35,
-    "reach_proxy": 102,
+    "mentions_total": 54,
+    "mentions_in_digest": 36,
+    "reach_proxy": 103,
     "first_mention_date": "2026-07-04",
-    "last_mention_date": "2026-12-07",
+    "last_mention_date": "2026-12-08",
     "sentiment": {
-      "positive": 6,
+      "positive": 7,
       "neutral": 11,
       "negative": 0,
       "unknown": 36
@@ -1276,8 +1276,8 @@
       },
       {
         "week_start": "2026-12-07",
-        "count": 3,
-        "reach": 5
+        "count": 4,
+        "reach": 6
       }
     ]
   },
@@ -2363,16 +2363,16 @@
       "Core Faculty"
     ],
     "is_ces": false,
-    "mentions_total": 24,
-    "mentions_in_digest": 21,
-    "reach_proxy": 43,
+    "mentions_total": 25,
+    "mentions_in_digest": 22,
+    "reach_proxy": 44,
     "first_mention_date": "2026-07-04",
-    "last_mention_date": "2026-12-07",
+    "last_mention_date": "2026-12-08",
     "sentiment": {
       "positive": 9,
       "neutral": 7,
       "negative": 0,
-      "unknown": 8
+      "unknown": 9
     },
     "top_sources": [
       {
@@ -2392,8 +2392,8 @@
         "count": 2
       },
       {
-        "source": "Bluesky",
-        "count": 1
+        "source": "Youtube",
+        "count": 2
       }
     ],
     "weekly": [
@@ -2454,8 +2454,8 @@
       },
       {
         "week_start": "2026-12-07",
-        "count": 1,
-        "reach": 1
+        "count": 2,
+        "reach": 2
       }
     ]
   },
@@ -2575,14 +2575,14 @@
     "photo_url": null,
     "categories": [],
     "is_ces": false,
-    "mentions_total": 20,
-    "mentions_in_digest": 13,
-    "reach_proxy": 22,
+    "mentions_total": 21,
+    "mentions_in_digest": 14,
+    "reach_proxy": 23,
     "first_mention_date": "2026-08-01",
-    "last_mention_date": "2026-11-28",
+    "last_mention_date": "2026-12-09",
     "sentiment": {
       "positive": 5,
-      "neutral": 4,
+      "neutral": 5,
       "negative": 0,
       "unknown": 11
     },
@@ -2666,8 +2666,8 @@
       },
       {
         "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       }
     ]
   },
@@ -5024,6 +5024,114 @@
     ]
   },
   {
+    "id": "angus-burgin",
+    "name": "Angus Burgin",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Associate Professor of History at Johns Hopkins University",
+    "profile_url": "https://snfagora.jhu.edu/directory/angus-burgin/",
+    "photo_url": null,
+    "categories": [
+      "Affiliated Faculty"
+    ],
+    "is_ces": true,
+    "mentions_total": 7,
+    "mentions_in_digest": 6,
+    "reach_proxy": 50,
+    "first_mention_date": "2026-07-16",
+    "last_mention_date": "2026-12-09",
+    "sentiment": {
+      "positive": 1,
+      "neutral": 2,
+      "negative": 0,
+      "unknown": 4
+    },
+    "top_sources": [
+      {
+        "source": "AOL",
+        "count": 1
+      },
+      {
+        "source": "Agencia EFE",
+        "count": 1
+      },
+      {
+        "source": "Modern Intellectual History (Cambridge)",
+        "count": 1
+      },
+      {
+        "source": "Next City",
+        "count": 1
+      },
+      {
+        "source": "Substack",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 2,
+        "reach": 45
+      }
+    ]
+  },
+  {
     "id": "ben-cardin",
     "name": "Ben Cardin",
     "kind": "faculty",
@@ -5448,114 +5556,6 @@
         "week_start": "2026-12-07",
         "count": 0,
         "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "angus-burgin",
-    "name": "Angus Burgin",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Associate Professor of History at Johns Hopkins University",
-    "profile_url": "https://snfagora.jhu.edu/directory/angus-burgin/",
-    "photo_url": null,
-    "categories": [
-      "Affiliated Faculty"
-    ],
-    "is_ces": true,
-    "mentions_total": 6,
-    "mentions_in_digest": 6,
-    "reach_proxy": 6,
-    "first_mention_date": "2026-07-16",
-    "last_mention_date": "2026-12-08",
-    "sentiment": {
-      "positive": 1,
-      "neutral": 1,
-      "negative": 0,
-      "unknown": 4
-    },
-    "top_sources": [
-      {
-        "source": "AOL",
-        "count": 1
-      },
-      {
-        "source": "Agencia EFE",
-        "count": 1
-      },
-      {
-        "source": "Modern Intellectual History (Cambridge)",
-        "count": 1
-      },
-      {
-        "source": "Next City",
-        "count": 1
-      },
-      {
-        "source": "Substack",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 1,
-        "reach": 1
       }
     ]
   },
@@ -7430,6 +7430,104 @@
     ]
   },
   {
+    "id": "higher-education",
+    "name": "Higher Education",
+    "kind": "unmatched",
+    "tracked": false,
+    "title": "",
+    "profile_url": null,
+    "photo_url": null,
+    "categories": [],
+    "is_ces": false,
+    "mentions_total": 3,
+    "mentions_in_digest": 0,
+    "reach_proxy": 3,
+    "first_mention_date": "2026-12-08",
+    "last_mention_date": "2026-12-09",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "unknown": 3
+    },
+    "top_sources": [
+      {
+        "source": "8DaysTV",
+        "count": 1
+      },
+      {
+        "source": "Springer",
+        "count": 1
+      },
+      {
+        "source": "Wisevoter",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 3,
+        "reach": 3
+      }
+    ]
+  },
+  {
     "id": "john-sarbanes",
     "name": "John Sarbanes",
     "kind": "faculty",
@@ -8398,6 +8496,198 @@
         "week_start": "2026-12-07",
         "count": 0,
         "reach": 0
+      }
+    ]
+  },
+  {
+    "id": "federal-research-funding",
+    "name": "federal research funding",
+    "kind": "unmatched",
+    "tracked": false,
+    "title": "",
+    "profile_url": null,
+    "photo_url": null,
+    "categories": [],
+    "is_ces": false,
+    "mentions_total": 3,
+    "mentions_in_digest": 0,
+    "reach_proxy": 3,
+    "first_mention_date": "2026-12-08",
+    "last_mention_date": "2026-12-09",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "unknown": 3
+    },
+    "top_sources": [
+      {
+        "source": "Bioengineer.org",
+        "count": 1
+      },
+      {
+        "source": "Scienmag Science Magazine",
+        "count": 1
+      },
+      {
+        "source": "The Daily Cardinal",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 3,
+        "reach": 3
+      }
+    ]
+  },
+  {
+    "id": "agora",
+    "name": "Agora",
+    "kind": "unmatched",
+    "tracked": false,
+    "title": "",
+    "profile_url": null,
+    "photo_url": null,
+    "categories": [],
+    "is_ces": false,
+    "mentions_total": 2,
+    "mentions_in_digest": 0,
+    "reach_proxy": 2,
+    "first_mention_date": "2026-09-26",
+    "last_mention_date": "2026-12-08",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "unknown": 2
+    },
+    "top_sources": [
+      {
+        "source": "A Tarde",
+        "count": 1
+      },
+      {
+        "source": "Youtube",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 1,
+        "reach": 1
       }
     ]
   },
@@ -10914,6 +11204,100 @@
     ]
   },
   {
+    "id": "higher-education",
+    "name": "higher education",
+    "kind": "unmatched",
+    "tracked": false,
+    "title": "",
+    "profile_url": null,
+    "photo_url": null,
+    "categories": [],
+    "is_ces": false,
+    "mentions_total": 2,
+    "mentions_in_digest": 0,
+    "reach_proxy": 2,
+    "first_mention_date": "2026-12-08",
+    "last_mention_date": "2026-12-08",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "unknown": 2
+    },
+    "top_sources": [
+      {
+        "source": "Florida Politics",
+        "count": 1
+      },
+      {
+        "source": "Substack",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 2,
+        "reach": 2
+      }
+    ]
+  },
+  {
     "id": "unidentified-visiting-fellow",
     "name": "(unidentified Visiting Fellow)",
     "kind": "unmatched",
@@ -11127,96 +11511,6 @@
         "week_start": "2026-09-21",
         "count": 0,
         "reach": 0
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "agora",
-    "name": "Agora",
-    "kind": "unmatched",
-    "tracked": false,
-    "title": "",
-    "profile_url": null,
-    "photo_url": null,
-    "categories": [],
-    "is_ces": false,
-    "mentions_total": 1,
-    "mentions_in_digest": 0,
-    "reach_proxy": 1,
-    "first_mention_date": "2026-09-26",
-    "last_mention_date": "2026-09-26",
-    "sentiment": {
-      "positive": 0,
-      "neutral": 0,
-      "negative": 0,
-      "unknown": 1
-    },
-    "top_sources": [
-      {
-        "source": "A Tarde",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 1,
-        "reach": 1
       },
       {
         "week_start": "2026-09-28",
