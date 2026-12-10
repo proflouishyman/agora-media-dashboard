@@ -329,13 +329,13 @@
       "Continuing Faculty + Fellows"
     ],
     "is_ces": false,
-    "mentions_total": 144,
-    "mentions_in_digest": 63,
-    "reach_proxy": 1295,
+    "mentions_total": 146,
+    "mentions_in_digest": 65,
+    "reach_proxy": 1299,
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-07",
+    "last_mention_date": "2026-12-09",
     "sentiment": {
-      "positive": 14,
+      "positive": 16,
       "neutral": 19,
       "negative": 9,
       "unknown": 102
@@ -351,7 +351,7 @@
       },
       {
         "source": "Youtube",
-        "count": 11
+        "count": 12
       },
       {
         "source": "Gazeta Wyborcza",
@@ -420,8 +420,8 @@
       },
       {
         "week_start": "2026-12-07",
-        "count": 2,
-        "reach": 2
+        "count": 4,
+        "reach": 6
       }
     ]
   },
@@ -435,21 +435,21 @@
     "photo_url": null,
     "categories": [],
     "is_ces": false,
-    "mentions_total": 90,
+    "mentions_total": 91,
     "mentions_in_digest": 0,
-    "reach_proxy": 117,
+    "reach_proxy": 119,
     "first_mention_date": "2026-09-14",
     "last_mention_date": "2026-12-09",
     "sentiment": {
       "positive": 0,
       "neutral": 0,
       "negative": 0,
-      "unknown": 90
+      "unknown": 91
     },
     "top_sources": [
       {
         "source": "Twitter",
-        "count": 7
+        "count": 8
       },
       {
         "source": "Youtube",
@@ -526,8 +526,8 @@
       },
       {
         "week_start": "2026-12-07",
-        "count": 1,
-        "reach": 1
+        "count": 2,
+        "reach": 3
       }
     ]
   },
@@ -543,16 +543,16 @@
       "Core Faculty"
     ],
     "is_ces": false,
-    "mentions_total": 82,
-    "mentions_in_digest": 22,
-    "reach_proxy": 425,
+    "mentions_total": 85,
+    "mentions_in_digest": 25,
+    "reach_proxy": 428,
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-04",
+    "last_mention_date": "2026-12-10",
     "sentiment": {
-      "positive": 13,
+      "positive": 15,
       "neutral": 8,
       "negative": 0,
-      "unknown": 61
+      "unknown": 62
     },
     "top_sources": [
       {
@@ -564,15 +564,15 @@
         "count": 4
       },
       {
+        "source": "Youtube",
+        "count": 4
+      },
+      {
         "source": "LinkedIn",
         "count": 3
       },
       {
         "source": "Substack",
-        "count": 2
-      },
-      {
-        "source": "Twitter (x.com)",
         "count": 2
       }
     ],
@@ -634,8 +634,8 @@
       },
       {
         "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
+        "count": 3,
+        "reach": 3
       }
     ]
   },
@@ -1077,16 +1077,16 @@
       "Continuing Faculty + Fellows"
     ],
     "is_ces": false,
-    "mentions_total": 58,
-    "mentions_in_digest": 25,
-    "reach_proxy": 249,
+    "mentions_total": 60,
+    "mentions_in_digest": 26,
+    "reach_proxy": 251,
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-11-24",
+    "last_mention_date": "2026-12-10",
     "sentiment": {
       "positive": 2,
       "neutral": 18,
       "negative": 2,
-      "unknown": 36
+      "unknown": 38
     },
     "top_sources": [
       {
@@ -1168,8 +1168,8 @@
       },
       {
         "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
+        "count": 2,
+        "reach": 2
       }
     ]
   },
@@ -1604,6 +1604,114 @@
     ]
   },
   {
+    "id": "scott-warren",
+    "name": "Scott Warren",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "SNF Agora Fellow",
+    "profile_url": "https://snfagora.jhu.edu/directory/scott-warren/",
+    "photo_url": "images/people/scott-warren.jpg",
+    "categories": [
+      "Continuing Faculty + Fellows"
+    ],
+    "is_ces": false,
+    "mentions_total": 36,
+    "mentions_in_digest": 26,
+    "reach_proxy": 2966,
+    "first_mention_date": "2026-07-02",
+    "last_mention_date": "2026-12-09",
+    "sentiment": {
+      "positive": 8,
+      "neutral": 11,
+      "negative": 0,
+      "unknown": 17
+    },
+    "top_sources": [
+      {
+        "source": "LinkedIn",
+        "count": 10
+      },
+      {
+        "source": "Twitter",
+        "count": 5
+      },
+      {
+        "source": "Youtube",
+        "count": 3
+      },
+      {
+        "source": "Instagram",
+        "count": 2
+      },
+      {
+        "source": "American Enterprise Institute - AEI",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 2,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 2,
+        "reach": 7
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 2,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 8,
+        "reach": 2916
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 5,
+        "reach": 16
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 2,
+        "reach": 3
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 3,
+        "reach": 4
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 2,
+        "reach": 2
+      }
+    ]
+  },
+  {
     "id": "namesake-noise-match-hopkins-agora",
     "name": "Namesake/noise match: Hopkins, agora",
     "kind": "unmatched",
@@ -1691,114 +1799,6 @@
         "week_start": "2026-11-16",
         "count": 0,
         "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "scott-warren",
-    "name": "Scott Warren",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "SNF Agora Fellow",
-    "profile_url": "https://snfagora.jhu.edu/directory/scott-warren/",
-    "photo_url": "images/people/scott-warren.jpg",
-    "categories": [
-      "Continuing Faculty + Fellows"
-    ],
-    "is_ces": false,
-    "mentions_total": 34,
-    "mentions_in_digest": 25,
-    "reach_proxy": 2964,
-    "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-11-20",
-    "sentiment": {
-      "positive": 8,
-      "neutral": 10,
-      "negative": 0,
-      "unknown": 16
-    },
-    "top_sources": [
-      {
-        "source": "LinkedIn",
-        "count": 8
-      },
-      {
-        "source": "Twitter",
-        "count": 5
-      },
-      {
-        "source": "Youtube",
-        "count": 3
-      },
-      {
-        "source": "Instagram",
-        "count": 2
-      },
-      {
-        "source": "American Enterprise Institute - AEI",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 2,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 2,
-        "reach": 7
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 2,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 8,
-        "reach": 2916
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 5,
-        "reach": 16
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 2,
-        "reach": 3
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 3,
-        "reach": 4
       },
       {
         "week_start": "2026-11-23",
@@ -2575,14 +2575,14 @@
     "photo_url": null,
     "categories": [],
     "is_ces": false,
-    "mentions_total": 21,
-    "mentions_in_digest": 14,
-    "reach_proxy": 23,
+    "mentions_total": 22,
+    "mentions_in_digest": 15,
+    "reach_proxy": 24,
     "first_mention_date": "2026-08-01",
     "last_mention_date": "2026-12-09",
     "sentiment": {
       "positive": 5,
-      "neutral": 5,
+      "neutral": 6,
       "negative": 0,
       "unknown": 11
     },
@@ -2666,8 +2666,8 @@
       },
       {
         "week_start": "2026-12-07",
-        "count": 1,
-        "reach": 1
+        "count": 2,
+        "reach": 2
       }
     ]
   },
@@ -3416,6 +3416,114 @@
     ]
   },
   {
+    "id": "andre-nogueira",
+    "name": "André Nogueira",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Assistant Professor, Johns Hopkins School of Nursing",
+    "profile_url": "https://snfagora.jhu.edu/directory/andre-nogueira/",
+    "photo_url": null,
+    "categories": [
+      "Affiliated Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 13,
+    "mentions_in_digest": 0,
+    "reach_proxy": 15,
+    "first_mention_date": "2026-07-02",
+    "last_mention_date": "2026-12-10",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "unknown": 12
+    },
+    "top_sources": [
+      {
+        "source": "G1",
+        "count": 3
+      },
+      {
+        "source": "Acritica",
+        "count": 2
+      },
+      {
+        "source": "Agência GBC",
+        "count": 1
+      },
+      {
+        "source": "Brasil em Folhas",
+        "count": 1
+      },
+      {
+        "source": "Diário de Coimbra",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 2,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 2,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 6,
+        "reach": 9
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 1,
+        "reach": 1
+      }
+    ]
+  },
+  {
     "id": "dylan-selterman",
     "name": "Dylan Selterman",
     "kind": "faculty",
@@ -3618,114 +3726,6 @@
         "week_start": "2026-11-23",
         "count": 1,
         "reach": 1
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "andre-nogueira",
-    "name": "André Nogueira",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Assistant Professor, Johns Hopkins School of Nursing",
-    "profile_url": "https://snfagora.jhu.edu/directory/andre-nogueira/",
-    "photo_url": null,
-    "categories": [
-      "Affiliated Faculty"
-    ],
-    "is_ces": false,
-    "mentions_total": 12,
-    "mentions_in_digest": 0,
-    "reach_proxy": 14,
-    "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-06",
-    "sentiment": {
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "unknown": 11
-    },
-    "top_sources": [
-      {
-        "source": "G1",
-        "count": 3
-      },
-      {
-        "source": "Acritica",
-        "count": 1
-      },
-      {
-        "source": "Agência GBC",
-        "count": 1
-      },
-      {
-        "source": "Brasil em Folhas",
-        "count": 1
-      },
-      {
-        "source": "Diário de Coimbra",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 2,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 2,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 6,
-        "reach": 9
       },
       {
         "week_start": "2026-11-30",
@@ -4060,6 +4060,114 @@
     ]
   },
   {
+    "id": "mara-karlin",
+    "name": "Mara Karlin",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Director of the Foreign Policy Institute at Johns Hopkins School of Advanced International Studies",
+    "profile_url": "https://snfagora.jhu.edu/directory/mara-karlin/",
+    "photo_url": null,
+    "categories": [
+      "Affiliated Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 11,
+    "mentions_in_digest": 5,
+    "reach_proxy": 89,
+    "first_mention_date": "2026-07-19",
+    "last_mention_date": "2026-12-09",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 6,
+      "negative": 0,
+      "unknown": 5
+    },
+    "top_sources": [
+      {
+        "source": "Youtube",
+        "count": 2
+      },
+      {
+        "source": "Council on Foreign Relations",
+        "count": 1
+      },
+      {
+        "source": "EUROPE SAYS",
+        "count": 1
+      },
+      {
+        "source": "Eratóstenes Araújo",
+        "count": 1
+      },
+      {
+        "source": "L'Italia e il Mondo",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 2,
+        "reach": 4
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 1,
+        "reach": 1
+      }
+    ]
+  },
+  {
     "id": "namesake-noise-match-johns-hopkins-university-president",
     "name": "Namesake/noise match: Johns Hopkins, University President",
     "kind": "unmatched",
@@ -4240,114 +4348,6 @@
         "week_start": "2026-10-26",
         "count": 2,
         "reach": 2
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "mara-karlin",
-    "name": "Mara Karlin",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Director of the Foreign Policy Institute at Johns Hopkins School of Advanced International Studies",
-    "profile_url": "https://snfagora.jhu.edu/directory/mara-karlin/",
-    "photo_url": null,
-    "categories": [
-      "Affiliated Faculty"
-    ],
-    "is_ces": false,
-    "mentions_total": 10,
-    "mentions_in_digest": 4,
-    "reach_proxy": 88,
-    "first_mention_date": "2026-07-19",
-    "last_mention_date": "2026-10-23",
-    "sentiment": {
-      "positive": 0,
-      "neutral": 5,
-      "negative": 0,
-      "unknown": 5
-    },
-    "top_sources": [
-      {
-        "source": "Council on Foreign Relations",
-        "count": 1
-      },
-      {
-        "source": "EUROPE SAYS",
-        "count": 1
-      },
-      {
-        "source": "Eratóstenes Araújo",
-        "count": 1
-      },
-      {
-        "source": "L'Italia e il Mondo",
-        "count": 1
-      },
-      {
-        "source": "Münchner Merkur",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 2,
-        "reach": 4
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
       },
       {
         "week_start": "2026-11-02",
@@ -4700,6 +4700,114 @@
     ]
   },
   {
+    "id": "angus-burgin",
+    "name": "Angus Burgin",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Associate Professor of History at Johns Hopkins University",
+    "profile_url": "https://snfagora.jhu.edu/directory/angus-burgin/",
+    "photo_url": null,
+    "categories": [
+      "Affiliated Faculty"
+    ],
+    "is_ces": true,
+    "mentions_total": 8,
+    "mentions_in_digest": 7,
+    "reach_proxy": 57,
+    "first_mention_date": "2026-07-16",
+    "last_mention_date": "2026-12-09",
+    "sentiment": {
+      "positive": 1,
+      "neutral": 3,
+      "negative": 0,
+      "unknown": 4
+    },
+    "top_sources": [
+      {
+        "source": "AOL",
+        "count": 1
+      },
+      {
+        "source": "Agencia EFE",
+        "count": 1
+      },
+      {
+        "source": "Medium",
+        "count": 1
+      },
+      {
+        "source": "Modern Intellectual History (Cambridge)",
+        "count": 1
+      },
+      {
+        "source": "Next City",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 3,
+        "reach": 52
+      }
+    ]
+  },
+  {
     "id": "jeanne-marie-jackson",
     "name": "Jeanne-Marie Jackson",
     "kind": "faculty",
@@ -5020,114 +5128,6 @@
         "week_start": "2026-12-07",
         "count": 0,
         "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "angus-burgin",
-    "name": "Angus Burgin",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Associate Professor of History at Johns Hopkins University",
-    "profile_url": "https://snfagora.jhu.edu/directory/angus-burgin/",
-    "photo_url": null,
-    "categories": [
-      "Affiliated Faculty"
-    ],
-    "is_ces": true,
-    "mentions_total": 7,
-    "mentions_in_digest": 6,
-    "reach_proxy": 50,
-    "first_mention_date": "2026-07-16",
-    "last_mention_date": "2026-12-09",
-    "sentiment": {
-      "positive": 1,
-      "neutral": 2,
-      "negative": 0,
-      "unknown": 4
-    },
-    "top_sources": [
-      {
-        "source": "AOL",
-        "count": 1
-      },
-      {
-        "source": "Agencia EFE",
-        "count": 1
-      },
-      {
-        "source": "Modern Intellectual History (Cambridge)",
-        "count": 1
-      },
-      {
-        "source": "Next City",
-        "count": 1
-      },
-      {
-        "source": "Substack",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 2,
-        "reach": 45
       }
     ]
   },
@@ -8782,6 +8782,102 @@
     ]
   },
   {
+    "id": "consuelo-amat",
+    "name": "Consuelo Amat",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "SNF Agora Institute Assistant Professor of Political Science",
+    "profile_url": "https://snfagora.jhu.edu/directory/consuelo-amat/",
+    "photo_url": null,
+    "categories": [
+      "Core Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 2,
+    "mentions_in_digest": 2,
+    "reach_proxy": 5,
+    "first_mention_date": "2026-10-12",
+    "last_mention_date": "2026-12-10",
+    "sentiment": {
+      "positive": 1,
+      "neutral": 0,
+      "negative": 0,
+      "unknown": 1
+    },
+    "top_sources": [
+      {
+        "source": "Phys.org",
+        "count": 1
+      },
+      {
+        "source": "The Hub",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 1,
+        "reach": 4
+      }
+    ]
+  },
+  {
     "id": "eliana-m-perrin",
     "name": "Eliana M. Perrin",
     "kind": "faculty",
@@ -12022,6 +12118,98 @@
     ]
   },
   {
+    "id": "carey-priebe",
+    "name": "Carey Priebe",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Professor of Applied Mathematics and Statistics at Johns Hopkins University",
+    "profile_url": "https://snfagora.jhu.edu/directory/carey-priebe/",
+    "photo_url": "images/people/carey-priebe.jpg",
+    "categories": [
+      "Affiliated Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 1,
+    "mentions_in_digest": 0,
+    "reach_proxy": 1,
+    "first_mention_date": "2026-12-09",
+    "last_mention_date": "2026-12-09",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "unknown": 1
+    },
+    "top_sources": [
+      {
+        "source": "Imperial College London",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 1,
+        "reach": 1
+      }
+    ]
+  },
+  {
     "id": "christopher-stout",
     "name": "Christopher Stout",
     "kind": "faculty",
@@ -12085,98 +12273,6 @@
         "week_start": "2026-11-02",
         "count": 1,
         "reach": 1
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "consuelo-amat",
-    "name": "Consuelo Amat",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "SNF Agora Institute Assistant Professor of Political Science",
-    "profile_url": "https://snfagora.jhu.edu/directory/consuelo-amat/",
-    "photo_url": null,
-    "categories": [
-      "Core Faculty"
-    ],
-    "is_ces": false,
-    "mentions_total": 1,
-    "mentions_in_digest": 1,
-    "reach_proxy": 1,
-    "first_mention_date": "2026-10-12",
-    "last_mention_date": "2026-10-12",
-    "sentiment": {
-      "positive": 0,
-      "neutral": 0,
-      "negative": 0,
-      "unknown": 1
-    },
-    "top_sources": [
-      {
-        "source": "The Hub",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
       },
       {
         "week_start": "2026-11-09",
@@ -22583,93 +22679,6 @@
     "photo_url": null,
     "categories": [
       "Continuing Faculty + Fellows"
-    ],
-    "is_ces": false,
-    "mentions_total": 0,
-    "mentions_in_digest": 0,
-    "reach_proxy": 0,
-    "first_mention_date": null,
-    "last_mention_date": null,
-    "sentiment": {
-      "positive": 0,
-      "neutral": 0,
-      "negative": 0,
-      "unknown": 0
-    },
-    "top_sources": [],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "carey-priebe",
-    "name": "Carey Priebe",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Professor of Applied Mathematics and Statistics at Johns Hopkins University",
-    "profile_url": "https://snfagora.jhu.edu/directory/carey-priebe/",
-    "photo_url": "images/people/carey-priebe.jpg",
-    "categories": [
-      "Affiliated Faculty"
     ],
     "is_ces": false,
     "mentions_total": 0,
