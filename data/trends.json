@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:05:56-05:00",
+  "generated_at": "2026-12-11T07:04:56-05:00",
   "window": {
     "start": "2026-07-02",
     "end": "2026-12-10"
@@ -7,12 +7,12 @@
   "scopes": {
     "all": {
       "totals": {
-        "mentions": 2736,
-        "in_digest": 558,
-        "reach_proxy": 14677,
+        "mentions": 2744,
+        "in_digest": 562,
+        "reach_proxy": 14690,
         "people_covered": 233,
         "people_tracked": 100,
-        "sources": 1044,
+        "sources": 1048,
         "negative": 18
       },
       "deltas": {
@@ -1167,9 +1167,9 @@
         },
         {
           "date": "2026-12-10",
-          "count": 4,
-          "reach": 7,
-          "in_digest": 2,
+          "count": 12,
+          "reach": 20,
+          "in_digest": 6,
           "observed": true
         }
       ],
@@ -1475,23 +1475,23 @@
         },
         {
           "week_start": "2026-12-07",
-          "count": 72,
-          "reach": 205,
-          "in_digest": 23,
+          "count": 80,
+          "reach": 218,
+          "in_digest": 27,
           "people": 24,
           "sentiment": {
-            "positive": 6,
-            "neutral": 12,
+            "positive": 7,
+            "neutral": 14,
             "negative": 0,
-            "unknown": 54
+            "unknown": 59
           }
         }
       ],
       "sentiment": {
-        "positive": 151,
-        "neutral": 264,
+        "positive": 152,
+        "neutral": 266,
         "negative": 18,
-        "unknown": 2303
+        "unknown": 2308
       },
       "top_people": [
         {
@@ -1509,17 +1509,17 @@
           "is_ces": false
         },
         {
+          "person_id": "anne-applebaum",
+          "name": "Anne Applebaum",
+          "count": 148,
+          "reach": 1302,
+          "is_ces": false
+        },
+        {
           "person_id": "snf-agora-institute",
           "name": "SNF Agora Institute",
           "count": 147,
           "reach": 1351,
-          "is_ces": false
-        },
-        {
-          "person_id": "anne-applebaum",
-          "name": "Anne Applebaum",
-          "count": 146,
-          "reach": 1299,
           "is_ces": false
         },
         {
@@ -1568,8 +1568,8 @@
       "top_sources": [
         {
           "source": "Twitter",
-          "count": 401,
-          "reach": 6322,
+          "count": 402,
+          "reach": 6324,
           "is_other": false
         },
         {
@@ -1586,8 +1586,8 @@
         },
         {
           "source": "LinkedIn",
-          "count": 77,
-          "reach": 80,
+          "count": 78,
+          "reach": 81,
           "is_other": false
         },
         {
@@ -1616,27 +1616,27 @@
         },
         {
           "source": "Other",
-          "count": 1695,
-          "reach": 7654,
+          "count": 1701,
+          "reach": 7664,
           "is_other": true
         }
       ],
       "source_types": [
         {
           "source_type": "online news",
-          "count": 1596
+          "count": 1601
         },
         {
           "source_type": "social network",
-          "count": 515
+          "count": 516
         },
         {
           "source_type": "blog",
-          "count": 99
+          "count": 100
         },
         {
           "source_type": "unresolved",
-          "count": 526
+          "count": 527
         }
       ],
       "negative_stories": [
@@ -1681,6 +1681,16 @@
           "total": 398
         },
         {
+          "row_label": "Anne Applebaum",
+          "person_id": "anne-applebaum",
+          "is_ces": false,
+          "positive": 16,
+          "neutral": 19,
+          "negative": 9,
+          "unknown": 104,
+          "total": 148
+        },
+        {
           "row_label": "SNF Agora Institute",
           "person_id": "snf-agora-institute",
           "is_ces": false,
@@ -1689,16 +1699,6 @@
           "negative": 3,
           "unknown": 74,
           "total": 147
-        },
-        {
-          "row_label": "Anne Applebaum",
-          "person_id": "anne-applebaum",
-          "is_ces": false,
-          "positive": 16,
-          "neutral": 19,
-          "negative": 9,
-          "unknown": 102,
-          "total": 146
         },
         {
           "row_label": "unknown",
@@ -1767,18 +1767,18 @@
           "positive": 2,
           "neutral": 18,
           "negative": 2,
-          "unknown": 38,
-          "total": 60
+          "unknown": 39,
+          "total": 61
         },
         {
           "row_label": "Yuen Yuen Ang",
           "person_id": "yuen-yuen-ang",
           "is_ces": true,
           "positive": 7,
-          "neutral": 11,
+          "neutral": 12,
           "negative": 0,
           "unknown": 36,
-          "total": 54
+          "total": 55
         },
         {
           "row_label": "Lilliana Mason",
@@ -1871,6 +1871,16 @@
           "total": 26
         },
         {
+          "row_label": "Ruth Braunstein",
+          "person_id": "ruth-braunstein",
+          "is_ces": false,
+          "positive": 10,
+          "neutral": 7,
+          "negative": 0,
+          "unknown": 9,
+          "total": 26
+        },
+        {
           "row_label": "Peter Pomerantsev",
           "person_id": "peter-pomerantsev",
           "is_ces": false,
@@ -1881,14 +1891,14 @@
           "total": 25
         },
         {
-          "row_label": "Ruth Braunstein",
-          "person_id": "ruth-braunstein",
+          "row_label": "Eliot Cohen",
+          "person_id": "eliot-cohen",
           "is_ces": false,
-          "positive": 9,
-          "neutral": 7,
+          "positive": 5,
+          "neutral": 6,
           "negative": 0,
-          "unknown": 9,
-          "total": 25
+          "unknown": 12,
+          "total": 23
         },
         {
           "row_label": "Namesake/noise match: Johns Hopkins, Higher Education",
@@ -1899,16 +1909,6 @@
           "negative": 0,
           "unknown": 23,
           "total": 23
-        },
-        {
-          "row_label": "Eliot Cohen",
-          "person_id": "eliot-cohen",
-          "is_ces": false,
-          "positive": 5,
-          "neutral": 6,
-          "negative": 0,
-          "unknown": 11,
-          "total": 22
         },
         {
           "row_label": "Amy Binder",
@@ -2071,6 +2071,16 @@
           "total": 10
         },
         {
+          "row_label": "Angus Burgin",
+          "person_id": "angus-burgin",
+          "is_ces": true,
+          "positive": 1,
+          "neutral": 4,
+          "negative": 0,
+          "unknown": 4,
+          "total": 9
+        },
+        {
           "row_label": "Namesake/noise match: Hopkins, Agora",
           "person_id": "namesake-noise-match-hopkins-agora",
           "is_ces": false,
@@ -2098,16 +2108,6 @@
           "neutral": 0,
           "negative": 0,
           "unknown": 8,
-          "total": 8
-        },
-        {
-          "row_label": "Angus Burgin",
-          "person_id": "angus-burgin",
-          "is_ces": true,
-          "positive": 1,
-          "neutral": 3,
-          "negative": 0,
-          "unknown": 4,
           "total": 8
         },
         {
@@ -2361,6 +2361,16 @@
           "total": 4
         },
         {
+          "row_label": "Consuelo Amat",
+          "person_id": "consuelo-amat",
+          "is_ces": false,
+          "positive": 1,
+          "neutral": 0,
+          "negative": 0,
+          "unknown": 2,
+          "total": 3
+        },
+        {
           "row_label": "Higher Education",
           "person_id": "higher-education",
           "is_ces": false,
@@ -2498,16 +2508,6 @@
           "neutral": 0,
           "negative": 0,
           "unknown": 2,
-          "total": 2
-        },
-        {
-          "row_label": "Consuelo Amat",
-          "person_id": "consuelo-amat",
-          "is_ces": false,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "unknown": 1,
           "total": 2
         },
         {
@@ -3995,34 +3995,34 @@
         {
           "row_label": "online news",
           "positive": 52,
-          "neutral": 165,
+          "neutral": 166,
           "negative": 6,
-          "unknown": 1373,
-          "total": 1596
+          "unknown": 1377,
+          "total": 1601
         },
         {
           "row_label": "social network",
-          "positive": 66,
+          "positive": 67,
           "neutral": 78,
           "negative": 1,
           "unknown": 370,
-          "total": 515
+          "total": 516
         },
         {
           "row_label": "blog",
           "positive": 9,
-          "neutral": 9,
+          "neutral": 10,
           "negative": 1,
           "unknown": 80,
-          "total": 99
+          "total": 100
         },
         {
           "row_label": "unresolved",
           "positive": 24,
           "neutral": 12,
           "negative": 10,
-          "unknown": 480,
-          "total": 526
+          "unknown": 481,
+          "total": 527
         }
       ],
       "sentiment_examples": {
@@ -4254,6 +4254,16 @@
         },
         "positive": {
           "stories": [
+            {
+              "id": 2748,
+              "person": "Ruth Braunstein",
+              "person_id": "ruth-braunstein",
+              "is_ces": false,
+              "title": "LinkedIn: SNF Parkway event with Robert P. Jones (Dec 15)",
+              "url": "https://www.linkedin.com/feed/update/urn:li:share:7536872522622013440",
+              "source": "LinkedIn",
+              "date": "2026-12-10"
+            },
             {
               "id": 2732,
               "person": "Consuelo Amat",
@@ -5812,12 +5822,12 @@
     },
     "ces": {
       "totals": {
-        "mentions": 189,
-        "in_digest": 126,
-        "reach_proxy": 365,
+        "mentions": 191,
+        "in_digest": 127,
+        "reach_proxy": 367,
         "people_covered": 11,
         "people_tracked": 17,
-        "sources": 114,
+        "sources": 116,
         "negative": 1
       },
       "deltas": {
@@ -6972,9 +6982,9 @@
         },
         {
           "date": "2026-12-10",
-          "count": 0,
-          "reach": 0,
-          "in_digest": 0,
+          "count": 2,
+          "reach": 2,
+          "in_digest": 1,
           "observed": true
         }
       ],
@@ -7280,13 +7290,13 @@
         },
         {
           "week_start": "2026-12-07",
-          "count": 8,
-          "reach": 59,
-          "in_digest": 5,
+          "count": 10,
+          "reach": 61,
+          "in_digest": 6,
           "people": 3,
           "sentiment": {
             "positive": 1,
-            "neutral": 4,
+            "neutral": 6,
             "negative": 0,
             "unknown": 3
           }
@@ -7294,7 +7304,7 @@
       ],
       "sentiment": {
         "positive": 24,
-        "neutral": 51,
+        "neutral": 53,
         "negative": 1,
         "unknown": 113
       },
@@ -7309,8 +7319,8 @@
         {
           "person_id": "yuen-yuen-ang",
           "name": "Yuen Yuen Ang",
-          "count": 54,
-          "reach": 103,
+          "count": 55,
+          "reach": 104,
           "is_ces": true
         },
         {
@@ -7323,8 +7333,8 @@
         {
           "person_id": "angus-burgin",
           "name": "Angus Burgin",
-          "count": 8,
-          "reach": 57,
+          "count": 9,
+          "reach": 58,
           "is_ces": true
         },
         {
@@ -7421,15 +7431,15 @@
         },
         {
           "source": "Other",
-          "count": 123,
-          "reach": 256,
+          "count": 125,
+          "reach": 258,
           "is_other": true
         }
       ],
       "source_types": [
         {
           "source_type": "online news",
-          "count": 109
+          "count": 110
         },
         {
           "source_type": "social network",
@@ -7437,7 +7447,7 @@
         },
         {
           "source_type": "blog",
-          "count": 8
+          "count": 9
         },
         {
           "source_type": "unresolved",
@@ -7463,10 +7473,10 @@
           "person_id": "yuen-yuen-ang",
           "is_ces": true,
           "positive": 7,
-          "neutral": 11,
+          "neutral": 12,
           "negative": 0,
           "unknown": 36,
-          "total": 54
+          "total": 55
         },
         {
           "row_label": "Louis Hyman",
@@ -7483,10 +7493,10 @@
           "person_id": "angus-burgin",
           "is_ces": true,
           "positive": 1,
-          "neutral": 3,
+          "neutral": 4,
           "negative": 0,
           "unknown": 4,
-          "total": 8
+          "total": 9
         },
         {
           "row_label": "Jeanne-Marie Jackson",
@@ -7563,10 +7573,10 @@
         {
           "row_label": "online news",
           "positive": 14,
-          "neutral": 33,
+          "neutral": 34,
           "negative": 1,
           "unknown": 61,
-          "total": 109
+          "total": 110
         },
         {
           "row_label": "social network",
@@ -7579,10 +7589,10 @@
         {
           "row_label": "blog",
           "positive": 2,
-          "neutral": 2,
+          "neutral": 3,
           "negative": 0,
           "unknown": 4,
-          "total": 8
+          "total": 9
         },
         {
           "row_label": "unresolved",

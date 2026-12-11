@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T07:05:56-05:00",
-  "generated_date": "2026-12-10",
+  "generated_at": "2026-12-11T07:04:56-05:00",
+  "generated_date": "2026-12-11",
   "pipeline_live_since": "2026-07-31",
   "db_snapshot": {
     "first_mention_date": "2026-07-02",
@@ -168,8 +168,8 @@
       "2026-12-09",
       "2026-12-10"
     ],
-    "total_mentions": 2736,
-    "total_raw_documents": 18137,
+    "total_mentions": 2744,
+    "total_raw_documents": 18188,
     "total_tracked_people": 100,
     "total_ces_people": 17
   },
@@ -177,19 +177,19 @@
     "all": {
       "label": "SNF Agora Institute",
       "people": 100,
-      "mentions": 2736
+      "mentions": 2744
     },
     "ces": {
       "label": "Center for Economy and Society",
       "people": 17,
-      "mentions": 189
+      "mentions": 191
     }
   },
   "data_quality": {
     "mentions_missing_url": 394,
     "mentions_no_text_captured": 90,
-    "mentions_sentiment_unknown": 2303,
-    "mentions_shareable": 2323,
+    "mentions_sentiment_unknown": 2308,
+    "mentions_shareable": 2331,
     "unmatched_persons": [
       {
         "person": "Johns Hopkins",
@@ -236,12 +236,12 @@
         "mentions": 26
       },
       {
-        "person": "Namesake/noise match: Johns Hopkins, Higher Education",
+        "person": "Eliot Cohen",
         "mentions": 23
       },
       {
-        "person": "Eliot Cohen",
-        "mentions": 22
+        "person": "Namesake/noise match: Johns Hopkins, Higher Education",
+        "mentions": 23
       },
       {
         "person": "Namesake/noise match: agora, Johns Hopkins",
