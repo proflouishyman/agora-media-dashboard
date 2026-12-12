@@ -223,21 +223,21 @@
       "Continuing Faculty + Fellows"
     ],
     "is_ces": false,
-    "mentions_total": 148,
-    "mentions_in_digest": 66,
-    "reach_proxy": 1302,
+    "mentions_total": 150,
+    "mentions_in_digest": 67,
+    "reach_proxy": 1304,
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-10",
+    "last_mention_date": "2026-12-11",
     "sentiment": {
       "positive": 16,
-      "neutral": 19,
+      "neutral": 20,
       "negative": 9,
-      "unknown": 104
+      "unknown": 105
     },
     "top_sources": [
       {
         "source": "Twitter",
-        "count": 35
+        "count": 36
       },
       {
         "source": "Substack",
@@ -314,8 +314,8 @@
       },
       {
         "week_start": "2026-12-07",
-        "count": 6,
-        "reach": 9
+        "count": 8,
+        "reach": 11
       }
     ]
   },
@@ -757,21 +757,21 @@
       "Core Faculty"
     ],
     "is_ces": true,
-    "mentions_total": 72,
-    "mentions_in_digest": 50,
-    "reach_proxy": 118,
+    "mentions_total": 73,
+    "mentions_in_digest": 51,
+    "reach_proxy": 119,
     "first_mention_date": "2026-07-04",
-    "last_mention_date": "2026-12-07",
+    "last_mention_date": "2026-12-11",
     "sentiment": {
       "positive": 5,
-      "neutral": 17,
+      "neutral": 18,
       "negative": 1,
       "unknown": 49
     },
     "top_sources": [
       {
         "source": "Youtube",
-        "count": 11
+        "count": 12
       },
       {
         "source": "The New York Times",
@@ -848,8 +848,8 @@
       },
       {
         "week_start": "2026-12-07",
-        "count": 1,
-        "reach": 1
+        "count": 2,
+        "reach": 2
       }
     ]
   },
@@ -1185,16 +1185,16 @@
       "Core Faculty"
     ],
     "is_ces": true,
-    "mentions_total": 55,
+    "mentions_total": 56,
     "mentions_in_digest": 37,
-    "reach_proxy": 104,
+    "reach_proxy": 105,
     "first_mention_date": "2026-07-04",
-    "last_mention_date": "2026-12-10",
+    "last_mention_date": "2026-12-11",
     "sentiment": {
       "positive": 7,
       "neutral": 12,
       "negative": 0,
-      "unknown": 36
+      "unknown": 37
     },
     "top_sources": [
       {
@@ -1276,8 +1276,8 @@
       },
       {
         "week_start": "2026-12-07",
-        "count": 5,
-        "reach": 7
+        "count": 6,
+        "reach": 8
       }
     ]
   },
@@ -1615,13 +1615,13 @@
       "Continuing Faculty + Fellows"
     ],
     "is_ces": false,
-    "mentions_total": 36,
-    "mentions_in_digest": 26,
-    "reach_proxy": 2966,
+    "mentions_total": 37,
+    "mentions_in_digest": 27,
+    "reach_proxy": 2967,
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-09",
+    "last_mention_date": "2026-12-11",
     "sentiment": {
-      "positive": 8,
+      "positive": 9,
       "neutral": 11,
       "negative": 0,
       "unknown": 17
@@ -1629,7 +1629,7 @@
     "top_sources": [
       {
         "source": "LinkedIn",
-        "count": 10
+        "count": 11
       },
       {
         "source": "Twitter",
@@ -1706,8 +1706,8 @@
       },
       {
         "week_start": "2026-12-07",
-        "count": 2,
-        "reach": 2
+        "count": 3,
+        "reach": 3
       }
     ]
   },
@@ -2138,6 +2138,114 @@
     ]
   },
   {
+    "id": "ruth-braunstein",
+    "name": "Ruth Braunstein",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "SNF Agora Institute Professor of Sociology",
+    "profile_url": "https://snfagora.jhu.edu/directory/ruth-braunstein/",
+    "photo_url": null,
+    "categories": [
+      "Core Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 27,
+    "mentions_in_digest": 24,
+    "reach_proxy": 46,
+    "first_mention_date": "2026-07-04",
+    "last_mention_date": "2026-12-11",
+    "sentiment": {
+      "positive": 10,
+      "neutral": 8,
+      "negative": 0,
+      "unknown": 9
+    },
+    "top_sources": [
+      {
+        "source": "LinkedIn",
+        "count": 5
+      },
+      {
+        "source": "Baltimore Fishbowl",
+        "count": 4
+      },
+      {
+        "source": "The Johns Hopkins News-Letter",
+        "count": 2
+      },
+      {
+        "source": "Twitter",
+        "count": 2
+      },
+      {
+        "source": "Youtube",
+        "count": 2
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 4,
+        "reach": 6
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 5,
+        "reach": 5
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 4,
+        "reach": 4
+      }
+    ]
+  },
+  {
     "id": "namesake-noise-match-agora-hopkins",
     "name": "Namesake/noise match: agora, Hopkins",
     "kind": "unmatched",
@@ -2244,114 +2352,6 @@
     ]
   },
   {
-    "id": "ruth-braunstein",
-    "name": "Ruth Braunstein",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "SNF Agora Institute Professor of Sociology",
-    "profile_url": "https://snfagora.jhu.edu/directory/ruth-braunstein/",
-    "photo_url": null,
-    "categories": [
-      "Core Faculty"
-    ],
-    "is_ces": false,
-    "mentions_total": 26,
-    "mentions_in_digest": 23,
-    "reach_proxy": 45,
-    "first_mention_date": "2026-07-04",
-    "last_mention_date": "2026-12-10",
-    "sentiment": {
-      "positive": 10,
-      "neutral": 7,
-      "negative": 0,
-      "unknown": 9
-    },
-    "top_sources": [
-      {
-        "source": "LinkedIn",
-        "count": 5
-      },
-      {
-        "source": "Baltimore Fishbowl",
-        "count": 3
-      },
-      {
-        "source": "The Johns Hopkins News-Letter",
-        "count": 2
-      },
-      {
-        "source": "Twitter",
-        "count": 2
-      },
-      {
-        "source": "Youtube",
-        "count": 2
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 4,
-        "reach": 6
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 5,
-        "reach": 5
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 3,
-        "reach": 3
-      }
-    ]
-  },
-  {
     "id": "peter-pomerantsev",
     "name": "Peter Pomerantsev",
     "kind": "faculty",
@@ -2363,21 +2363,21 @@
       "Continuing Faculty + Fellows"
     ],
     "is_ces": false,
-    "mentions_total": 25,
+    "mentions_total": 26,
     "mentions_in_digest": 13,
-    "reach_proxy": 45,
+    "reach_proxy": 46,
     "first_mention_date": "2026-08-12",
-    "last_mention_date": "2026-12-08",
+    "last_mention_date": "2026-12-11",
     "sentiment": {
       "positive": 4,
       "neutral": 1,
       "negative": 0,
-      "unknown": 20
+      "unknown": 21
     },
     "top_sources": [
       {
         "source": "Twitter",
-        "count": 9
+        "count": 10
       },
       {
         "source": "Youtube",
@@ -2454,8 +2454,8 @@
       },
       {
         "week_start": "2026-12-07",
-        "count": 2,
-        "reach": 2
+        "count": 3,
+        "reach": 3
       }
     ]
   },
@@ -2469,14 +2469,14 @@
     "photo_url": null,
     "categories": [],
     "is_ces": false,
-    "mentions_total": 23,
-    "mentions_in_digest": 15,
-    "reach_proxy": 25,
+    "mentions_total": 24,
+    "mentions_in_digest": 16,
+    "reach_proxy": 28,
     "first_mention_date": "2026-08-01",
-    "last_mention_date": "2026-12-10",
+    "last_mention_date": "2026-12-11",
     "sentiment": {
       "positive": 5,
-      "neutral": 6,
+      "neutral": 7,
       "negative": 0,
       "unknown": 12
     },
@@ -2560,8 +2560,8 @@
       },
       {
         "week_start": "2026-12-07",
-        "count": 3,
-        "reach": 3
+        "count": 4,
+        "reach": 6
       }
     ]
   },
@@ -3210,6 +3210,114 @@
     ]
   },
   {
+    "id": "emily-white",
+    "name": "Emily White",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "SNF Agora Fellow, Impact Concerts & Data",
+    "profile_url": "https://snfagora.jhu.edu/directory/emily-white/",
+    "photo_url": "images/people/emily-white.jpeg",
+    "categories": [
+      "Continuing Faculty + Fellows"
+    ],
+    "is_ces": false,
+    "mentions_total": 14,
+    "mentions_in_digest": 3,
+    "reach_proxy": 14,
+    "first_mention_date": "2026-07-17",
+    "last_mention_date": "2026-12-11",
+    "sentiment": {
+      "positive": 2,
+      "neutral": 0,
+      "negative": 0,
+      "unknown": 12
+    },
+    "top_sources": [
+      {
+        "source": "WAND-TV",
+        "count": 8
+      },
+      {
+        "source": "The Berkshire Edge",
+        "count": 2
+      },
+      {
+        "source": "LinkedIn",
+        "count": 1
+      },
+      {
+        "source": "Substack (Friday Power Lunch)",
+        "count": 1
+      },
+      {
+        "source": "Youtube",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 2,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 1,
+        "reach": 1
+      }
+    ]
+  },
+  {
     "id": "jeremy-wallace",
     "name": "Jeremy Wallace",
     "kind": "faculty",
@@ -3623,114 +3731,6 @@
         "week_start": "2026-11-30",
         "count": 0,
         "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "emily-white",
-    "name": "Emily White",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "SNF Agora Fellow, Impact Concerts & Data",
-    "profile_url": "https://snfagora.jhu.edu/directory/emily-white/",
-    "photo_url": "images/people/emily-white.jpeg",
-    "categories": [
-      "Continuing Faculty + Fellows"
-    ],
-    "is_ces": false,
-    "mentions_total": 13,
-    "mentions_in_digest": 3,
-    "reach_proxy": 13,
-    "first_mention_date": "2026-07-17",
-    "last_mention_date": "2026-12-05",
-    "sentiment": {
-      "positive": 2,
-      "neutral": 0,
-      "negative": 0,
-      "unknown": 11
-    },
-    "top_sources": [
-      {
-        "source": "WAND-TV",
-        "count": 7
-      },
-      {
-        "source": "The Berkshire Edge",
-        "count": 2
-      },
-      {
-        "source": "LinkedIn",
-        "count": 1
-      },
-      {
-        "source": "Substack (Friday Power Lunch)",
-        "count": 1
-      },
-      {
-        "source": "Youtube",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 2,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 1,
-        "reach": 1
       },
       {
         "week_start": "2026-12-07",
@@ -6722,6 +6722,110 @@
     ]
   },
   {
+    "id": "consuelo-amat",
+    "name": "Consuelo Amat",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "SNF Agora Institute Assistant Professor of Political Science",
+    "profile_url": "https://snfagora.jhu.edu/directory/consuelo-amat/",
+    "photo_url": null,
+    "categories": [
+      "Core Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 4,
+    "mentions_in_digest": 4,
+    "reach_proxy": 12,
+    "first_mention_date": "2026-10-12",
+    "last_mention_date": "2026-12-11",
+    "sentiment": {
+      "positive": 2,
+      "neutral": 0,
+      "negative": 0,
+      "unknown": 2
+    },
+    "top_sources": [
+      {
+        "source": "Big News Network",
+        "count": 1
+      },
+      {
+        "source": "EUROPE SAYS",
+        "count": 1
+      },
+      {
+        "source": "Phys.org",
+        "count": 1
+      },
+      {
+        "source": "The Hub",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 3,
+        "reach": 11
+      }
+    ]
+  },
+  {
     "id": "johnnie-moore",
     "name": "Johnnie Moore",
     "kind": "unmatched",
@@ -7426,106 +7530,6 @@
         "week_start": "2026-12-07",
         "count": 0,
         "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "consuelo-amat",
-    "name": "Consuelo Amat",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "SNF Agora Institute Assistant Professor of Political Science",
-    "profile_url": "https://snfagora.jhu.edu/directory/consuelo-amat/",
-    "photo_url": null,
-    "categories": [
-      "Core Faculty"
-    ],
-    "is_ces": false,
-    "mentions_total": 3,
-    "mentions_in_digest": 3,
-    "reach_proxy": 9,
-    "first_mention_date": "2026-10-12",
-    "last_mention_date": "2026-12-10",
-    "sentiment": {
-      "positive": 1,
-      "neutral": 0,
-      "negative": 0,
-      "unknown": 2
-    },
-    "top_sources": [
-      {
-        "source": "Big News Network",
-        "count": 1
-      },
-      {
-        "source": "Phys.org",
-        "count": 1
-      },
-      {
-        "source": "The Hub",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 2,
-        "reach": 8
       }
     ]
   },
@@ -11210,6 +11214,102 @@
     ]
   },
   {
+    "id": "sara-johnson",
+    "name": "Sara Johnson",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Professor in Pediatric Population Health and Health Equity Research at the Johns Hopkins School of Medicine",
+    "profile_url": "https://snfagora.jhu.edu/directory/sara-johnson/",
+    "photo_url": "images/people/sara-johnson.jpg",
+    "categories": [
+      "Affiliated Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 2,
+    "mentions_in_digest": 1,
+    "reach_proxy": 2,
+    "first_mention_date": "2026-09-01",
+    "last_mention_date": "2026-12-11",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "unknown": 2
+    },
+    "top_sources": [
+      {
+        "source": "Springer",
+        "count": 1
+      },
+      {
+        "source": "rotten Tomatoes",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 1,
+        "reach": 1
+      }
+    ]
+  },
+  {
     "id": "unattributed",
     "name": "Unattributed",
     "kind": "unmatched",
@@ -14032,6 +14132,96 @@
         "week_start": "2026-12-07",
         "count": 0,
         "reach": 0
+      }
+    ]
+  },
+  {
+    "id": "laura-blumenfeld",
+    "name": "Laura Blumenfeld",
+    "kind": "unmatched",
+    "tracked": false,
+    "title": "",
+    "profile_url": null,
+    "photo_url": null,
+    "categories": [],
+    "is_ces": false,
+    "mentions_total": 1,
+    "mentions_in_digest": 0,
+    "reach_proxy": 1,
+    "first_mention_date": "2026-12-11",
+    "last_mention_date": "2026-12-11",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "unknown": 1
+    },
+    "top_sources": [
+      {
+        "source": "BRA 1",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 1,
+        "reach": 1
       }
     ]
   },
@@ -21955,98 +22145,6 @@
         "week_start": "2026-11-30",
         "count": 1,
         "reach": 1
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "sara-johnson",
-    "name": "Sara Johnson",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Professor in Pediatric Population Health and Health Equity Research at the Johns Hopkins School of Medicine",
-    "profile_url": "https://snfagora.jhu.edu/directory/sara-johnson/",
-    "photo_url": "images/people/sara-johnson.jpg",
-    "categories": [
-      "Affiliated Faculty"
-    ],
-    "is_ces": false,
-    "mentions_total": 1,
-    "mentions_in_digest": 1,
-    "reach_proxy": 1,
-    "first_mention_date": "2026-09-01",
-    "last_mention_date": "2026-09-01",
-    "sentiment": {
-      "positive": 0,
-      "neutral": 0,
-      "negative": 0,
-      "unknown": 1
-    },
-    "top_sources": [
-      {
-        "source": "Springer",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
       },
       {
         "week_start": "2026-12-07",

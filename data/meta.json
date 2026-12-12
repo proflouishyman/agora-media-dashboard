@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T07:04:56-05:00",
-  "generated_date": "2026-12-11",
+  "generated_at": "2026-12-12T07:05:12-05:00",
+  "generated_date": "2026-12-12",
   "pipeline_live_since": "2026-07-31",
   "db_snapshot": {
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-10",
+    "last_mention_date": "2026-12-11",
     "observed_dates": [
       "2026-07-02",
       "2026-07-03",
@@ -166,10 +166,11 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ],
-    "total_mentions": 2744,
-    "total_raw_documents": 18188,
+    "total_mentions": 2756,
+    "total_raw_documents": 18211,
     "total_tracked_people": 100,
     "total_ces_people": 17
   },
@@ -177,19 +178,19 @@
     "all": {
       "label": "SNF Agora Institute",
       "people": 100,
-      "mentions": 2744
+      "mentions": 2756
     },
     "ces": {
       "label": "Center for Economy and Society",
       "people": 17,
-      "mentions": 191
+      "mentions": 193
     }
   },
   "data_quality": {
-    "mentions_missing_url": 394,
+    "mentions_missing_url": 399,
     "mentions_no_text_captured": 90,
-    "mentions_sentiment_unknown": 2308,
-    "mentions_shareable": 2331,
+    "mentions_sentiment_unknown": 2314,
+    "mentions_shareable": 2338,
     "unmatched_persons": [
       {
         "person": "Johns Hopkins",
@@ -237,7 +238,7 @@
       },
       {
         "person": "Eliot Cohen",
-        "mentions": 23
+        "mentions": 24
       },
       {
         "person": "Namesake/noise match: Johns Hopkins, Higher Education",
@@ -529,6 +530,10 @@
       },
       {
         "person": "Jeremy Wallace (namesake, fisheries policy officer)",
+        "mentions": 1
+      },
+      {
+        "person": "Laura Blumenfeld",
         "mentions": 1
       },
       {

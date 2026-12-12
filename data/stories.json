@@ -1,7 +1,274 @@
 {
-  "generated_at": "2026-12-11T07:04:56-05:00",
-  "count": 2744,
+  "generated_at": "2026-12-12T07:05:12-05:00",
+  "count": 2756,
   "stories": [
+    {
+      "id": 2756,
+      "date": "2026-12-11",
+      "week_start": "2026-12-07",
+      "person_id": "eliot-cohen",
+      "person": "Eliot Cohen",
+      "is_ces": false,
+      "title": "Gadi Eisenkot offre l'espoir d'un changement de cap entre les États-Unis et Israël",
+      "has_text": true,
+      "url": "https://www.letelegramme.fr/monde/gadi-eisenkot-offre-lespoir-dun-changement-de-cap-entre-les-etats-unis-et-israel-7177818.php",
+      "source": "Le Télégramme",
+      "source_type": "online news",
+      "similar_mention_count": 3,
+      "entity_sentiment": "neutral",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Gadi Eisenkot offre l'espoir d'un changement de cap entre les États-Unis et Israël https://www.letelegramme.fr/monde/gadi-eisenkot-offre-lespoir-dun-changement-de-cap-entre-les-etats-unis-et-israel-7177818.php",
+          "chars": 106
+        },
+        "bluesky": {
+          "text": "Gadi Eisenkot offre l'espoir d'un changement de cap entre les États-Unis et Israël https://www.letelegramme.fr/monde/gadi-eisenkot-offre-lespoir-dun-changement-de-cap-entre-les-etats-unis-et-israel-7177818.php",
+          "chars": 209
+        }
+      }
+    },
+    {
+      "id": 2755,
+      "date": "2026-12-11",
+      "week_start": "2026-12-07",
+      "person_id": "consuelo-amat",
+      "person": "Consuelo Amat",
+      "is_ces": false,
+      "title": "Training in gewaltfreiem Widerstand drängt Staatsgewalt im Sudan zurück",
+      "has_text": true,
+      "url": "https://www.europesays.com/afrika/71551/",
+      "source": "EUROPE SAYS",
+      "source_type": "online news",
+      "similar_mention_count": 3,
+      "entity_sentiment": "positive",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Training in gewaltfreiem Widerstand drängt Staatsgewalt im Sudan zurück https://www.europesays.com/afrika/71551/",
+          "chars": 95
+        },
+        "bluesky": {
+          "text": "Training in gewaltfreiem Widerstand drängt Staatsgewalt im Sudan zurück https://www.europesays.com/afrika/71551/",
+          "chars": 112
+        }
+      }
+    },
+    {
+      "id": 2766,
+      "date": "2026-12-11",
+      "week_start": "2026-12-07",
+      "person_id": "sara-johnson",
+      "person": "Sara Johnson",
+      "is_ces": false,
+      "title": "Julianne Moore Movies Ranked By Tomatometer (namesake)",
+      "has_text": true,
+      "url": null,
+      "source": "rotten Tomatoes",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2765,
+      "date": "2026-12-11",
+      "week_start": "2026-12-07",
+      "person_id": "emily-white",
+      "person": "Emily White",
+      "is_ces": false,
+      "title": "Athlete of the Week: Lucas Fuson (namesake)",
+      "has_text": true,
+      "url": null,
+      "source": "WAND-TV",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2764,
+      "date": "2026-12-11",
+      "week_start": "2026-12-07",
+      "person_id": "yuen-yuen-ang",
+      "person": "Yuen Yuen Ang",
+      "is_ces": true,
+      "title": "(no text) reddit.com/r/HonestHotTakes",
+      "has_text": true,
+      "url": null,
+      "source": "reddit.com/r/HonestHotTakes",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2763,
+      "date": "2026-12-11",
+      "week_start": "2026-12-07",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2762,
+      "date": "2026-12-11",
+      "week_start": "2026-12-07",
+      "person_id": "peter-pomerantsev",
+      "person": "Peter Pomerantsev",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2761,
+      "date": "2026-12-11",
+      "week_start": "2026-12-07",
+      "person_id": "laura-blumenfeld",
+      "person": "Laura Blumenfeld",
+      "is_ces": false,
+      "title": "Novo primeiro-ministro de Israel pode facilitar acordo com Trump sobre Gaza e Irã",
+      "has_text": true,
+      "url": "https://www.bra1.com.br/mundo/id-743143/novo_primeiro_ministro_de_israel_pode_facilitar_acordo_com_trump_sobre_gaza_e_ira",
+      "source": "BRA 1",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Novo primeiro-ministro de Israel pode facilitar acordo com Trump sobre Gaza e Irã https://www.bra1.com.br/mundo/id-743143/novo_primeiro_ministro_de_israel_pode_facilitar_acordo_com_trump_sobre_gaza_e_ira",
+          "chars": 105
+        },
+        "bluesky": {
+          "text": "Novo primeiro-ministro de Israel pode facilitar acordo com Trump sobre Gaza e Irã https://www.bra1.com.br/mundo/id-743143/novo_primeiro_ministro_de_israel_pode_facilitar_acordo_com_trump_sobre_gaza_e_ira",
+          "chars": 203
+        }
+      }
+    },
+    {
+      "id": 2760,
+      "date": "2026-12-11",
+      "week_start": "2026-12-07",
+      "person_id": "scott-warren",
+      "person": "Scott Warren",
+      "is_ces": false,
+      "title": "LinkedIn post: weekend read with IFES colleague",
+      "has_text": true,
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7537313543776325632",
+      "source": "LinkedIn",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "positive",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "LinkedIn post: weekend read with IFES colleague https://www.linkedin.com/feed/update/urn:li:share:7537313543776325632",
+          "chars": 71
+        },
+        "bluesky": {
+          "text": "LinkedIn post: weekend read with IFES colleague https://www.linkedin.com/feed/update/urn:li:share:7537313543776325632",
+          "chars": 117
+        }
+      }
+    },
+    {
+      "id": 2759,
+      "date": "2026-12-11",
+      "week_start": "2026-12-07",
+      "person_id": "henry-farrell",
+      "person": "Henry Farrell",
+      "is_ces": true,
+      "title": "2026 CPE Money and Finance Seminar Series Reel 5",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=U2lcL_NrVgc",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "neutral",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "2026 CPE Money and Finance Seminar Series Reel 5 https://www.youtube.com/watch?v=U2lcL_NrVgc",
+          "chars": 72
+        },
+        "bluesky": {
+          "text": "2026 CPE Money and Finance Seminar Series Reel 5 https://www.youtube.com/watch?v=U2lcL_NrVgc",
+          "chars": 92
+        }
+      }
+    },
+    {
+      "id": 2758,
+      "date": "2026-12-11",
+      "week_start": "2026-12-07",
+      "person_id": "ruth-braunstein",
+      "person": "Ruth Braunstein",
+      "is_ces": false,
+      "title": "December 15: Backslide at the SNF Parkway Theatre",
+      "has_text": true,
+      "url": "https://baltimorefishbowl.com/stories/december-15-backslide-at-the-snf-parkway-theatre/",
+      "source": "Baltimore Fishbowl",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "neutral",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "December 15: Backslide at the SNF Parkway Theatre https://baltimorefishbowl.com/stories/december-15-backslide-at-the-snf-parkway-theatre/",
+          "chars": 73
+        },
+        "bluesky": {
+          "text": "December 15: Backslide at the SNF Parkway Theatre https://baltimorefishbowl.com/stories/december-15-backslide-at-the-snf-parkway-theatre/",
+          "chars": 137
+        }
+      }
+    },
+    {
+      "id": 2757,
+      "date": "2026-12-11",
+      "week_start": "2026-12-07",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "Congresso desidrata ajuste e Camilo é alvo de 'fogo amigo'",
+      "has_text": true,
+      "url": "http://v-moda.blogspot.com/2026/12/congresso-desidrata-ajuste-e-camilo-e.html",
+      "source": "A moda dos investimentos",
+      "source_type": "blog",
+      "similar_mention_count": 1,
+      "entity_sentiment": "neutral",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Congresso desidrata ajuste e Camilo é alvo de 'fogo amigo' http://v-moda.blogspot.com/2026/12/congresso-desidrata-ajuste-e-camilo-e.html",
+          "chars": 82
+        },
+        "bluesky": {
+          "text": "Congresso desidrata ajuste e Camilo é alvo de 'fogo amigo' http://v-moda.blogspot.com/2026/12/congresso-desidrata-ajuste-e-camilo-e.html",
+          "chars": 136
+        }
+      }
+    },
     {
       "id": 2747,
       "date": "2026-12-10",

@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-11T07:04:56-05:00",
+  "generated_at": "2026-12-12T07:05:12-05:00",
   "window": {
     "start": "2026-07-02",
-    "end": "2026-12-10"
+    "end": "2026-12-11"
   },
   "scopes": {
     "all": {
       "totals": {
-        "mentions": 2744,
-        "in_digest": 562,
-        "reach_proxy": 14690,
-        "people_covered": 233,
+        "mentions": 2756,
+        "in_digest": 568,
+        "reach_proxy": 14706,
+        "people_covered": 234,
         "people_tracked": 100,
-        "sources": 1048,
+        "sources": 1052,
         "negative": 18
       },
       "deltas": {
@@ -1171,6 +1171,13 @@
           "reach": 20,
           "in_digest": 6,
           "observed": true
+        },
+        {
+          "date": "2026-12-11",
+          "count": 12,
+          "reach": 16,
+          "in_digest": 6,
+          "observed": true
         }
       ],
       "weekly": [
@@ -1475,23 +1482,23 @@
         },
         {
           "week_start": "2026-12-07",
-          "count": 80,
-          "reach": 218,
-          "in_digest": 27,
-          "people": 24,
+          "count": 92,
+          "reach": 234,
+          "in_digest": 33,
+          "people": 27,
           "sentiment": {
-            "positive": 7,
-            "neutral": 14,
+            "positive": 9,
+            "neutral": 18,
             "negative": 0,
-            "unknown": 59
+            "unknown": 65
           }
         }
       ],
       "sentiment": {
-        "positive": 152,
-        "neutral": 266,
+        "positive": 154,
+        "neutral": 270,
         "negative": 18,
-        "unknown": 2308
+        "unknown": 2314
       },
       "top_people": [
         {
@@ -1511,8 +1518,8 @@
         {
           "person_id": "anne-applebaum",
           "name": "Anne Applebaum",
-          "count": 148,
-          "reach": 1302,
+          "count": 150,
+          "reach": 1304,
           "is_ces": false
         },
         {
@@ -1546,8 +1553,8 @@
         {
           "person_id": "henry-farrell",
           "name": "Henry Farrell",
-          "count": 72,
-          "reach": 118,
+          "count": 73,
+          "reach": 119,
           "is_ces": true
         },
         {
@@ -1568,14 +1575,14 @@
       "top_sources": [
         {
           "source": "Twitter",
-          "count": 402,
-          "reach": 6324,
+          "count": 404,
+          "reach": 6326,
           "is_other": false
         },
         {
           "source": "Youtube",
-          "count": 286,
-          "reach": 294,
+          "count": 287,
+          "reach": 295,
           "is_other": false
         },
         {
@@ -1586,8 +1593,8 @@
         },
         {
           "source": "LinkedIn",
-          "count": 78,
-          "reach": 81,
+          "count": 79,
+          "reach": 82,
           "is_other": false
         },
         {
@@ -1610,33 +1617,33 @@
         },
         {
           "source": "EUROPE SAYS",
-          "count": 33,
-          "reach": 48,
+          "count": 34,
+          "reach": 51,
           "is_other": false
         },
         {
           "source": "Other",
-          "count": 1701,
-          "reach": 7664,
+          "count": 1708,
+          "reach": 7673,
           "is_other": true
         }
       ],
       "source_types": [
         {
           "source_type": "online news",
-          "count": 1601
+          "count": 1605
         },
         {
           "source_type": "social network",
-          "count": 516
+          "count": 518
         },
         {
           "source_type": "blog",
-          "count": 100
+          "count": 101
         },
         {
           "source_type": "unresolved",
-          "count": 527
+          "count": 532
         }
       ],
       "negative_stories": [
@@ -1685,10 +1692,10 @@
           "person_id": "anne-applebaum",
           "is_ces": false,
           "positive": 16,
-          "neutral": 19,
+          "neutral": 20,
           "negative": 9,
-          "unknown": 104,
-          "total": 148
+          "unknown": 105,
+          "total": 150
         },
         {
           "row_label": "SNF Agora Institute",
@@ -1735,10 +1742,10 @@
           "person_id": "henry-farrell",
           "is_ces": true,
           "positive": 5,
-          "neutral": 17,
+          "neutral": 18,
           "negative": 1,
           "unknown": 49,
-          "total": 72
+          "total": 73
         },
         {
           "row_label": "None (no captured text)",
@@ -1777,8 +1784,8 @@
           "positive": 7,
           "neutral": 12,
           "negative": 0,
-          "unknown": 36,
-          "total": 55
+          "unknown": 37,
+          "total": 56
         },
         {
           "row_label": "Lilliana Mason",
@@ -1814,11 +1821,11 @@
           "row_label": "Scott Warren",
           "person_id": "scott-warren",
           "is_ces": false,
-          "positive": 8,
+          "positive": 9,
           "neutral": 11,
           "negative": 0,
           "unknown": 17,
-          "total": 36
+          "total": 37
         },
         {
           "row_label": "Namesake/noise match: Hopkins, agora",
@@ -1861,6 +1868,16 @@
           "total": 30
         },
         {
+          "row_label": "Ruth Braunstein",
+          "person_id": "ruth-braunstein",
+          "is_ces": false,
+          "positive": 10,
+          "neutral": 8,
+          "negative": 0,
+          "unknown": 9,
+          "total": 27
+        },
+        {
           "row_label": "Namesake/noise match: agora, Hopkins",
           "person_id": "namesake-noise-match-agora-hopkins",
           "is_ces": false,
@@ -1871,34 +1888,24 @@
           "total": 26
         },
         {
-          "row_label": "Ruth Braunstein",
-          "person_id": "ruth-braunstein",
-          "is_ces": false,
-          "positive": 10,
-          "neutral": 7,
-          "negative": 0,
-          "unknown": 9,
-          "total": 26
-        },
-        {
           "row_label": "Peter Pomerantsev",
           "person_id": "peter-pomerantsev",
           "is_ces": false,
           "positive": 4,
           "neutral": 1,
           "negative": 0,
-          "unknown": 20,
-          "total": 25
+          "unknown": 21,
+          "total": 26
         },
         {
           "row_label": "Eliot Cohen",
           "person_id": "eliot-cohen",
           "is_ces": false,
           "positive": 5,
-          "neutral": 6,
+          "neutral": 7,
           "negative": 0,
           "unknown": 12,
-          "total": 23
+          "total": 24
         },
         {
           "row_label": "Namesake/noise match: Johns Hopkins, Higher Education",
@@ -1961,6 +1968,16 @@
           "total": 15
         },
         {
+          "row_label": "Emily White",
+          "person_id": "emily-white",
+          "is_ces": false,
+          "positive": 2,
+          "neutral": 0,
+          "negative": 0,
+          "unknown": 12,
+          "total": 14
+        },
+        {
           "row_label": "Jeremy Wallace",
           "person_id": "jeremy-wallace",
           "is_ces": false,
@@ -1998,16 +2015,6 @@
           "neutral": 5,
           "negative": 0,
           "unknown": 8,
-          "total": 13
-        },
-        {
-          "row_label": "Emily White",
-          "person_id": "emily-white",
-          "is_ces": false,
-          "positive": 2,
-          "neutral": 0,
-          "negative": 0,
-          "unknown": 11,
           "total": 13
         },
         {
@@ -2291,6 +2298,16 @@
           "total": 4
         },
         {
+          "row_label": "Consuelo Amat",
+          "person_id": "consuelo-amat",
+          "is_ces": false,
+          "positive": 2,
+          "neutral": 0,
+          "negative": 0,
+          "unknown": 2,
+          "total": 4
+        },
+        {
           "row_label": "Johnnie Moore",
           "person_id": "johnnie-moore",
           "is_ces": false,
@@ -2359,16 +2376,6 @@
           "negative": 0,
           "unknown": 4,
           "total": 4
-        },
-        {
-          "row_label": "Consuelo Amat",
-          "person_id": "consuelo-amat",
-          "is_ces": false,
-          "positive": 1,
-          "neutral": 0,
-          "negative": 0,
-          "unknown": 2,
-          "total": 3
         },
         {
           "row_label": "Higher Education",
@@ -2761,6 +2768,16 @@
           "total": 2
         },
         {
+          "row_label": "Sara Johnson",
+          "person_id": "sara-johnson",
+          "is_ces": false,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "unknown": 2,
+          "total": 2
+        },
+        {
           "row_label": "Unattributed",
           "person_id": "unattributed",
           "is_ces": false,
@@ -3068,6 +3085,16 @@
           "neutral": 1,
           "negative": 0,
           "unknown": 0,
+          "total": 1
+        },
+        {
+          "row_label": "Laura Blumenfeld",
+          "person_id": "laura-blumenfeld",
+          "is_ces": false,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "unknown": 1,
           "total": 1
         },
         {
@@ -3951,16 +3978,6 @@
           "total": 1
         },
         {
-          "row_label": "Sara Johnson",
-          "person_id": "sara-johnson",
-          "is_ces": false,
-          "positive": 0,
-          "neutral": 0,
-          "negative": 0,
-          "unknown": 1,
-          "total": 1
-        },
-        {
           "row_label": "Sara Johnson (namesake: actor profile)",
           "person_id": "sara-johnson-namesake-actor-profile",
           "is_ces": false,
@@ -3994,35 +4011,35 @@
       "source_type_sentiment_crosstab": [
         {
           "row_label": "online news",
-          "positive": 52,
-          "neutral": 166,
+          "positive": 53,
+          "neutral": 168,
           "negative": 6,
-          "unknown": 1377,
-          "total": 1601
+          "unknown": 1378,
+          "total": 1605
         },
         {
           "row_label": "social network",
-          "positive": 67,
-          "neutral": 78,
+          "positive": 68,
+          "neutral": 79,
           "negative": 1,
           "unknown": 370,
-          "total": 516
+          "total": 518
         },
         {
           "row_label": "blog",
           "positive": 9,
-          "neutral": 10,
+          "neutral": 11,
           "negative": 1,
           "unknown": 80,
-          "total": 100
+          "total": 101
         },
         {
           "row_label": "unresolved",
           "positive": 24,
           "neutral": 12,
           "negative": 10,
-          "unknown": 481,
-          "total": 527
+          "unknown": 486,
+          "total": 532
         }
       ],
       "sentiment_examples": {
@@ -4254,6 +4271,26 @@
         },
         "positive": {
           "stories": [
+            {
+              "id": 2760,
+              "person": "Scott Warren",
+              "person_id": "scott-warren",
+              "is_ces": false,
+              "title": "LinkedIn post: weekend read with IFES colleague",
+              "url": "https://www.linkedin.com/feed/update/urn:li:share:7537313543776325632",
+              "source": "LinkedIn",
+              "date": "2026-12-11"
+            },
+            {
+              "id": 2755,
+              "person": "Consuelo Amat",
+              "person_id": "consuelo-amat",
+              "is_ces": false,
+              "title": "Training in gewaltfreiem Widerstand drängt Staatsgewalt im Sudan zurück",
+              "url": "https://www.europesays.com/afrika/71551/",
+              "source": "EUROPE SAYS",
+              "date": "2026-12-11"
+            },
             {
               "id": 2748,
               "person": "Ruth Braunstein",
@@ -5782,11 +5819,15 @@
             },
             {
               "keyphrase": "organization",
-              "count": 14
+              "count": 15
             },
             {
               "keyphrase": "country",
               "count": 9
+            },
+            {
+              "keyphrase": "person",
+              "count": 8
             },
             {
               "keyphrase": "author",
@@ -5795,10 +5836,6 @@
             {
               "keyphrase": "book",
               "count": 8
-            },
-            {
-              "keyphrase": "person",
-              "count": 7
             },
             {
               "keyphrase": "conversation",
@@ -5822,12 +5859,12 @@
     },
     "ces": {
       "totals": {
-        "mentions": 191,
-        "in_digest": 127,
-        "reach_proxy": 367,
+        "mentions": 193,
+        "in_digest": 128,
+        "reach_proxy": 369,
         "people_covered": 11,
         "people_tracked": 17,
-        "sources": 116,
+        "sources": 117,
         "negative": 1
       },
       "deltas": {
@@ -6986,6 +7023,13 @@
           "reach": 2,
           "in_digest": 1,
           "observed": true
+        },
+        {
+          "date": "2026-12-11",
+          "count": 2,
+          "reach": 2,
+          "in_digest": 1,
+          "observed": true
         }
       ],
       "weekly": [
@@ -7290,37 +7334,37 @@
         },
         {
           "week_start": "2026-12-07",
-          "count": 10,
-          "reach": 61,
-          "in_digest": 6,
+          "count": 12,
+          "reach": 63,
+          "in_digest": 7,
           "people": 3,
           "sentiment": {
             "positive": 1,
-            "neutral": 6,
+            "neutral": 7,
             "negative": 0,
-            "unknown": 3
+            "unknown": 4
           }
         }
       ],
       "sentiment": {
         "positive": 24,
-        "neutral": 53,
+        "neutral": 54,
         "negative": 1,
-        "unknown": 113
+        "unknown": 114
       },
       "top_people": [
         {
           "person_id": "henry-farrell",
           "name": "Henry Farrell",
-          "count": 72,
-          "reach": 118,
+          "count": 73,
+          "reach": 119,
           "is_ces": true
         },
         {
           "person_id": "yuen-yuen-ang",
           "name": "Yuen Yuen Ang",
-          "count": 55,
-          "reach": 104,
+          "count": 56,
+          "reach": 105,
           "is_ces": true
         },
         {
@@ -7389,8 +7433,8 @@
         },
         {
           "source": "Youtube",
-          "count": 14,
-          "reach": 15,
+          "count": 15,
+          "reach": 16,
           "is_other": false
         },
         {
@@ -7431,8 +7475,8 @@
         },
         {
           "source": "Other",
-          "count": 125,
-          "reach": 258,
+          "count": 126,
+          "reach": 259,
           "is_other": true
         }
       ],
@@ -7443,7 +7487,7 @@
         },
         {
           "source_type": "social network",
-          "count": 31
+          "count": 32
         },
         {
           "source_type": "blog",
@@ -7451,7 +7495,7 @@
         },
         {
           "source_type": "unresolved",
-          "count": 41
+          "count": 42
         }
       ],
       "negative_stories": [
@@ -7463,10 +7507,10 @@
           "person_id": "henry-farrell",
           "is_ces": true,
           "positive": 5,
-          "neutral": 17,
+          "neutral": 18,
           "negative": 1,
           "unknown": 49,
-          "total": 72
+          "total": 73
         },
         {
           "row_label": "Yuen Yuen Ang",
@@ -7475,8 +7519,8 @@
           "positive": 7,
           "neutral": 12,
           "negative": 0,
-          "unknown": 36,
-          "total": 55
+          "unknown": 37,
+          "total": 56
         },
         {
           "row_label": "Louis Hyman",
@@ -7581,10 +7625,10 @@
         {
           "row_label": "social network",
           "positive": 4,
-          "neutral": 15,
+          "neutral": 16,
           "negative": 0,
           "unknown": 12,
-          "total": 31
+          "total": 32
         },
         {
           "row_label": "blog",
@@ -7599,8 +7643,8 @@
           "positive": 4,
           "neutral": 1,
           "negative": 0,
-          "unknown": 36,
-          "total": 41
+          "unknown": 37,
+          "total": 42
         }
       ],
       "sentiment_examples": {
