@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T07:05:12-05:00",
-  "generated_date": "2026-12-12",
+  "generated_at": "2026-12-13T07:05:15-05:00",
+  "generated_date": "2026-12-13",
   "pipeline_live_since": "2026-07-31",
   "db_snapshot": {
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-11",
+    "last_mention_date": "2026-12-13",
     "observed_dates": [
       "2026-07-02",
       "2026-07-03",
@@ -167,10 +167,12 @@
       "2026-12-08",
       "2026-12-09",
       "2026-12-10",
-      "2026-12-11"
+      "2026-12-11",
+      "2026-12-12",
+      "2026-12-13"
     ],
-    "total_mentions": 2756,
-    "total_raw_documents": 18211,
+    "total_mentions": 2771,
+    "total_raw_documents": 18229,
     "total_tracked_people": 100,
     "total_ces_people": 17
   },
@@ -178,19 +180,19 @@
     "all": {
       "label": "SNF Agora Institute",
       "people": 100,
-      "mentions": 2756
+      "mentions": 2771
     },
     "ces": {
       "label": "Center for Economy and Society",
       "people": 17,
-      "mentions": 193
+      "mentions": 195
     }
   },
   "data_quality": {
-    "mentions_missing_url": 399,
+    "mentions_missing_url": 401,
     "mentions_no_text_captured": 90,
-    "mentions_sentiment_unknown": 2314,
-    "mentions_shareable": 2338,
+    "mentions_sentiment_unknown": 2328,
+    "mentions_shareable": 2351,
     "unmatched_persons": [
       {
         "person": "Johns Hopkins",
@@ -238,7 +240,7 @@
       },
       {
         "person": "Eliot Cohen",
-        "mentions": 24
+        "mentions": 25
       },
       {
         "person": "Namesake/noise match: Johns Hopkins, Higher Education",
@@ -274,6 +276,10 @@
       },
       {
         "person": "(false positive)",
+        "mentions": 8
+      },
+      {
+        "person": "(none)",
         "mentions": 8
       },
       {
@@ -538,6 +544,10 @@
       },
       {
         "person": "Martha Jones",
+        "mentions": 1
+      },
+      {
+        "person": "Matthew Green",
         "mentions": 1
       },
       {
@@ -873,7 +883,15 @@
         "mentions": 1
       },
       {
+        "person": "Roy Peled / Colleen Eren",
+        "mentions": 1
+      },
+      {
         "person": "Sara Johnson (namesake: actor profile)",
+        "mentions": 1
+      },
+      {
+        "person": "Sarah Gershman",
         "mentions": 1
       },
       {
