@@ -757,16 +757,16 @@
       "Core Faculty"
     ],
     "is_ces": true,
-    "mentions_total": 75,
+    "mentions_total": 76,
     "mentions_in_digest": 52,
-    "reach_proxy": 123,
+    "reach_proxy": 124,
     "first_mention_date": "2026-07-04",
-    "last_mention_date": "2026-12-13",
+    "last_mention_date": "2026-12-14",
     "sentiment": {
       "positive": 5,
       "neutral": 18,
       "negative": 1,
-      "unknown": 51
+      "unknown": 52
     },
     "top_sources": [
       {
@@ -848,8 +848,8 @@
       },
       {
         "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       }
     ]
   },
@@ -960,6 +960,114 @@
     ]
   },
   {
+    "id": "yascha-mounk",
+    "name": "Yascha Mounk",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "SNF Agora Senior Fellow and Professor of Practice, SAIS",
+    "profile_url": "https://snfagora.jhu.edu/directory/yascha-mounk/",
+    "photo_url": null,
+    "categories": [
+      "Continuing Faculty + Fellows"
+    ],
+    "is_ces": false,
+    "mentions_total": 63,
+    "mentions_in_digest": 27,
+    "reach_proxy": 256,
+    "first_mention_date": "2026-07-02",
+    "last_mention_date": "2026-12-15",
+    "sentiment": {
+      "positive": 2,
+      "neutral": 19,
+      "negative": 2,
+      "unknown": 40
+    },
+    "top_sources": [
+      {
+        "source": "Twitter",
+        "count": 19
+      },
+      {
+        "source": "Youtube",
+        "count": 4
+      },
+      {
+        "source": "Le Figaro",
+        "count": 2
+      },
+      {
+        "source": "N2O Records",
+        "count": 2
+      },
+      {
+        "source": "Observador.pt",
+        "count": 2
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-28",
+        "count": 4,
+        "reach": 4
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 2,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 3,
+        "reach": 5
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 5,
+        "reach": 11
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 1,
+        "reach": 3
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 3,
+        "reach": 4
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 2,
+        "reach": 3
+      }
+    ]
+  },
+  {
     "id": "namesake-noise-match-higher-education-johns-hopkins",
     "name": "Namesake/noise match: higher education, Johns Hopkins",
     "kind": "unmatched",
@@ -1066,114 +1174,6 @@
     ]
   },
   {
-    "id": "yascha-mounk",
-    "name": "Yascha Mounk",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "SNF Agora Senior Fellow and Professor of Practice, SAIS",
-    "profile_url": "https://snfagora.jhu.edu/directory/yascha-mounk/",
-    "photo_url": null,
-    "categories": [
-      "Continuing Faculty + Fellows"
-    ],
-    "is_ces": false,
-    "mentions_total": 61,
-    "mentions_in_digest": 26,
-    "reach_proxy": 253,
-    "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-10",
-    "sentiment": {
-      "positive": 2,
-      "neutral": 18,
-      "negative": 2,
-      "unknown": 39
-    },
-    "top_sources": [
-      {
-        "source": "Twitter",
-        "count": 19
-      },
-      {
-        "source": "Youtube",
-        "count": 3
-      },
-      {
-        "source": "Le Figaro",
-        "count": 2
-      },
-      {
-        "source": "N2O Records",
-        "count": 2
-      },
-      {
-        "source": "Observador.pt",
-        "count": 2
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 4,
-        "reach": 4
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 2,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 3,
-        "reach": 5
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 5,
-        "reach": 11
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 1,
-        "reach": 3
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 3,
-        "reach": 4
-      },
-      {
-        "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
     "id": "yuen-yuen-ang",
     "name": "Yuen Yuen Ang",
     "kind": "faculty",
@@ -1185,16 +1185,16 @@
       "Core Faculty"
     ],
     "is_ces": true,
-    "mentions_total": 56,
-    "mentions_in_digest": 37,
-    "reach_proxy": 105,
+    "mentions_total": 57,
+    "mentions_in_digest": 38,
+    "reach_proxy": 106,
     "first_mention_date": "2026-07-04",
-    "last_mention_date": "2026-12-11",
+    "last_mention_date": "2026-12-15",
     "sentiment": {
       "positive": 7,
       "neutral": 12,
       "negative": 0,
-      "unknown": 37
+      "unknown": 38
     },
     "top_sources": [
       {
@@ -1276,8 +1276,8 @@
       },
       {
         "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       }
     ]
   },
@@ -1615,13 +1615,13 @@
       "Continuing Faculty + Fellows"
     ],
     "is_ces": false,
-    "mentions_total": 37,
-    "mentions_in_digest": 27,
-    "reach_proxy": 2967,
+    "mentions_total": 38,
+    "mentions_in_digest": 28,
+    "reach_proxy": 2968,
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-11",
+    "last_mention_date": "2026-12-14",
     "sentiment": {
-      "positive": 9,
+      "positive": 10,
       "neutral": 11,
       "negative": 0,
       "unknown": 17
@@ -1629,7 +1629,7 @@
     "top_sources": [
       {
         "source": "LinkedIn",
-        "count": 11
+        "count": 12
       },
       {
         "source": "Twitter",
@@ -1706,8 +1706,8 @@
       },
       {
         "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       }
     ]
   },
@@ -2041,16 +2041,16 @@
       "Core Faculty"
     ],
     "is_ces": true,
-    "mentions_total": 30,
-    "mentions_in_digest": 17,
-    "reach_proxy": 48,
+    "mentions_total": 31,
+    "mentions_in_digest": 18,
+    "reach_proxy": 49,
     "first_mention_date": "2026-07-10",
-    "last_mention_date": "2026-11-20",
+    "last_mention_date": "2026-12-14",
     "sentiment": {
       "positive": 6,
       "neutral": 13,
       "negative": 0,
-      "unknown": 11
+      "unknown": 12
     },
     "top_sources": [
       {
@@ -2063,7 +2063,7 @@
       },
       {
         "source": "Youtube",
-        "count": 3
+        "count": 4
       },
       {
         "source": "CNBC",
@@ -2132,8 +2132,116 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 1,
+        "reach": 1
+      }
+    ]
+  },
+  {
+    "id": "ruth-braunstein",
+    "name": "Ruth Braunstein",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "SNF Agora Institute Professor of Sociology",
+    "profile_url": "https://snfagora.jhu.edu/directory/ruth-braunstein/",
+    "photo_url": null,
+    "categories": [
+      "Core Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 28,
+    "mentions_in_digest": 25,
+    "reach_proxy": 49,
+    "first_mention_date": "2026-07-04",
+    "last_mention_date": "2026-12-14",
+    "sentiment": {
+      "positive": 10,
+      "neutral": 9,
+      "negative": 0,
+      "unknown": 9
+    },
+    "top_sources": [
+      {
+        "source": "LinkedIn",
+        "count": 6
+      },
+      {
+        "source": "Baltimore Fishbowl",
+        "count": 4
+      },
+      {
+        "source": "The Johns Hopkins News-Letter",
+        "count": 2
+      },
+      {
+        "source": "Twitter",
+        "count": 2
+      },
+      {
+        "source": "Youtube",
+        "count": 2
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-28",
+        "count": 5,
+        "reach": 5
+      },
+      {
+        "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 4,
+        "reach": 4
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 1,
+        "reach": 3
       }
     ]
   },
@@ -2244,65 +2352,65 @@
     ]
   },
   {
-    "id": "ruth-braunstein",
-    "name": "Ruth Braunstein",
+    "id": "peter-pomerantsev",
+    "name": "Peter Pomerantsev",
     "kind": "faculty",
     "tracked": true,
-    "title": "SNF Agora Institute Professor of Sociology",
-    "profile_url": "https://snfagora.jhu.edu/directory/ruth-braunstein/",
-    "photo_url": null,
+    "title": "SNF Agora Senior Fellow",
+    "profile_url": "https://snfagora.jhu.edu/directory/peter-pomerantsev/",
+    "photo_url": "images/people/peter-pomerantsev.jpg",
     "categories": [
-      "Core Faculty"
+      "Continuing Faculty + Fellows"
     ],
     "is_ces": false,
     "mentions_total": 27,
-    "mentions_in_digest": 24,
-    "reach_proxy": 46,
-    "first_mention_date": "2026-07-04",
-    "last_mention_date": "2026-12-11",
+    "mentions_in_digest": 14,
+    "reach_proxy": 47,
+    "first_mention_date": "2026-08-12",
+    "last_mention_date": "2026-12-14",
     "sentiment": {
-      "positive": 10,
-      "neutral": 8,
+      "positive": 5,
+      "neutral": 1,
       "negative": 0,
-      "unknown": 9
+      "unknown": 21
     },
     "top_sources": [
       {
-        "source": "LinkedIn",
-        "count": 5
-      },
-      {
-        "source": "Baltimore Fishbowl",
-        "count": 4
-      },
-      {
-        "source": "The Johns Hopkins News-Letter",
-        "count": 2
-      },
-      {
         "source": "Twitter",
-        "count": 2
+        "count": 10
       },
       {
         "source": "Youtube",
         "count": 2
+      },
+      {
+        "source": "ARCHYDE",
+        "count": 1
+      },
+      {
+        "source": "Adevarul.ro",
+        "count": 1
+      },
+      {
+        "source": "Alles over boeken en schrijvers",
+        "count": 1
       }
     ],
     "weekly": [
       {
         "week_start": "2026-09-28",
-        "count": 5,
-        "reach": 5
+        "count": 3,
+        "reach": 4
       },
       {
         "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       },
       {
         "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
+        "count": 3,
+        "reach": 3
       },
       {
         "week_start": "2026-10-19",
@@ -2311,8 +2419,8 @@
       },
       {
         "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
+        "count": 2,
+        "reach": 5
       },
       {
         "week_start": "2026-11-02",
@@ -2331,8 +2439,8 @@
       },
       {
         "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       },
       {
         "week_start": "2026-11-30",
@@ -2341,13 +2449,13 @@
       },
       {
         "week_start": "2026-12-07",
-        "count": 4,
-        "reach": 4
+        "count": 3,
+        "reach": 3
       },
       {
         "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       }
     ]
   },
@@ -2449,114 +2557,6 @@
         "week_start": "2026-12-07",
         "count": 0,
         "reach": 0
-      },
-      {
-        "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "peter-pomerantsev",
-    "name": "Peter Pomerantsev",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "SNF Agora Senior Fellow",
-    "profile_url": "https://snfagora.jhu.edu/directory/peter-pomerantsev/",
-    "photo_url": "images/people/peter-pomerantsev.jpg",
-    "categories": [
-      "Continuing Faculty + Fellows"
-    ],
-    "is_ces": false,
-    "mentions_total": 26,
-    "mentions_in_digest": 13,
-    "reach_proxy": 46,
-    "first_mention_date": "2026-08-12",
-    "last_mention_date": "2026-12-11",
-    "sentiment": {
-      "positive": 4,
-      "neutral": 1,
-      "negative": 0,
-      "unknown": 21
-    },
-    "top_sources": [
-      {
-        "source": "Twitter",
-        "count": 10
-      },
-      {
-        "source": "Youtube",
-        "count": 2
-      },
-      {
-        "source": "ARCHYDE",
-        "count": 1
-      },
-      {
-        "source": "Adevarul.ro",
-        "count": 1
-      },
-      {
-        "source": "Alles over boeken en schrijvers",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 3,
-        "reach": 4
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 3,
-        "reach": 3
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 2,
-        "reach": 5
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 3,
-        "reach": 3
       },
       {
         "week_start": "2026-12-14",
@@ -2886,6 +2886,114 @@
     ]
   },
   {
+    "id": "andre-nogueira",
+    "name": "André Nogueira",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Assistant Professor, Johns Hopkins School of Nursing",
+    "profile_url": "https://snfagora.jhu.edu/directory/andre-nogueira/",
+    "photo_url": null,
+    "categories": [
+      "Affiliated Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 15,
+    "mentions_in_digest": 0,
+    "reach_proxy": 17,
+    "first_mention_date": "2026-07-02",
+    "last_mention_date": "2026-12-14",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 1,
+      "negative": 0,
+      "unknown": 14
+    },
+    "top_sources": [
+      {
+        "source": "G1",
+        "count": 3
+      },
+      {
+        "source": "Acritica",
+        "count": 2
+      },
+      {
+        "source": "Twitter",
+        "count": 2
+      },
+      {
+        "source": "Agência GBC",
+        "count": 1
+      },
+      {
+        "source": "Brasil em Folhas",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 2,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 6,
+        "reach": 9
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 2,
+        "reach": 2
+      }
+    ]
+  },
+  {
     "id": "denise-dresser",
     "name": "Denise Dresser",
     "kind": "faculty",
@@ -3206,114 +3314,6 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "andre-nogueira",
-    "name": "André Nogueira",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Assistant Professor, Johns Hopkins School of Nursing",
-    "profile_url": "https://snfagora.jhu.edu/directory/andre-nogueira/",
-    "photo_url": null,
-    "categories": [
-      "Affiliated Faculty"
-    ],
-    "is_ces": false,
-    "mentions_total": 14,
-    "mentions_in_digest": 0,
-    "reach_proxy": 16,
-    "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-14",
-    "sentiment": {
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "unknown": 13
-    },
-    "top_sources": [
-      {
-        "source": "G1",
-        "count": 3
-      },
-      {
-        "source": "Acritica",
-        "count": 2
-      },
-      {
-        "source": "Agência GBC",
-        "count": 1
-      },
-      {
-        "source": "Brasil em Folhas",
-        "count": 1
-      },
-      {
-        "source": "Diário de Coimbra",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 2,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 6,
-        "reach": 9
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-12-14",
-        "count": 1,
-        "reach": 1
       }
     ]
   },
@@ -5452,6 +5452,114 @@
     ]
   },
   {
+    "id": "christopher-krupenye",
+    "name": "Christopher Krupenye",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Assistant Professor of Psychological & Brain Sciences at Johns Hopkins University",
+    "profile_url": "https://snfagora.jhu.edu/directory/christopher-krupenye/",
+    "photo_url": "images/people/christopher-krupenye.jpg",
+    "categories": [
+      "Affiliated Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 7,
+    "mentions_in_digest": 5,
+    "reach_proxy": 14,
+    "first_mention_date": "2026-07-12",
+    "last_mention_date": "2026-12-14",
+    "sentiment": {
+      "positive": 1,
+      "neutral": 3,
+      "negative": 0,
+      "unknown": 3
+    },
+    "top_sources": [
+      {
+        "source": "Gizmodo Brasil",
+        "count": 1
+      },
+      {
+        "source": "La Republica (Peru)",
+        "count": 1
+      },
+      {
+        "source": "Space Daily",
+        "count": 1
+      },
+      {
+        "source": "The Economic Times",
+        "count": 1
+      },
+      {
+        "source": "The Times of India",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 1,
+        "reach": 1
+      }
+    ]
+  },
+  {
     "id": "ling-chen",
     "name": "Ling Chen",
     "kind": "faculty",
@@ -5772,55 +5880,55 @@
     ]
   },
   {
-    "id": "christopher-krupenye",
-    "name": "Christopher Krupenye",
+    "id": "steven-teles",
+    "name": "Steven Teles",
     "kind": "faculty",
     "tracked": true,
-    "title": "Assistant Professor of Psychological & Brain Sciences at Johns Hopkins University",
-    "profile_url": "https://snfagora.jhu.edu/directory/christopher-krupenye/",
-    "photo_url": "images/people/christopher-krupenye.jpg",
+    "title": "Professor of Political Science",
+    "profile_url": "https://snfagora.jhu.edu/directory/steven-teles/",
+    "photo_url": null,
     "categories": [
-      "Affiliated Faculty"
+      "Core Faculty"
     ],
-    "is_ces": false,
-    "mentions_total": 6,
-    "mentions_in_digest": 5,
-    "reach_proxy": 13,
-    "first_mention_date": "2026-07-12",
-    "last_mention_date": "2026-09-11",
+    "is_ces": true,
+    "mentions_total": 7,
+    "mentions_in_digest": 6,
+    "reach_proxy": 11,
+    "first_mention_date": "2026-07-16",
+    "last_mention_date": "2026-12-15",
     "sentiment": {
-      "positive": 1,
-      "neutral": 2,
+      "positive": 2,
+      "neutral": 1,
       "negative": 0,
-      "unknown": 3
+      "unknown": 4
     },
     "top_sources": [
       {
-        "source": "Gizmodo Brasil",
+        "source": "Cold Spring Shops",
         "count": 1
       },
       {
-        "source": "La Republica (Peru)",
+        "source": "San Francisco Chronicle",
         "count": 1
       },
       {
-        "source": "Space Daily",
+        "source": "Substack (Glenn Loury)",
         "count": 1
       },
       {
-        "source": "The Economic Times",
+        "source": "The Glenn Show (Substack)",
         "count": 1
       },
       {
-        "source": "The Times of India",
+        "source": "The Johns Hopkins News-Letter",
         "count": 1
       }
     ],
     "weekly": [
       {
         "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       },
       {
         "week_start": "2026-10-05",
@@ -5829,8 +5937,8 @@
       },
       {
         "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       },
       {
         "week_start": "2026-10-19",
@@ -5874,8 +5982,8 @@
       },
       {
         "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       }
     ]
   },
@@ -6265,114 +6373,6 @@
         "week_start": "2026-11-09",
         "count": 1,
         "reach": 1
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "steven-teles",
-    "name": "Steven Teles",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Professor of Political Science",
-    "profile_url": "https://snfagora.jhu.edu/directory/steven-teles/",
-    "photo_url": null,
-    "categories": [
-      "Core Faculty"
-    ],
-    "is_ces": true,
-    "mentions_total": 6,
-    "mentions_in_digest": 5,
-    "reach_proxy": 10,
-    "first_mention_date": "2026-07-16",
-    "last_mention_date": "2026-10-15",
-    "sentiment": {
-      "positive": 2,
-      "neutral": 1,
-      "negative": 0,
-      "unknown": 3
-    },
-    "top_sources": [
-      {
-        "source": "Cold Spring Shops",
-        "count": 1
-      },
-      {
-        "source": "Substack (Glenn Loury)",
-        "count": 1
-      },
-      {
-        "source": "The Glenn Show (Substack)",
-        "count": 1
-      },
-      {
-        "source": "The Johns Hopkins News-Letter",
-        "count": 1
-      },
-      {
-        "source": "Twitter",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
       },
       {
         "week_start": "2026-11-16",

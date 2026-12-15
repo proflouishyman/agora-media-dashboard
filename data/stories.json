@@ -1,7 +1,85 @@
 {
-  "generated_at": "2026-12-14T07:04:36-05:00",
-  "count": 2787,
+  "generated_at": "2026-12-15T07:05:21-05:00",
+  "count": 2798,
   "stories": [
+    {
+      "id": 2802,
+      "date": "2026-12-15",
+      "week_start": "2026-12-14",
+      "person_id": "yascha-mounk",
+      "person": "Yascha Mounk",
+      "is_ces": false,
+      "title": "Ben Buchanan on AI and National Security",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=QbF77evvJfk",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "neutral",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Ben Buchanan on AI and National Security https://www.youtube.com/watch?v=QbF77evvJfk",
+          "chars": 64
+        },
+        "bluesky": {
+          "text": "Ben Buchanan on AI and National Security https://www.youtube.com/watch?v=QbF77evvJfk",
+          "chars": 84
+        }
+      }
+    },
+    {
+      "id": 2800,
+      "date": "2026-12-15",
+      "week_start": "2026-12-14",
+      "person_id": "yuen-yuen-ang",
+      "person": "Yuen Yuen Ang",
+      "is_ces": true,
+      "title": "[Global Focus] Korea",
+      "has_text": true,
+      "url": "https://www.mk.co.kr/en/contributors/12234877",
+      "source": "매일경제",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "[Global Focus] Korea https://www.mk.co.kr/en/contributors/12234877",
+          "chars": 44
+        },
+        "bluesky": {
+          "text": "[Global Focus] Korea https://www.mk.co.kr/en/contributors/12234877",
+          "chars": 66
+        }
+      }
+    },
+    {
+      "id": 2799,
+      "date": "2026-12-15",
+      "week_start": "2026-12-14",
+      "person_id": "steven-teles",
+      "person": "Steven Teles",
+      "is_ces": true,
+      "title": "NIMBY-YIMBY fights have defined California politics. Now they’re coming to Congress",
+      "has_text": true,
+      "url": "https://www.sfchronicle.com/politics/article/housing-california-congress-22574799.php",
+      "source": "San Francisco Chronicle",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "NIMBY-YIMBY fights have defined California politics. Now they’re coming to Congress https://www.sfchronicle.com/politics/article/housing-california-congress-22574799.php",
+          "chars": 107
+        },
+        "bluesky": {
+          "text": "NIMBY-YIMBY fights have defined California politics. Now they’re coming to Congress https://www.sfchronicle.com/politics/article/housing-california-congress-22574799.php",
+          "chars": 169
+        }
+      }
+    },
     {
       "id": 2783,
       "date": "2026-12-14",
@@ -29,6 +107,58 @@
       }
     },
     {
+      "id": 2798,
+      "date": "2026-12-14",
+      "week_start": "2026-12-14",
+      "person_id": "ruth-braunstein",
+      "person": "Ruth Braunstein",
+      "is_ces": false,
+      "title": "Backslide event with Robert P. Jones (social posts)",
+      "has_text": true,
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7538335690993061890",
+      "source": "LinkedIn",
+      "source_type": "social network",
+      "similar_mention_count": 3,
+      "entity_sentiment": "neutral",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Backslide event with Robert P. Jones (social posts) https://www.linkedin.com/feed/update/urn:li:share:7538335690993061890",
+          "chars": 75
+        },
+        "bluesky": {
+          "text": "Backslide event with Robert P. Jones (social posts) https://www.linkedin.com/feed/update/urn:li:share:7538335690993061890",
+          "chars": 121
+        }
+      }
+    },
+    {
+      "id": 2806,
+      "date": "2026-12-14",
+      "week_start": "2026-12-14",
+      "person_id": "yascha-mounk",
+      "person": "Yascha Mounk",
+      "is_ces": false,
+      "title": "Não é a democracia que morre, é o pacto de 1945",
+      "has_text": true,
+      "url": "https://alemdarena.blogspot.com/2026/12/nao-e-democracia-que-morre-e-o-pacto-de.html",
+      "source": "além d'arena",
+      "source_type": "blog",
+      "similar_mention_count": 2,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Não é a democracia que morre, é o pacto de 1945 https://alemdarena.blogspot.com/2026/12/nao-e-democracia-que-morre-e-o-pacto-de.html",
+          "chars": 71
+        },
+        "bluesky": {
+          "text": "Não é a democracia que morre, é o pacto de 1945 https://alemdarena.blogspot.com/2026/12/nao-e-democracia-que-morre-e-o-pacto-de.html",
+          "chars": 132
+        }
+      }
+    },
+    {
       "id": 2786,
       "date": "2026-12-14",
       "week_start": "2026-12-14",
@@ -51,6 +181,153 @@
         "bluesky": {
           "text": "Infraestrutura Desportiva em África: 29 Líderes do Desporto, Finanças e Infra… https://africancollaborationsgroupacg.africa-newsroom.com/press/sport-infrastructure-in-africa-29-leaders-from-sport-finance-and-infrastructure-back-a-new-model-to-end-africas-era-of-white-elephant-empty-stadiums?lang=pt",
           "chars": 299
+        }
+      }
+    },
+    {
+      "id": 2808,
+      "date": "2026-12-14",
+      "week_start": "2026-12-14",
+      "person_id": "andre-nogueira",
+      "person": "André Nogueira",
+      "is_ces": false,
+      "title": "(no text captured)",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2807,
+      "date": "2026-12-14",
+      "week_start": "2026-12-14",
+      "person_id": "christopher-krupenye",
+      "person": "Christopher Krupenye",
+      "is_ces": false,
+      "title": "Nonhuman Primate Theory of Mind: Investigations Into Cues & Representations",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=ILq5wbujeP4",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "neutral",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Nonhuman Primate Theory of Mind: Investigations Into Cues & Representations https://www.youtube.com/watch?v=ILq5wbujeP4",
+          "chars": 99
+        },
+        "bluesky": {
+          "text": "Nonhuman Primate Theory of Mind: Investigations Into Cues & Representations https://www.youtube.com/watch?v=ILq5wbujeP4",
+          "chars": 119
+        }
+      }
+    },
+    {
+      "id": 2805,
+      "date": "2026-12-14",
+      "week_start": "2026-12-14",
+      "person_id": "henry-farrell",
+      "person": "Henry Farrell",
+      "is_ces": true,
+      "title": "O Brasil e os limites do poder americano",
+      "has_text": true,
+      "url": "https://resistencia.cc/2026/12/14/o-brasil-e-os-limites-do-poder-americano/",
+      "source": "Resistencia",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "O Brasil e os limites do poder americano https://resistencia.cc/2026/12/14/o-brasil-e-os-limites-do-poder-americano/",
+          "chars": 64
+        },
+        "bluesky": {
+          "text": "O Brasil e os limites do poder americano https://resistencia.cc/2026/12/14/o-brasil-e-os-limites-do-poder-americano/",
+          "chars": 116
+        }
+      }
+    },
+    {
+      "id": 2804,
+      "date": "2026-12-14",
+      "week_start": "2026-12-14",
+      "person_id": "louis-hyman",
+      "person": "Louis Hyman",
+      "is_ces": true,
+      "title": "Improving Academic Research Productivity with AI Tools",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=g29h08fAs2E",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Improving Academic Research Productivity with AI Tools https://www.youtube.com/watch?v=g29h08fAs2E",
+          "chars": 78
+        },
+        "bluesky": {
+          "text": "Improving Academic Research Productivity with AI Tools https://www.youtube.com/watch?v=g29h08fAs2E",
+          "chars": 98
+        }
+      }
+    },
+    {
+      "id": 2803,
+      "date": "2026-12-14",
+      "week_start": "2026-12-14",
+      "person_id": "peter-pomerantsev",
+      "person": "Peter Pomerantsev",
+      "is_ces": false,
+      "title": "Symposium on Propaganda for War: The Many Faces of Propaganda for War",
+      "has_text": true,
+      "url": "https://www.europesays.com/conflicts/124661/",
+      "source": "EUROPE SAYS",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "positive",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Symposium on Propaganda for War: The Many Faces of Propaganda for War https://www.europesays.com/conflicts/124661/",
+          "chars": 93
+        },
+        "bluesky": {
+          "text": "Symposium on Propaganda for War: The Many Faces of Propaganda for War https://www.europesays.com/conflicts/124661/",
+          "chars": 114
+        }
+      }
+    },
+    {
+      "id": 2801,
+      "date": "2026-12-14",
+      "week_start": "2026-12-14",
+      "person_id": "scott-warren",
+      "person": "Scott Warren",
+      "is_ces": false,
+      "title": "LinkedIn: Emmons and Warren democratic U-turn publication",
+      "has_text": true,
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7538341099703009280",
+      "source": "LinkedIn",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "positive",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "LinkedIn: Emmons and Warren democratic U-turn publication https://www.linkedin.com/feed/update/urn:li:share:7538341099703009280",
+          "chars": 81
+        },
+        "bluesky": {
+          "text": "LinkedIn: Emmons and Warren democratic U-turn publication https://www.linkedin.com/feed/update/urn:li:share:7538341099703009280",
+          "chars": 127
         }
       }
     },

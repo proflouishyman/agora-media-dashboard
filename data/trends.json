@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-14T07:04:36-05:00",
+  "generated_at": "2026-12-15T07:05:21-05:00",
   "window": {
     "start": "2026-07-02",
-    "end": "2026-12-14"
+    "end": "2026-12-15"
   },
   "scopes": {
     "all": {
       "totals": {
-        "mentions": 2787,
-        "in_digest": 569,
-        "reach_proxy": 14746,
+        "mentions": 2798,
+        "in_digest": 576,
+        "reach_proxy": 14760,
         "people_covered": 239,
         "people_tracked": 100,
-        "sources": 1062,
+        "sources": 1065,
         "negative": 18
       },
       "deltas": {
@@ -1195,9 +1195,16 @@
         },
         {
           "date": "2026-12-14",
-          "count": 6,
-          "reach": 11,
-          "in_digest": 0,
+          "count": 14,
+          "reach": 22,
+          "in_digest": 4,
+          "observed": true
+        },
+        {
+          "date": "2026-12-15",
+          "count": 3,
+          "reach": 3,
+          "in_digest": 3,
           "observed": true
         }
       ],
@@ -1516,23 +1523,23 @@
         },
         {
           "week_start": "2026-12-14",
-          "count": 6,
-          "reach": 11,
-          "in_digest": 0,
-          "people": 4,
+          "count": 17,
+          "reach": 25,
+          "in_digest": 7,
+          "people": 13,
           "sentiment": {
-            "positive": 1,
-            "neutral": 1,
+            "positive": 3,
+            "neutral": 4,
             "negative": 0,
-            "unknown": 4
+            "unknown": 10
           }
         }
       ],
       "sentiment": {
-        "positive": 156,
-        "neutral": 272,
+        "positive": 158,
+        "neutral": 275,
         "negative": 18,
-        "unknown": 2341
+        "unknown": 2347
       },
       "top_people": [
         {
@@ -1587,8 +1594,8 @@
         {
           "person_id": "henry-farrell",
           "name": "Henry Farrell",
-          "count": 75,
-          "reach": 123,
+          "count": 76,
+          "reach": 124,
           "is_ces": true
         },
         {
@@ -1599,24 +1606,24 @@
           "is_ces": false
         },
         {
-          "person_id": "namesake-noise-match-higher-education-johns-hopkins",
-          "name": "Namesake/noise match: higher education, Johns Hopkins",
-          "count": 61,
-          "reach": 128,
+          "person_id": "yascha-mounk",
+          "name": "Yascha Mounk",
+          "count": 63,
+          "reach": 256,
           "is_ces": false
         }
       ],
       "top_sources": [
         {
           "source": "Twitter",
-          "count": 410,
-          "reach": 6332,
+          "count": 411,
+          "reach": 6333,
           "is_other": false
         },
         {
           "source": "Youtube",
-          "count": 293,
-          "reach": 301,
+          "count": 296,
+          "reach": 304,
           "is_other": false
         },
         {
@@ -1627,8 +1634,8 @@
         },
         {
           "source": "LinkedIn",
-          "count": 79,
-          "reach": 82,
+          "count": 81,
+          "reach": 86,
           "is_other": false
         },
         {
@@ -1651,33 +1658,33 @@
         },
         {
           "source": "EUROPE SAYS",
-          "count": 36,
-          "reach": 53,
+          "count": 37,
+          "reach": 54,
           "is_other": false
         },
         {
           "source": "Other",
-          "count": 1725,
-          "reach": 7699,
+          "count": 1729,
+          "reach": 7704,
           "is_other": true
         }
       ],
       "source_types": [
         {
           "source_type": "online news",
-          "count": 1623
+          "count": 1627
         },
         {
           "source_type": "social network",
-          "count": 525
+          "count": 530
         },
         {
           "source_type": "blog",
-          "count": 101
+          "count": 102
         },
         {
           "source_type": "unresolved",
-          "count": 538
+          "count": 539
         }
       ],
       "negative_stories": [
@@ -1778,8 +1785,8 @@
           "positive": 5,
           "neutral": 18,
           "negative": 1,
-          "unknown": 51,
-          "total": 75
+          "unknown": 52,
+          "total": 76
         },
         {
           "row_label": "None (no captured text)",
@@ -1792,6 +1799,16 @@
           "total": 72
         },
         {
+          "row_label": "Yascha Mounk",
+          "person_id": "yascha-mounk",
+          "is_ces": false,
+          "positive": 2,
+          "neutral": 19,
+          "negative": 2,
+          "unknown": 40,
+          "total": 63
+        },
+        {
           "row_label": "Namesake/noise match: higher education, Johns Hopkins",
           "person_id": "namesake-noise-match-higher-education-johns-hopkins",
           "is_ces": false,
@@ -1802,24 +1819,14 @@
           "total": 61
         },
         {
-          "row_label": "Yascha Mounk",
-          "person_id": "yascha-mounk",
-          "is_ces": false,
-          "positive": 2,
-          "neutral": 18,
-          "negative": 2,
-          "unknown": 39,
-          "total": 61
-        },
-        {
           "row_label": "Yuen Yuen Ang",
           "person_id": "yuen-yuen-ang",
           "is_ces": true,
           "positive": 7,
           "neutral": 12,
           "negative": 0,
-          "unknown": 37,
-          "total": 56
+          "unknown": 38,
+          "total": 57
         },
         {
           "row_label": "Lilliana Mason",
@@ -1855,11 +1862,11 @@
           "row_label": "Scott Warren",
           "person_id": "scott-warren",
           "is_ces": false,
-          "positive": 9,
+          "positive": 10,
           "neutral": 11,
           "negative": 0,
           "unknown": 17,
-          "total": 37
+          "total": 38
         },
         {
           "row_label": "Namesake/noise match: Hopkins, agora",
@@ -1898,8 +1905,18 @@
           "positive": 6,
           "neutral": 13,
           "negative": 0,
-          "unknown": 11,
-          "total": 30
+          "unknown": 12,
+          "total": 31
+        },
+        {
+          "row_label": "Ruth Braunstein",
+          "person_id": "ruth-braunstein",
+          "is_ces": false,
+          "positive": 10,
+          "neutral": 9,
+          "negative": 0,
+          "unknown": 9,
+          "total": 28
         },
         {
           "row_label": "Eliot Cohen",
@@ -1912,13 +1929,13 @@
           "total": 27
         },
         {
-          "row_label": "Ruth Braunstein",
-          "person_id": "ruth-braunstein",
+          "row_label": "Peter Pomerantsev",
+          "person_id": "peter-pomerantsev",
           "is_ces": false,
-          "positive": 10,
-          "neutral": 8,
+          "positive": 5,
+          "neutral": 1,
           "negative": 0,
-          "unknown": 9,
+          "unknown": 21,
           "total": 27
         },
         {
@@ -1929,16 +1946,6 @@
           "neutral": 0,
           "negative": 0,
           "unknown": 26,
-          "total": 26
-        },
-        {
-          "row_label": "Peter Pomerantsev",
-          "person_id": "peter-pomerantsev",
-          "is_ces": false,
-          "positive": 4,
-          "neutral": 1,
-          "negative": 0,
-          "unknown": 21,
           "total": 26
         },
         {
@@ -1972,6 +1979,16 @@
           "total": 17
         },
         {
+          "row_label": "André Nogueira",
+          "person_id": "andre-nogueira",
+          "is_ces": false,
+          "positive": 0,
+          "neutral": 1,
+          "negative": 0,
+          "unknown": 14,
+          "total": 15
+        },
+        {
           "row_label": "Denise Dresser",
           "person_id": "denise-dresser",
           "is_ces": false,
@@ -2000,16 +2017,6 @@
           "negative": 0,
           "unknown": 5,
           "total": 15
-        },
-        {
-          "row_label": "André Nogueira",
-          "person_id": "andre-nogueira",
-          "is_ces": false,
-          "positive": 0,
-          "neutral": 1,
-          "negative": 0,
-          "unknown": 13,
-          "total": 14
         },
         {
           "row_label": "Emily White",
@@ -2212,6 +2219,16 @@
           "total": 7
         },
         {
+          "row_label": "Christopher Krupenye",
+          "person_id": "christopher-krupenye",
+          "is_ces": false,
+          "positive": 1,
+          "neutral": 3,
+          "negative": 0,
+          "unknown": 3,
+          "total": 7
+        },
+        {
           "row_label": "Ling Chen",
           "person_id": "ling-chen",
           "is_ces": false,
@@ -2242,14 +2259,14 @@
           "total": 7
         },
         {
-          "row_label": "Christopher Krupenye",
-          "person_id": "christopher-krupenye",
-          "is_ces": false,
-          "positive": 1,
-          "neutral": 2,
+          "row_label": "Steven Teles",
+          "person_id": "steven-teles",
+          "is_ces": true,
+          "positive": 2,
+          "neutral": 1,
           "negative": 0,
-          "unknown": 3,
-          "total": 6
+          "unknown": 4,
+          "total": 7
         },
         {
           "row_label": "Denise Dresser (namesake, OpenAI)",
@@ -2289,16 +2306,6 @@
           "neutral": 0,
           "negative": 0,
           "unknown": 6,
-          "total": 6
-        },
-        {
-          "row_label": "Steven Teles",
-          "person_id": "steven-teles",
-          "is_ces": true,
-          "positive": 2,
-          "neutral": 1,
-          "negative": 0,
-          "unknown": 3,
           "total": 6
         },
         {
@@ -4095,35 +4102,35 @@
       "source_type_sentiment_crosstab": [
         {
           "row_label": "online news",
-          "positive": 53,
+          "positive": 54,
           "neutral": 170,
           "negative": 6,
-          "unknown": 1394,
-          "total": 1623
+          "unknown": 1397,
+          "total": 1627
         },
         {
           "row_label": "social network",
-          "positive": 69,
-          "neutral": 79,
+          "positive": 70,
+          "neutral": 82,
           "negative": 1,
-          "unknown": 376,
-          "total": 525
+          "unknown": 377,
+          "total": 530
         },
         {
           "row_label": "blog",
           "positive": 9,
           "neutral": 11,
           "negative": 1,
-          "unknown": 80,
-          "total": 101
+          "unknown": 81,
+          "total": 102
         },
         {
           "row_label": "unresolved",
           "positive": 25,
           "neutral": 12,
           "negative": 10,
-          "unknown": 491,
-          "total": 538
+          "unknown": 492,
+          "total": 539
         }
       ],
       "sentiment_examples": {
@@ -4355,6 +4362,26 @@
         },
         "positive": {
           "stories": [
+            {
+              "id": 2803,
+              "person": "Peter Pomerantsev",
+              "person_id": "peter-pomerantsev",
+              "is_ces": false,
+              "title": "Symposium on Propaganda for War: The Many Faces of Propaganda for War",
+              "url": "https://www.europesays.com/conflicts/124661/",
+              "source": "EUROPE SAYS",
+              "date": "2026-12-14"
+            },
+            {
+              "id": 2801,
+              "person": "Scott Warren",
+              "person_id": "scott-warren",
+              "is_ces": false,
+              "title": "LinkedIn: Emmons and Warren democratic U-turn publication",
+              "url": "https://www.linkedin.com/feed/update/urn:li:share:7538341099703009280",
+              "source": "LinkedIn",
+              "date": "2026-12-14"
+            },
             {
               "id": 2785,
               "person": "Anne Applebaum",
@@ -5918,20 +5945,20 @@
           ],
           "top_keyphrases": [
             {
+              "keyphrase": "organization",
+              "count": 16
+            },
+            {
               "keyphrase": "democracy",
               "count": 16
             },
             {
-              "keyphrase": "organization",
-              "count": 15
+              "keyphrase": "person",
+              "count": 9
             },
             {
               "keyphrase": "country",
               "count": 9
-            },
-            {
-              "keyphrase": "person",
-              "count": 8
             },
             {
               "keyphrase": "author",
@@ -5963,12 +5990,12 @@
     },
     "ces": {
       "totals": {
-        "mentions": 196,
-        "in_digest": 129,
-        "reach_proxy": 374,
+        "mentions": 200,
+        "in_digest": 132,
+        "reach_proxy": 378,
         "people_covered": 11,
         "people_tracked": 17,
-        "sources": 118,
+        "sources": 121,
         "negative": 1
       },
       "deltas": {
@@ -7151,9 +7178,16 @@
         },
         {
           "date": "2026-12-14",
-          "count": 0,
-          "reach": 0,
-          "in_digest": 0,
+          "count": 2,
+          "reach": 2,
+          "in_digest": 1,
+          "observed": true
+        },
+        {
+          "date": "2026-12-15",
+          "count": 2,
+          "reach": 2,
+          "in_digest": 2,
           "observed": true
         }
       ],
@@ -7472,15 +7506,15 @@
         },
         {
           "week_start": "2026-12-14",
-          "count": 0,
-          "reach": 0,
-          "in_digest": 0,
-          "people": 0,
+          "count": 4,
+          "reach": 4,
+          "in_digest": 3,
+          "people": 4,
           "sentiment": {
             "positive": 0,
             "neutral": 0,
             "negative": 0,
-            "unknown": 0
+            "unknown": 4
           }
         }
       ],
@@ -7488,28 +7522,28 @@
         "positive": 24,
         "neutral": 54,
         "negative": 1,
-        "unknown": 117
+        "unknown": 121
       },
       "top_people": [
         {
           "person_id": "henry-farrell",
           "name": "Henry Farrell",
-          "count": 75,
-          "reach": 123,
+          "count": 76,
+          "reach": 124,
           "is_ces": true
         },
         {
           "person_id": "yuen-yuen-ang",
           "name": "Yuen Yuen Ang",
-          "count": 56,
-          "reach": 105,
+          "count": 57,
+          "reach": 106,
           "is_ces": true
         },
         {
           "person_id": "louis-hyman",
           "name": "Louis Hyman",
-          "count": 30,
-          "reach": 48,
+          "count": 31,
+          "reach": 49,
           "is_ces": true
         },
         {
@@ -7529,8 +7563,8 @@
         {
           "person_id": "steven-teles",
           "name": "Steven Teles",
-          "count": 6,
-          "reach": 10,
+          "count": 7,
+          "reach": 11,
           "is_ces": true
         },
         {
@@ -7571,8 +7605,8 @@
         },
         {
           "source": "Youtube",
-          "count": 16,
-          "reach": 17,
+          "count": 17,
+          "reach": 18,
           "is_other": false
         },
         {
@@ -7613,19 +7647,19 @@
         },
         {
           "source": "Other",
-          "count": 128,
-          "reach": 260,
+          "count": 131,
+          "reach": 263,
           "is_other": true
         }
       ],
       "source_types": [
         {
           "source_type": "online news",
-          "count": 112
+          "count": 115
         },
         {
           "source_type": "social network",
-          "count": 33
+          "count": 34
         },
         {
           "source_type": "blog",
@@ -7647,8 +7681,8 @@
           "positive": 5,
           "neutral": 18,
           "negative": 1,
-          "unknown": 51,
-          "total": 75
+          "unknown": 52,
+          "total": 76
         },
         {
           "row_label": "Yuen Yuen Ang",
@@ -7657,8 +7691,8 @@
           "positive": 7,
           "neutral": 12,
           "negative": 0,
-          "unknown": 37,
-          "total": 56
+          "unknown": 38,
+          "total": 57
         },
         {
           "row_label": "Louis Hyman",
@@ -7667,8 +7701,8 @@
           "positive": 6,
           "neutral": 13,
           "negative": 0,
-          "unknown": 11,
-          "total": 30
+          "unknown": 12,
+          "total": 31
         },
         {
           "row_label": "Angus Burgin",
@@ -7697,8 +7731,8 @@
           "positive": 2,
           "neutral": 1,
           "negative": 0,
-          "unknown": 3,
-          "total": 6
+          "unknown": 4,
+          "total": 7
         },
         {
           "row_label": "Trevor Brown",
@@ -7757,16 +7791,16 @@
           "positive": 14,
           "neutral": 34,
           "negative": 1,
-          "unknown": 63,
-          "total": 112
+          "unknown": 66,
+          "total": 115
         },
         {
           "row_label": "social network",
           "positive": 4,
           "neutral": 16,
           "negative": 0,
-          "unknown": 13,
-          "total": 33
+          "unknown": 14,
+          "total": 34
         },
         {
           "row_label": "blog",
