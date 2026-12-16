@@ -971,16 +971,16 @@
       "Continuing Faculty + Fellows"
     ],
     "is_ces": false,
-    "mentions_total": 63,
+    "mentions_total": 65,
     "mentions_in_digest": 27,
-    "reach_proxy": 256,
+    "reach_proxy": 260,
     "first_mention_date": "2026-07-02",
     "last_mention_date": "2026-12-15",
     "sentiment": {
-      "positive": 2,
+      "positive": 3,
       "neutral": 19,
       "negative": 2,
-      "unknown": 40
+      "unknown": 41
     },
     "top_sources": [
       {
@@ -1062,8 +1062,8 @@
       },
       {
         "week_start": "2026-12-14",
-        "count": 2,
-        "reach": 3
+        "count": 4,
+        "reach": 7
       }
     ]
   },
@@ -1293,16 +1293,16 @@
       "Core Faculty"
     ],
     "is_ces": false,
-    "mentions_total": 52,
+    "mentions_total": 53,
     "mentions_in_digest": 37,
-    "reach_proxy": 102,
+    "reach_proxy": 103,
     "first_mention_date": "2026-07-08",
-    "last_mention_date": "2026-12-05",
+    "last_mention_date": "2026-12-16",
     "sentiment": {
       "positive": 10,
       "neutral": 12,
       "negative": 1,
-      "unknown": 29
+      "unknown": 30
     },
     "top_sources": [
       {
@@ -1384,8 +1384,8 @@
       },
       {
         "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       }
     ]
   },
@@ -1401,16 +1401,16 @@
       "Affiliated Faculty"
     ],
     "is_ces": false,
-    "mentions_total": 50,
-    "mentions_in_digest": 16,
-    "reach_proxy": 79,
+    "mentions_total": 51,
+    "mentions_in_digest": 17,
+    "reach_proxy": 80,
     "first_mention_date": "2026-07-03",
-    "last_mention_date": "2026-12-08",
+    "last_mention_date": "2026-12-16",
     "sentiment": {
       "positive": 6,
       "neutral": 14,
       "negative": 1,
-      "unknown": 29
+      "unknown": 30
     },
     "top_sources": [
       {
@@ -1492,8 +1492,8 @@
       },
       {
         "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       }
     ]
   },
@@ -2149,21 +2149,21 @@
       "Core Faculty"
     ],
     "is_ces": false,
-    "mentions_total": 28,
-    "mentions_in_digest": 25,
-    "reach_proxy": 49,
+    "mentions_total": 30,
+    "mentions_in_digest": 26,
+    "reach_proxy": 52,
     "first_mention_date": "2026-07-04",
-    "last_mention_date": "2026-12-14",
+    "last_mention_date": "2026-12-15",
     "sentiment": {
-      "positive": 10,
-      "neutral": 9,
+      "positive": 11,
+      "neutral": 10,
       "negative": 0,
       "unknown": 9
     },
     "top_sources": [
       {
         "source": "LinkedIn",
-        "count": 6
+        "count": 7
       },
       {
         "source": "Baltimore Fishbowl",
@@ -2240,8 +2240,8 @@
       },
       {
         "week_start": "2026-12-14",
-        "count": 1,
-        "reach": 3
+        "count": 3,
+        "reach": 6
       }
     ]
   },
@@ -6618,6 +6618,114 @@
     ]
   },
   {
+    "id": "consuelo-amat",
+    "name": "Consuelo Amat",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "SNF Agora Institute Assistant Professor of Political Science",
+    "profile_url": "https://snfagora.jhu.edu/directory/consuelo-amat/",
+    "photo_url": null,
+    "categories": [
+      "Core Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 5,
+    "mentions_in_digest": 5,
+    "reach_proxy": 13,
+    "first_mention_date": "2026-10-12",
+    "last_mention_date": "2026-12-16",
+    "sentiment": {
+      "positive": 2,
+      "neutral": 0,
+      "negative": 0,
+      "unknown": 3
+    },
+    "top_sources": [
+      {
+        "source": "Big News Network",
+        "count": 1
+      },
+      {
+        "source": "EUROPE SAYS",
+        "count": 1
+      },
+      {
+        "source": "Phys.org",
+        "count": 1
+      },
+      {
+        "source": "Political Science | Johns Hopkins University",
+        "count": 1
+      },
+      {
+        "source": "The Hub",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 3,
+        "reach": 11
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 1,
+        "reach": 1
+      }
+    ]
+  },
+  {
     "id": "leah-wright-rigueur",
     "name": "Leah Wright Rigueur",
     "kind": "unmatched",
@@ -6925,110 +7033,6 @@
         "week_start": "2026-12-07",
         "count": 0,
         "reach": 0
-      },
-      {
-        "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "consuelo-amat",
-    "name": "Consuelo Amat",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "SNF Agora Institute Assistant Professor of Political Science",
-    "profile_url": "https://snfagora.jhu.edu/directory/consuelo-amat/",
-    "photo_url": null,
-    "categories": [
-      "Core Faculty"
-    ],
-    "is_ces": false,
-    "mentions_total": 4,
-    "mentions_in_digest": 4,
-    "reach_proxy": 12,
-    "first_mention_date": "2026-10-12",
-    "last_mention_date": "2026-12-11",
-    "sentiment": {
-      "positive": 2,
-      "neutral": 0,
-      "negative": 0,
-      "unknown": 2
-    },
-    "top_sources": [
-      {
-        "source": "Big News Network",
-        "count": 1
-      },
-      {
-        "source": "EUROPE SAYS",
-        "count": 1
-      },
-      {
-        "source": "Phys.org",
-        "count": 1
-      },
-      {
-        "source": "The Hub",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 3,
-        "reach": 11
       },
       {
         "week_start": "2026-12-14",

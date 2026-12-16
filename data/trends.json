@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-15T07:05:21-05:00",
+  "generated_at": "2026-12-16T07:05:14-05:00",
   "window": {
     "start": "2026-07-02",
-    "end": "2026-12-15"
+    "end": "2026-12-16"
   },
   "scopes": {
     "all": {
       "totals": {
-        "mentions": 2798,
-        "in_digest": 576,
-        "reach_proxy": 14760,
+        "mentions": 2805,
+        "in_digest": 579,
+        "reach_proxy": 14770,
         "people_covered": 239,
         "people_tracked": 100,
-        "sources": 1065,
+        "sources": 1069,
         "negative": 18
       },
       "deltas": {
@@ -1202,9 +1202,16 @@
         },
         {
           "date": "2026-12-15",
+          "count": 7,
+          "reach": 10,
+          "in_digest": 4,
+          "observed": true
+        },
+        {
+          "date": "2026-12-16",
           "count": 3,
           "reach": 3,
-          "in_digest": 3,
+          "in_digest": 2,
           "observed": true
         }
       ],
@@ -1523,23 +1530,23 @@
         },
         {
           "week_start": "2026-12-14",
-          "count": 17,
-          "reach": 25,
-          "in_digest": 7,
-          "people": 13,
+          "count": 24,
+          "reach": 35,
+          "in_digest": 10,
+          "people": 16,
           "sentiment": {
-            "positive": 3,
-            "neutral": 4,
+            "positive": 5,
+            "neutral": 5,
             "negative": 0,
-            "unknown": 10
+            "unknown": 14
           }
         }
       ],
       "sentiment": {
-        "positive": 158,
-        "neutral": 275,
+        "positive": 160,
+        "neutral": 276,
         "negative": 18,
-        "unknown": 2347
+        "unknown": 2351
       },
       "top_people": [
         {
@@ -1608,8 +1615,8 @@
         {
           "person_id": "yascha-mounk",
           "name": "Yascha Mounk",
-          "count": 63,
-          "reach": 256,
+          "count": 65,
+          "reach": 260,
           "is_ces": false
         }
       ],
@@ -1634,8 +1641,8 @@
         },
         {
           "source": "LinkedIn",
-          "count": 81,
-          "reach": 86,
+          "count": 82,
+          "reach": 87,
           "is_other": false
         },
         {
@@ -1664,27 +1671,27 @@
         },
         {
           "source": "Other",
-          "count": 1729,
-          "reach": 7704,
+          "count": 1735,
+          "reach": 7713,
           "is_other": true
         }
       ],
       "source_types": [
         {
           "source_type": "online news",
-          "count": 1627
+          "count": 1629
         },
         {
           "source_type": "social network",
-          "count": 530
+          "count": 533
         },
         {
           "source_type": "blog",
-          "count": 102
+          "count": 103
         },
         {
           "source_type": "unresolved",
-          "count": 539
+          "count": 540
         }
       ],
       "negative_stories": [
@@ -1802,11 +1809,11 @@
           "row_label": "Yascha Mounk",
           "person_id": "yascha-mounk",
           "is_ces": false,
-          "positive": 2,
+          "positive": 3,
           "neutral": 19,
           "negative": 2,
-          "unknown": 40,
-          "total": 63
+          "unknown": 41,
+          "total": 65
         },
         {
           "row_label": "Namesake/noise match: higher education, Johns Hopkins",
@@ -1835,8 +1842,8 @@
           "positive": 10,
           "neutral": 12,
           "negative": 1,
-          "unknown": 29,
-          "total": 52
+          "unknown": 30,
+          "total": 53
         },
         {
           "row_label": "Sean Carroll",
@@ -1845,8 +1852,8 @@
           "positive": 6,
           "neutral": 14,
           "negative": 1,
-          "unknown": 29,
-          "total": 50
+          "unknown": 30,
+          "total": 51
         },
         {
           "row_label": "Namesake/noise match: Higher Education, Johns Hopkins",
@@ -1912,11 +1919,11 @@
           "row_label": "Ruth Braunstein",
           "person_id": "ruth-braunstein",
           "is_ces": false,
-          "positive": 10,
-          "neutral": 9,
+          "positive": 11,
+          "neutral": 10,
           "negative": 0,
           "unknown": 9,
-          "total": 28
+          "total": 30
         },
         {
           "row_label": "Eliot Cohen",
@@ -2329,6 +2336,16 @@
           "total": 5
         },
         {
+          "row_label": "Consuelo Amat",
+          "person_id": "consuelo-amat",
+          "is_ces": false,
+          "positive": 2,
+          "neutral": 0,
+          "negative": 0,
+          "unknown": 3,
+          "total": 5
+        },
+        {
           "row_label": "Leah Wright Rigueur",
           "person_id": "leah-wright-rigueur",
           "is_ces": false,
@@ -2354,16 +2371,6 @@
           "is_ces": false,
           "positive": 1,
           "neutral": 1,
-          "negative": 0,
-          "unknown": 2,
-          "total": 4
-        },
-        {
-          "row_label": "Consuelo Amat",
-          "person_id": "consuelo-amat",
-          "is_ces": false,
-          "positive": 2,
-          "neutral": 0,
           "negative": 0,
           "unknown": 2,
           "total": 4
@@ -4105,32 +4112,32 @@
           "positive": 54,
           "neutral": 170,
           "negative": 6,
-          "unknown": 1397,
-          "total": 1627
+          "unknown": 1399,
+          "total": 1629
         },
         {
           "row_label": "social network",
-          "positive": 70,
-          "neutral": 82,
+          "positive": 72,
+          "neutral": 83,
           "negative": 1,
           "unknown": 377,
-          "total": 530
+          "total": 533
         },
         {
           "row_label": "blog",
           "positive": 9,
           "neutral": 11,
           "negative": 1,
-          "unknown": 81,
-          "total": 102
+          "unknown": 82,
+          "total": 103
         },
         {
           "row_label": "unresolved",
           "positive": 25,
           "neutral": 12,
           "negative": 10,
-          "unknown": 492,
-          "total": 539
+          "unknown": 493,
+          "total": 540
         }
       ],
       "sentiment_examples": {
@@ -4362,6 +4369,26 @@
         },
         "positive": {
           "stories": [
+            {
+              "id": 2812,
+              "person": "Yascha Mounk",
+              "person_id": "yascha-mounk",
+              "is_ces": false,
+              "title": "The Good Fight: Ben Buchanan on AI and National Security (repeat of 12-15)",
+              "url": "https://www.youtube.com/watch?v=QbF77evvJfk",
+              "source": "YouTube",
+              "date": "2026-12-15"
+            },
+            {
+              "id": 2809,
+              "person": "Ruth Braunstein",
+              "person_id": "ruth-braunstein",
+              "is_ces": false,
+              "title": "Common Ground Live opening quote (SNF Agora Instagram/LinkedIn)",
+              "url": "https://www.instagram.com/p/Dg-lRfXEfWv/",
+              "source": "Instagram",
+              "date": "2026-12-15"
+            },
             {
               "id": 2803,
               "person": "Peter Pomerantsev",
@@ -5953,6 +5980,10 @@
               "count": 16
             },
             {
+              "keyphrase": "author",
+              "count": 9
+            },
+            {
               "keyphrase": "person",
               "count": 9
             },
@@ -5961,15 +5992,15 @@
               "count": 9
             },
             {
-              "keyphrase": "author",
-              "count": 8
-            },
-            {
               "keyphrase": "book",
               "count": 8
             },
             {
               "keyphrase": "conversation",
+              "count": 7
+            },
+            {
+              "keyphrase": "community",
               "count": 6
             },
             {
@@ -5978,10 +6009,6 @@
             },
             {
               "keyphrase": "research",
-              "count": 6
-            },
-            {
-              "keyphrase": "civil dialogue",
               "count": 6
             }
           ]
@@ -7188,6 +7215,13 @@
           "count": 2,
           "reach": 2,
           "in_digest": 2,
+          "observed": true
+        },
+        {
+          "date": "2026-12-16",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
           "observed": true
         }
       ],
