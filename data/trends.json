@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-16T07:05:14-05:00",
+  "generated_at": "2026-12-17T07:05:45-05:00",
   "window": {
     "start": "2026-07-02",
-    "end": "2026-12-16"
+    "end": "2026-12-17"
   },
   "scopes": {
     "all": {
       "totals": {
-        "mentions": 2805,
-        "in_digest": 579,
-        "reach_proxy": 14770,
-        "people_covered": 239,
+        "mentions": 2827,
+        "in_digest": 584,
+        "reach_proxy": 15301,
+        "people_covered": 240,
         "people_tracked": 100,
-        "sources": 1069,
+        "sources": 1076,
         "negative": 18
       },
       "deltas": {
@@ -1209,8 +1209,15 @@
         },
         {
           "date": "2026-12-16",
-          "count": 3,
-          "reach": 3,
+          "count": 19,
+          "reach": 22,
+          "in_digest": 5,
+          "observed": true
+        },
+        {
+          "date": "2026-12-17",
+          "count": 6,
+          "reach": 512,
           "in_digest": 2,
           "observed": true
         }
@@ -1530,23 +1537,23 @@
         },
         {
           "week_start": "2026-12-14",
-          "count": 24,
-          "reach": 35,
-          "in_digest": 10,
-          "people": 16,
+          "count": 46,
+          "reach": 566,
+          "in_digest": 15,
+          "people": 20,
           "sentiment": {
-            "positive": 5,
-            "neutral": 5,
+            "positive": 6,
+            "neutral": 6,
             "negative": 0,
-            "unknown": 14
+            "unknown": 34
           }
         }
       ],
       "sentiment": {
-        "positive": 160,
-        "neutral": 276,
+        "positive": 161,
+        "neutral": 277,
         "negative": 18,
-        "unknown": 2351
+        "unknown": 2371
       },
       "top_people": [
         {
@@ -1566,8 +1573,8 @@
         {
           "person_id": "anne-applebaum",
           "name": "Anne Applebaum",
-          "count": 152,
-          "reach": 1306,
+          "count": 154,
+          "reach": 1815,
           "is_ces": false
         },
         {
@@ -1623,14 +1630,14 @@
       "top_sources": [
         {
           "source": "Twitter",
-          "count": 411,
-          "reach": 6333,
+          "count": 412,
+          "reach": 6335,
           "is_other": false
         },
         {
           "source": "Youtube",
-          "count": 296,
-          "reach": 304,
+          "count": 300,
+          "reach": 309,
           "is_other": false
         },
         {
@@ -1647,8 +1654,8 @@
         },
         {
           "source": "Substack",
-          "count": 66,
-          "reach": 81,
+          "count": 67,
+          "reach": 84,
           "is_other": false
         },
         {
@@ -1671,27 +1678,27 @@
         },
         {
           "source": "Other",
-          "count": 1735,
-          "reach": 7713,
+          "count": 1751,
+          "reach": 8234,
           "is_other": true
         }
       ],
       "source_types": [
         {
           "source_type": "online news",
-          "count": 1629
+          "count": 1646
         },
         {
           "source_type": "social network",
-          "count": 533
+          "count": 538
         },
         {
           "source_type": "blog",
-          "count": 103
+          "count": 104
         },
         {
           "source_type": "unresolved",
-          "count": 540
+          "count": 539
         }
       ],
       "negative_stories": [
@@ -1742,8 +1749,8 @@
           "positive": 18,
           "neutral": 20,
           "negative": 9,
-          "unknown": 105,
-          "total": 152
+          "unknown": 107,
+          "total": 154
         },
         {
           "row_label": "SNF Agora Institute",
@@ -1919,11 +1926,11 @@
           "row_label": "Ruth Braunstein",
           "person_id": "ruth-braunstein",
           "is_ces": false,
-          "positive": 11,
+          "positive": 12,
           "neutral": 10,
           "negative": 0,
           "unknown": 9,
-          "total": 30
+          "total": 31
         },
         {
           "row_label": "Eliot Cohen",
@@ -1954,6 +1961,16 @@
           "negative": 0,
           "unknown": 26,
           "total": 26
+        },
+        {
+          "row_label": "(none)",
+          "person_id": "none",
+          "is_ces": false,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "unknown": 24,
+          "total": 24
         },
         {
           "row_label": "Namesake/noise match: Johns Hopkins, Higher Education",
@@ -2006,6 +2023,16 @@
           "total": 15
         },
         {
+          "row_label": "Jeremy Wallace",
+          "person_id": "jeremy-wallace",
+          "is_ces": false,
+          "positive": 1,
+          "neutral": 4,
+          "negative": 0,
+          "unknown": 10,
+          "total": 15
+        },
+        {
           "row_label": "Leah Wright",
           "person_id": "leah-wright",
           "is_ces": false,
@@ -2033,16 +2060,6 @@
           "neutral": 0,
           "negative": 0,
           "unknown": 12,
-          "total": 14
-        },
-        {
-          "row_label": "Jeremy Wallace",
-          "person_id": "jeremy-wallace",
-          "is_ces": false,
-          "positive": 1,
-          "neutral": 4,
-          "negative": 0,
-          "unknown": 9,
           "total": 14
         },
         {
@@ -2166,18 +2183,18 @@
           "total": 9
         },
         {
-          "row_label": "(false positive)",
-          "person_id": "false-positive",
+          "row_label": "Nina Hall",
+          "person_id": "nina-hall",
           "is_ces": false,
-          "positive": 0,
-          "neutral": 0,
+          "positive": 1,
+          "neutral": 3,
           "negative": 0,
-          "unknown": 8,
-          "total": 8
+          "unknown": 5,
+          "total": 9
         },
         {
-          "row_label": "(none)",
-          "person_id": "none",
+          "row_label": "(false positive)",
+          "person_id": "false-positive",
           "is_ces": false,
           "positive": 0,
           "neutral": 0,
@@ -2203,16 +2220,6 @@
           "neutral": 1,
           "negative": 0,
           "unknown": 4,
-          "total": 8
-        },
-        {
-          "row_label": "Nina Hall",
-          "person_id": "nina-hall",
-          "is_ces": false,
-          "positive": 1,
-          "neutral": 2,
-          "negative": 0,
-          "unknown": 5,
           "total": 8
         },
         {
@@ -4086,6 +4093,16 @@
           "total": 1
         },
         {
+          "row_label": "Steve Teles",
+          "person_id": "steve-teles",
+          "is_ces": false,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "unknown": 1,
+          "total": 1
+        },
+        {
           "row_label": "Suchi Saria (not tracked)",
           "person_id": "suchi-saria-not-tracked",
           "is_ces": false,
@@ -4109,35 +4126,35 @@
       "source_type_sentiment_crosstab": [
         {
           "row_label": "online news",
-          "positive": 54,
+          "positive": 55,
           "neutral": 170,
           "negative": 6,
-          "unknown": 1399,
-          "total": 1629
+          "unknown": 1415,
+          "total": 1646
         },
         {
           "row_label": "social network",
           "positive": 72,
-          "neutral": 83,
+          "neutral": 84,
           "negative": 1,
-          "unknown": 377,
-          "total": 533
+          "unknown": 381,
+          "total": 538
         },
         {
           "row_label": "blog",
           "positive": 9,
           "neutral": 11,
           "negative": 1,
-          "unknown": 82,
-          "total": 103
+          "unknown": 83,
+          "total": 104
         },
         {
           "row_label": "unresolved",
           "positive": 25,
           "neutral": 12,
           "negative": 10,
-          "unknown": 493,
-          "total": 540
+          "unknown": 492,
+          "total": 539
         }
       ],
       "sentiment_examples": {
@@ -4369,6 +4386,16 @@
         },
         "positive": {
           "stories": [
+            {
+              "id": 2831,
+              "person": "Ruth Braunstein",
+              "person_id": "ruth-braunstein",
+              "is_ces": false,
+              "title": "Is Paying Taxes a Moral Obligation?",
+              "url": "https://www.forbes.com/sites/taxnotes/2026/12/16/is-paying-taxes-a-moral-obligation/",
+              "source": "Forbes",
+              "date": "2026-12-16"
+            },
             {
               "id": 2812,
               "person": "Yascha Mounk",
@@ -5980,6 +6007,10 @@
               "count": 16
             },
             {
+              "keyphrase": "book",
+              "count": 9
+            },
+            {
               "keyphrase": "author",
               "count": 9
             },
@@ -5990,10 +6021,6 @@
             {
               "keyphrase": "country",
               "count": 9
-            },
-            {
-              "keyphrase": "book",
-              "count": 8
             },
             {
               "keyphrase": "conversation",
@@ -7219,6 +7246,13 @@
         },
         {
           "date": "2026-12-16",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": true
+        },
+        {
+          "date": "2026-12-17",
           "count": 0,
           "reach": 0,
           "in_digest": 0,

@@ -1,7 +1,570 @@
 {
-  "generated_at": "2026-12-16T07:05:14-05:00",
-  "count": 2805,
+  "generated_at": "2026-12-17T07:05:45-05:00",
+  "count": 2827,
   "stories": [
+    {
+      "id": 2837,
+      "date": "2026-12-17",
+      "week_start": "2026-12-14",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "(no captured text)",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter/Reddit",
+      "source_type": null,
+      "similar_mention_count": 506,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2817,
+      "date": "2026-12-17",
+      "week_start": "2026-12-14",
+      "person_id": "nina-hall",
+      "person": "Nina Hall",
+      "is_ces": false,
+      "title": "Come promuovere una mobilità più sicura e più sostenibile a Bologna e il territorio metropolitano?",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=2hgdBFXKr5w",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 2,
+      "entity_sentiment": "neutral",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Come promuovere una mobilità più sicura e più sostenibile a Bologna e il territorio metropolitano? https://www.youtube.com/watch?v=2hgdBFXKr5w",
+          "chars": 122
+        },
+        "bluesky": {
+          "text": "Come promuovere una mobilità più sicura e più sostenibile a Bologna e il territorio metropolitano? https://www.youtube.com/watch?v=2hgdBFXKr5w",
+          "chars": 142
+        }
+      }
+    },
+    {
+      "id": 2820,
+      "date": "2026-12-17",
+      "week_start": "2026-12-14",
+      "person_id": "none",
+      "person": "(none)",
+      "is_ces": false,
+      "title": "US universities in AUKUS Pillar II: Finding opportunity amid uncertainty in the US defence research ecosystem",
+      "has_text": true,
+      "url": "https://www.ussc.edu.au/us-universities-in-aukus-pillar-ii-finding-opportunity-amid-uncertainty-in-the-us-defence-research-ecosystem",
+      "source": "The United States Studies Centre",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "US universities in AUKUS Pillar II: Finding opportunity amid uncertainty in the US defence research ecosystem https://www.ussc.edu.au/us-universities-in-aukus-pillar-ii-finding-opportunity-amid-uncertainty-in-the-us-defence-research-ecosystem",
+          "chars": 133
+        },
+        "bluesky": {
+          "text": "US universities in AUKUS Pillar II: Finding opportunity amid uncertainty in the US defence research ecosystem https://www.ussc.edu.au/us-universities-in-aukus-pillar-ii-finding-opportunity-amid-uncertainty-in-the-us-defence-research-ecosystem",
+          "chars": 242
+        }
+      }
+    },
+    {
+      "id": 2819,
+      "date": "2026-12-17",
+      "week_start": "2026-12-14",
+      "person_id": "none",
+      "person": "(none)",
+      "is_ces": false,
+      "title": "Se um asteroide cair no Atlântico, o que chega ao Brasil?",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=c_YgNpSfXL4",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Se um asteroide cair no Atlântico, o que chega ao Brasil? https://www.youtube.com/watch?v=c_YgNpSfXL4",
+          "chars": 81
+        },
+        "bluesky": {
+          "text": "Se um asteroide cair no Atlântico, o que chega ao Brasil? https://www.youtube.com/watch?v=c_YgNpSfXL4",
+          "chars": 101
+        }
+      }
+    },
+    {
+      "id": 2818,
+      "date": "2026-12-17",
+      "week_start": "2026-12-14",
+      "person_id": "none",
+      "person": "(none)",
+      "is_ces": false,
+      "title": "How the IB Diploma Programme Prepares Students for Global University Opportunities",
+      "has_text": true,
+      "url": "https://ext-6573819.livejournal.com/13877.html",
+      "source": "Chinese international School Manila",
+      "source_type": "blog",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "How the IB Diploma Programme Prepares Students for Global University Opportunities https://ext-6573819.livejournal.com/13877.html",
+          "chars": 106
+        },
+        "bluesky": {
+          "text": "How the IB Diploma Programme Prepares Students for Global University Opportunities https://ext-6573819.livejournal.com/13877.html",
+          "chars": 129
+        }
+      }
+    },
+    {
+      "id": 2816,
+      "date": "2026-12-17",
+      "week_start": "2026-12-14",
+      "person_id": "steve-teles",
+      "person": "Steve Teles",
+      "is_ces": false,
+      "title": "It’s one of 2026’s most successful movements. Here’s its secret.",
+      "has_text": true,
+      "url": "https://www.vox.com/politics/514587/abundance-housing-energy-policy-democrats",
+      "source": "Vox",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "It’s one of 2026’s most successful movements. Here’s its secret. https://www.vox.com/politics/514587/abundance-housing-energy-policy-democrats",
+          "chars": 88
+        },
+        "bluesky": {
+          "text": "It’s one of 2026’s most successful movements. Here’s its secret. https://www.vox.com/politics/514587/abundance-housing-energy-policy-democrats",
+          "chars": 142
+        }
+      }
+    },
+    {
+      "id": 2829,
+      "date": "2026-12-16",
+      "week_start": "2026-12-14",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "Trump Encourages Putin to Keep Fighting",
+      "has_text": true,
+      "url": "https://anneapplebaum.substack.com/p/trump-encourages-putin-to-keep-fighting",
+      "source": "Substack",
+      "source_type": "online news",
+      "similar_mention_count": 3,
+      "entity_sentiment": "unknown",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Trump Encourages Putin to Keep Fighting https://anneapplebaum.substack.com/p/trump-encourages-putin-to-keep-fighting",
+          "chars": 63
+        },
+        "bluesky": {
+          "text": "Trump Encourages Putin to Keep Fighting https://anneapplebaum.substack.com/p/trump-encourages-putin-to-keep-fighting",
+          "chars": 116
+        }
+      }
+    },
+    {
+      "id": 2821,
+      "date": "2026-12-16",
+      "week_start": "2026-12-14",
+      "person_id": "none",
+      "person": "(none)",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": "https://twitter.com",
+      "source": "Twitter",
+      "source_type": "social network",
+      "similar_mention_count": 2,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": " https://twitter.com",
+          "chars": 24
+        },
+        "bluesky": {
+          "text": " https://twitter.com",
+          "chars": 20
+        }
+      }
+    },
+    {
+      "id": 2836,
+      "date": "2026-12-16",
+      "week_start": "2026-12-14",
+      "person_id": "none",
+      "person": "(none)",
+      "is_ces": false,
+      "title": "Championship Tour – Kika Veselko garantida na elite mundial em 2027",
+      "has_text": true,
+      "url": "https://ineews.eu/new/2026/12/16/championship-tour-kika-veselko-garantida-na-elite-mundial-em-2027/",
+      "source": "ineews",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Championship Tour – Kika Veselko garantida na elite mundial em 2027 https://ineews.eu/new/2026/12/16/championship-tour-kika-veselko-garantida-na-elite-mundial-em-2027/",
+          "chars": 91
+        },
+        "bluesky": {
+          "text": "Championship Tour – Kika Veselko garantida na elite mundial em 2027 https://ineews.eu/new/2026/12/16/championship-tour-kika-veselko-garantida-na-elite-mundial-em-2027/",
+          "chars": 167
+        }
+      }
+    },
+    {
+      "id": 2835,
+      "date": "2026-12-16",
+      "week_start": "2026-12-14",
+      "person_id": "none",
+      "person": "(none)",
+      "is_ces": false,
+      "title": "Immigration enforcement is keeping Latino families from care",
+      "has_text": true,
+      "url": "https://kevinmd.com/2026/12/immigration-enforcement-is-keeping-latino-families-from-care.html",
+      "source": "KevinMD.com",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Immigration enforcement is keeping Latino families from care https://kevinmd.com/2026/12/immigration-enforcement-is-keeping-latino-families-from-care.html",
+          "chars": 84
+        },
+        "bluesky": {
+          "text": "Immigration enforcement is keeping Latino families from care https://kevinmd.com/2026/12/immigration-enforcement-is-keeping-latino-families-from-care.html",
+          "chars": 154
+        }
+      }
+    },
+    {
+      "id": 2834,
+      "date": "2026-12-16",
+      "week_start": "2026-12-14",
+      "person_id": "none",
+      "person": "(none)",
+      "is_ces": false,
+      "title": "Vingadores: Doutor Destino mata Thor, Loki e Homem-Formiga",
+      "has_text": true,
+      "url": "https://cliquefatos.com.br/vingadores-doutor-destino-mata-thor-loki-homem-formiga/",
+      "source": "Clique Fatos",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Vingadores: Doutor Destino mata Thor, Loki e Homem-Formiga https://cliquefatos.com.br/vingadores-doutor-destino-mata-thor-loki-homem-formiga/",
+          "chars": 82
+        },
+        "bluesky": {
+          "text": "Vingadores: Doutor Destino mata Thor, Loki e Homem-Formiga https://cliquefatos.com.br/vingadores-doutor-destino-mata-thor-loki-homem-formiga/",
+          "chars": 141
+        }
+      }
+    },
+    {
+      "id": 2833,
+      "date": "2026-12-16",
+      "week_start": "2026-12-14",
+      "person_id": "none",
+      "person": "(none)",
+      "is_ces": false,
+      "title": "Percentagem de adultos dos EUA que afirmam beber mantém-se num mínimo histórico de 54%",
+      "has_text": true,
+      "url": "https://www.vinetur.com/pt/20261216113407/the-share-of-us-adults-who-say-they-drink-holds-at-a-record-low-of-54.html",
+      "source": "Vinetur",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Percentagem de adultos dos EUA que afirmam beber mantém-se num mínimo histórico de 54% https://www.vinetur.com/pt/20261216113407/the-share-of-us-adults-who-say-they-drink-holds-at-a-record-low-of-54.html",
+          "chars": 110
+        },
+        "bluesky": {
+          "text": "Percentagem de adultos dos EUA que afirmam beber mantém-se num mínimo histórico de 54% https://www.vinetur.com/pt/20261216113407/the-share-of-us-adults-who-say-they-drink-holds-at-a-record-low-of-54.html",
+          "chars": 203
+        }
+      }
+    },
+    {
+      "id": 2832,
+      "date": "2026-12-16",
+      "week_start": "2026-12-14",
+      "person_id": "none",
+      "person": "(none)",
+      "is_ces": false,
+      "title": "NASA encontra estruturas desconhecidas na borda da bolha invisível que protege o Sistema Solar da radiação vinda do espaço profundo",
+      "has_text": true,
+      "url": "https://olhardigital.com.br/curiosidades/2026/12/16/nasa-encontra-estruturas-desconhecidas-na-borda-da-bolha-invisivel-que-protege-o-sistema-solar-da-radiacao-vinda-do-espaco-profundo/",
+      "source": "Olhar Digital",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "NASA encontra estruturas desconhecidas na borda da bolha invisível que protege o Sistema Solar da radiação vinda do espaço profundo https://olhardigital.com.br/curiosidades/2026/12/16/nasa-encontra-estruturas-desconhecidas-na-borda-da-bolha-invisivel-que-protege-o-sistema-solar-da-radiacao-vinda-do-espaco-profundo/",
+          "chars": 155
+        },
+        "bluesky": {
+          "text": "NASA encontra estruturas desconhecidas na borda da bolha invisível que protege o Sistema Solar da radiação vinda … https://olhardigital.com.br/curiosidades/2026/12/16/nasa-encontra-estruturas-desconhecidas-na-borda-da-bolha-invisivel-que-protege-o-sistema-solar-da-radiacao-vinda-do-espaco-profundo/",
+          "chars": 299
+        }
+      }
+    },
+    {
+      "id": 2831,
+      "date": "2026-12-16",
+      "week_start": "2026-12-14",
+      "person_id": "ruth-braunstein",
+      "person": "Ruth Braunstein",
+      "is_ces": false,
+      "title": "Is Paying Taxes a Moral Obligation?",
+      "has_text": true,
+      "url": "https://www.forbes.com/sites/taxnotes/2026/12/16/is-paying-taxes-a-moral-obligation/",
+      "source": "Forbes",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "positive",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Is Paying Taxes a Moral Obligation? https://www.forbes.com/sites/taxnotes/2026/12/16/is-paying-taxes-a-moral-obligation/",
+          "chars": 59
+        },
+        "bluesky": {
+          "text": "Is Paying Taxes a Moral Obligation? https://www.forbes.com/sites/taxnotes/2026/12/16/is-paying-taxes-a-moral-obligation/",
+          "chars": 120
+        }
+      }
+    },
+    {
+      "id": 2830,
+      "date": "2026-12-16",
+      "week_start": "2026-12-14",
+      "person_id": "none",
+      "person": "(none)",
+      "is_ces": false,
+      "title": "A HERA CHEGOU A 30 KM DA CRATERA DA DART, QUE A ESA COMPARA A UM ESTÁDIO #Shorts",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=EA8SEB8xKQo",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "A HERA CHEGOU A 30 KM DA CRATERA DA DART, QUE A ESA COMPARA A UM ESTÁDIO #Shorts https://www.youtube.com/watch?v=EA8SEB8xKQo",
+          "chars": 104
+        },
+        "bluesky": {
+          "text": "A HERA CHEGOU A 30 KM DA CRATERA DA DART, QUE A ESA COMPARA A UM ESTÁDIO #Shorts https://www.youtube.com/watch?v=EA8SEB8xKQo",
+          "chars": 124
+        }
+      }
+    },
+    {
+      "id": 2828,
+      "date": "2026-12-16",
+      "week_start": "2026-12-14",
+      "person_id": "none",
+      "person": "(none)",
+      "is_ces": false,
+      "title": "Catholics at Odds",
+      "has_text": true,
+      "url": "https://mindingthecampus.org/2026/12/16/catholics-at-odds/",
+      "source": "Minding The Campus",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Catholics at Odds https://mindingthecampus.org/2026/12/16/catholics-at-odds/",
+          "chars": 41
+        },
+        "bluesky": {
+          "text": "Catholics at Odds https://mindingthecampus.org/2026/12/16/catholics-at-odds/",
+          "chars": 76
+        }
+      }
+    },
+    {
+      "id": 2827,
+      "date": "2026-12-16",
+      "week_start": "2026-12-14",
+      "person_id": "jeremy-wallace",
+      "person": "Jeremy Wallace",
+      "is_ces": false,
+      "title": "China Takes the Wheel",
+      "has_text": true,
+      "url": "https://dissentmagazine.org/article/chinese-automakers-electric-vehicles-labor/",
+      "source": "Dissent Magazine",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "China Takes the Wheel https://dissentmagazine.org/article/chinese-automakers-electric-vehicles-labor/",
+          "chars": 45
+        },
+        "bluesky": {
+          "text": "China Takes the Wheel https://dissentmagazine.org/article/chinese-automakers-electric-vehicles-labor/",
+          "chars": 101
+        }
+      }
+    },
+    {
+      "id": 2826,
+      "date": "2026-12-16",
+      "week_start": "2026-12-14",
+      "person_id": "none",
+      "person": "(none)",
+      "is_ces": false,
+      "title": "Study explores barriers to colorectal cancer screening among Black immigrants",
+      "has_text": true,
+      "url": "https://medicalxpress.com/news/2026-12-explores-barriers-colorectal-cancer-screening.html",
+      "source": "Medical Xpress",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Study explores barriers to colorectal cancer screening among Black immigrants https://medicalxpress.com/news/2026-12-explores-barriers-colorectal-cancer-screening.html",
+          "chars": 101
+        },
+        "bluesky": {
+          "text": "Study explores barriers to colorectal cancer screening among Black immigrants https://medicalxpress.com/news/2026-12-explores-barriers-colorectal-cancer-screening.html",
+          "chars": 167
+        }
+      }
+    },
+    {
+      "id": 2825,
+      "date": "2026-12-16",
+      "week_start": "2026-12-14",
+      "person_id": "none",
+      "person": "(none)",
+      "is_ces": false,
+      "title": "Maioria dos americanos diz que país está pronto para presidente mulher",
+      "has_text": true,
+      "url": "https://brasilemfolhas.com.br/2026/12/maioria-dos-americanos-diz-que-pais-esta-pronto-para-presidente-mulher/",
+      "source": "Brasil em Folhas",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Maioria dos americanos diz que país está pronto para presidente mulher https://brasilemfolhas.com.br/2026/12/maioria-dos-americanos-diz-que-pais-esta-pronto-para-presidente-mulher/",
+          "chars": 94
+        },
+        "bluesky": {
+          "text": "Maioria dos americanos diz que país está pronto para presidente mulher https://brasilemfolhas.com.br/2026/12/maioria-dos-americanos-diz-que-pais-esta-pronto-para-presidente-mulher/",
+          "chars": 180
+        }
+      }
+    },
+    {
+      "id": 2824,
+      "date": "2026-12-16",
+      "week_start": "2026-12-14",
+      "person_id": "none",
+      "person": "(none)",
+      "is_ces": false,
+      "title": "Berlinale 2027: De Gus Van Sant à inteligência artificial, Berlim revela os seus primeiros trunfos",
+      "has_text": true,
+      "url": "https://www.magazine-hd.com/apps/wp/berlinale-2027-gus-van-sant-inteligencia-artificial-berlim-revela-primeiros-trunfos/",
+      "source": "Magazine.HD",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Berlinale 2027: De Gus Van Sant à inteligência artificial, Berlim revela os seus primeiros trunfos https://www.magazine-hd.com/apps/wp/berlinale-2027-gus-van-sant-inteligencia-artificial-berlim-revela-primeiros-trunfos/",
+          "chars": 122
+        },
+        "bluesky": {
+          "text": "Berlinale 2027: De Gus Van Sant à inteligência artificial, Berlim revela os seus primeiros trunfos https://www.magazine-hd.com/apps/wp/berlinale-2027-gus-van-sant-inteligencia-artificial-berlim-revela-primeiros-trunfos/",
+          "chars": 219
+        }
+      }
+    },
+    {
+      "id": 2823,
+      "date": "2026-12-16",
+      "week_start": "2026-12-14",
+      "person_id": "none",
+      "person": "(none)",
+      "is_ces": false,
+      "title": "A Europa Foi Ver o Asteroide que a NASA Acertou",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=U9SMsRjV-eQ",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "A Europa Foi Ver o Asteroide que a NASA Acertou https://www.youtube.com/watch?v=U9SMsRjV-eQ",
+          "chars": 71
+        },
+        "bluesky": {
+          "text": "A Europa Foi Ver o Asteroide que a NASA Acertou https://www.youtube.com/watch?v=U9SMsRjV-eQ",
+          "chars": 91
+        }
+      }
+    },
+    {
+      "id": 2822,
+      "date": "2026-12-16",
+      "week_start": "2026-12-14",
+      "person_id": "none",
+      "person": "(none)",
+      "is_ces": false,
+      "title": "🚨7 spoilers de ‘Vingadores: Doutor Destino’",
+      "has_text": true,
+      "url": "https://entretenimento.r7.com/prisma/cinema-de-segunda/7-spoilers-de-vingadores-doutor-destino-17122026/",
+      "source": "Portal R7",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "🚨7 spoilers de ‘Vingadores: Doutor Destino’ https://entretenimento.r7.com/prisma/cinema-de-segunda/7-spoilers-de-vingadores-doutor-destino-17122026/",
+          "chars": 67
+        },
+        "bluesky": {
+          "text": "🚨7 spoilers de ‘Vingadores: Doutor Destino’ https://entretenimento.r7.com/prisma/cinema-de-segunda/7-spoilers-de-vingadores-doutor-destino-17122026/",
+          "chars": 148
+        }
+      }
+    },
     {
       "id": 2814,
       "date": "2026-12-16",
@@ -55952,7 +56515,7 @@
       "has_text": true,
       "url": "https://dissentmagazine.org/article/chinese-automakers-electric-vehicles-labor/",
       "source": "Dissent Magazine",
-      "source_type": null,
+      "source_type": "online news",
       "similar_mention_count": 1,
       "entity_sentiment": "unknown",
       "in_digest": false,
@@ -56168,7 +56731,7 @@
       "has_text": true,
       "url": "https://dissentmagazine.org/article/chinese-automakers-electric-vehicles-labor/",
       "source": "Dissent Magazine",
-      "source_type": null,
+      "source_type": "online news",
       "similar_mention_count": 1,
       "entity_sentiment": "unknown",
       "in_digest": true,

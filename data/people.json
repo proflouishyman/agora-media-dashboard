@@ -223,16 +223,16 @@
       "Continuing Faculty + Fellows"
     ],
     "is_ces": false,
-    "mentions_total": 152,
-    "mentions_in_digest": 67,
-    "reach_proxy": 1306,
+    "mentions_total": 154,
+    "mentions_in_digest": 68,
+    "reach_proxy": 1815,
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-14",
+    "last_mention_date": "2026-12-17",
     "sentiment": {
       "positive": 18,
       "neutral": 20,
       "negative": 9,
-      "unknown": 105
+      "unknown": 107
     },
     "top_sources": [
       {
@@ -241,7 +241,7 @@
       },
       {
         "source": "Substack",
-        "count": 17
+        "count": 18
       },
       {
         "source": "Youtube",
@@ -314,8 +314,8 @@
       },
       {
         "week_start": "2026-12-14",
-        "count": 1,
-        "reach": 1
+        "count": 3,
+        "reach": 510
       }
     ]
   },
@@ -2149,13 +2149,13 @@
       "Core Faculty"
     ],
     "is_ces": false,
-    "mentions_total": 30,
-    "mentions_in_digest": 26,
-    "reach_proxy": 52,
+    "mentions_total": 31,
+    "mentions_in_digest": 27,
+    "reach_proxy": 53,
     "first_mention_date": "2026-07-04",
-    "last_mention_date": "2026-12-15",
+    "last_mention_date": "2026-12-16",
     "sentiment": {
-      "positive": 11,
+      "positive": 12,
       "neutral": 10,
       "negative": 0,
       "unknown": 9
@@ -2240,8 +2240,8 @@
       },
       {
         "week_start": "2026-12-14",
-        "count": 3,
-        "reach": 6
+        "count": 4,
+        "reach": 7
       }
     ]
   },
@@ -2562,6 +2562,112 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      }
+    ]
+  },
+  {
+    "id": "none",
+    "name": "(none)",
+    "kind": "unmatched",
+    "tracked": false,
+    "title": "",
+    "profile_url": null,
+    "photo_url": null,
+    "categories": [],
+    "is_ces": false,
+    "mentions_total": 24,
+    "mentions_in_digest": 0,
+    "reach_proxy": 25,
+    "first_mention_date": "2026-12-12",
+    "last_mention_date": "2026-12-17",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "unknown": 24
+    },
+    "top_sources": [
+      {
+        "source": "Youtube",
+        "count": 4
+      },
+      {
+        "source": "Twitter",
+        "count": 3
+      },
+      {
+        "source": "Austin American-Statesman",
+        "count": 1
+      },
+      {
+        "source": "Brasil em Folhas",
+        "count": 1
+      },
+      {
+        "source": "Chinese international School Manila",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 8,
+        "reach": 8
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 16,
+        "reach": 17
       }
     ]
   },
@@ -3102,6 +3208,114 @@
     ]
   },
   {
+    "id": "jeremy-wallace",
+    "name": "Jeremy Wallace",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Professor of China Studies at Johns Hopkins School of Advanced International Studies (SAIS)",
+    "profile_url": "https://snfagora.jhu.edu/directory/jeremy-wallace/",
+    "photo_url": null,
+    "categories": [
+      "Affiliated Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 15,
+    "mentions_in_digest": 8,
+    "reach_proxy": 29,
+    "first_mention_date": "2026-08-14",
+    "last_mention_date": "2026-12-16",
+    "sentiment": {
+      "positive": 1,
+      "neutral": 4,
+      "negative": 0,
+      "unknown": 10
+    },
+    "top_sources": [
+      {
+        "source": "Youtube",
+        "count": 5
+      },
+      {
+        "source": "Dissent Magazine",
+        "count": 3
+      },
+      {
+        "source": "The New Republic",
+        "count": 2
+      },
+      {
+        "source": "Twitter",
+        "count": 2
+      },
+      {
+        "source": "Carbon Brief",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 1,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 5,
+        "reach": 13
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 1,
+        "reach": 1
+      }
+    ]
+  },
+  {
     "id": "leah-wright",
     "name": "Leah Wright",
     "kind": "faculty",
@@ -3417,114 +3631,6 @@
         "week_start": "2026-12-07",
         "count": 1,
         "reach": 1
-      },
-      {
-        "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "jeremy-wallace",
-    "name": "Jeremy Wallace",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Professor of China Studies at Johns Hopkins School of Advanced International Studies (SAIS)",
-    "profile_url": "https://snfagora.jhu.edu/directory/jeremy-wallace/",
-    "photo_url": null,
-    "categories": [
-      "Affiliated Faculty"
-    ],
-    "is_ces": false,
-    "mentions_total": 14,
-    "mentions_in_digest": 7,
-    "reach_proxy": 28,
-    "first_mention_date": "2026-08-14",
-    "last_mention_date": "2026-11-23",
-    "sentiment": {
-      "positive": 1,
-      "neutral": 4,
-      "negative": 0,
-      "unknown": 9
-    },
-    "top_sources": [
-      {
-        "source": "Youtube",
-        "count": 5
-      },
-      {
-        "source": "Dissent Magazine",
-        "count": 2
-      },
-      {
-        "source": "The New Republic",
-        "count": 2
-      },
-      {
-        "source": "Twitter",
-        "count": 2
-      },
-      {
-        "source": "Carbon Brief",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 1,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 5,
-        "reach": 13
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
       },
       {
         "week_start": "2026-12-14",
@@ -4808,6 +4914,114 @@
     ]
   },
   {
+    "id": "nina-hall",
+    "name": "Nina Hall",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Assistant Professor in International Relations",
+    "profile_url": "https://snfagora.jhu.edu/directory/nina-hall/",
+    "photo_url": null,
+    "categories": [
+      "Affiliated Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 9,
+    "mentions_in_digest": 5,
+    "reach_proxy": 12,
+    "first_mention_date": "2026-08-04",
+    "last_mention_date": "2026-12-17",
+    "sentiment": {
+      "positive": 1,
+      "neutral": 3,
+      "negative": 0,
+      "unknown": 5
+    },
+    "top_sources": [
+      {
+        "source": "Zero",
+        "count": 2
+      },
+      {
+        "source": "Dagens.se",
+        "count": 1
+      },
+      {
+        "source": "MSN Deutschland",
+        "count": 1
+      },
+      {
+        "source": "MSN NZ",
+        "count": 1
+      },
+      {
+        "source": "Radio City Fujiko",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-28",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 3,
+        "reach": 5
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 1,
+        "reach": 2
+      }
+    ]
+  },
+  {
     "id": "false-positive",
     "name": "(false positive)",
     "kind": "unmatched",
@@ -4905,112 +5119,6 @@
         "week_start": "2026-12-07",
         "count": 0,
         "reach": 0
-      },
-      {
-        "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "none",
-    "name": "(none)",
-    "kind": "unmatched",
-    "tracked": false,
-    "title": "",
-    "profile_url": null,
-    "photo_url": null,
-    "categories": [],
-    "is_ces": false,
-    "mentions_total": 8,
-    "mentions_in_digest": 0,
-    "reach_proxy": 8,
-    "first_mention_date": "2026-12-12",
-    "last_mention_date": "2026-12-13",
-    "sentiment": {
-      "positive": 0,
-      "neutral": 0,
-      "negative": 0,
-      "unknown": 8
-    },
-    "top_sources": [
-      {
-        "source": "Twitter",
-        "count": 2
-      },
-      {
-        "source": "Austin American-Statesman",
-        "count": 1
-      },
-      {
-        "source": "O Universo da TV",
-        "count": 1
-      },
-      {
-        "source": "The Dallas Morning News",
-        "count": 1
-      },
-      {
-        "source": "World Today Journal",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 8,
-        "reach": 8
       },
       {
         "week_start": "2026-12-14",
@@ -5217,114 +5325,6 @@
         "week_start": "2026-11-23",
         "count": 0,
         "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "nina-hall",
-    "name": "Nina Hall",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Assistant Professor in International Relations",
-    "profile_url": "https://snfagora.jhu.edu/directory/nina-hall/",
-    "photo_url": null,
-    "categories": [
-      "Affiliated Faculty"
-    ],
-    "is_ces": false,
-    "mentions_total": 8,
-    "mentions_in_digest": 4,
-    "reach_proxy": 10,
-    "first_mention_date": "2026-08-04",
-    "last_mention_date": "2026-11-27",
-    "sentiment": {
-      "positive": 1,
-      "neutral": 2,
-      "negative": 0,
-      "unknown": 5
-    },
-    "top_sources": [
-      {
-        "source": "Zero",
-        "count": 2
-      },
-      {
-        "source": "Dagens.se",
-        "count": 1
-      },
-      {
-        "source": "MSN Deutschland",
-        "count": 1
-      },
-      {
-        "source": "MSN NZ",
-        "count": 1
-      },
-      {
-        "source": "Radio City Fujiko",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 3,
-        "reach": 5
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 1,
-        "reach": 1
       },
       {
         "week_start": "2026-11-30",
@@ -22726,6 +22726,96 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      }
+    ]
+  },
+  {
+    "id": "steve-teles",
+    "name": "Steve Teles",
+    "kind": "unmatched",
+    "tracked": false,
+    "title": "",
+    "profile_url": null,
+    "photo_url": null,
+    "categories": [],
+    "is_ces": false,
+    "mentions_total": 1,
+    "mentions_in_digest": 1,
+    "reach_proxy": 1,
+    "first_mention_date": "2026-12-17",
+    "last_mention_date": "2026-12-17",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 0,
+      "unknown": 1
+    },
+    "top_sources": [
+      {
+        "source": "Vox",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 1,
+        "reach": 1
       }
     ]
   },
