@@ -223,16 +223,16 @@
       "Continuing Faculty + Fellows"
     ],
     "is_ces": false,
-    "mentions_total": 154,
+    "mentions_total": 155,
     "mentions_in_digest": 68,
-    "reach_proxy": 1815,
+    "reach_proxy": 2006,
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-17",
+    "last_mention_date": "2026-12-18",
     "sentiment": {
       "positive": 18,
       "neutral": 20,
       "negative": 9,
-      "unknown": 107
+      "unknown": 108
     },
     "top_sources": [
       {
@@ -314,8 +314,8 @@
       },
       {
         "week_start": "2026-12-14",
-        "count": 3,
-        "reach": 510
+        "count": 4,
+        "reach": 701
       }
     ]
   },
@@ -543,16 +543,16 @@
       "Core Faculty"
     ],
     "is_ces": false,
-    "mentions_total": 85,
-    "mentions_in_digest": 25,
-    "reach_proxy": 428,
+    "mentions_total": 87,
+    "mentions_in_digest": 26,
+    "reach_proxy": 430,
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-10",
+    "last_mention_date": "2026-12-17",
     "sentiment": {
       "positive": 15,
       "neutral": 8,
       "negative": 0,
-      "unknown": 62
+      "unknown": 64
     },
     "top_sources": [
       {
@@ -634,8 +634,116 @@
       },
       {
         "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
+        "count": 2,
+        "reach": 2
+      }
+    ]
+  },
+  {
+    "id": "henry-farrell",
+    "name": "Henry Farrell",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "SNF Agora Institute Professor of International Affairs at SAIS",
+    "profile_url": "https://snfagora.jhu.edu/directory/henry-farrell/",
+    "photo_url": null,
+    "categories": [
+      "Core Faculty"
+    ],
+    "is_ces": true,
+    "mentions_total": 78,
+    "mentions_in_digest": 54,
+    "reach_proxy": 126,
+    "first_mention_date": "2026-07-04",
+    "last_mention_date": "2026-12-17",
+    "sentiment": {
+      "positive": 5,
+      "neutral": 19,
+      "negative": 1,
+      "unknown": 53
+    },
+    "top_sources": [
+      {
+        "source": "Youtube",
+        "count": 13
+      },
+      {
+        "source": "The New York Times",
+        "count": 6
+      },
+      {
+        "source": "Twitter",
+        "count": 5
+      },
+      {
+        "source": "Jornal GGN",
+        "count": 3
+      },
+      {
+        "source": "Substack",
+        "count": 3
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-28",
+        "count": 2,
+        "reach": 4
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 4,
+        "reach": 14
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 2,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 2,
+        "reach": 4
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 2,
+        "reach": 3
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 2,
+        "reach": 3
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 2,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 5,
+        "reach": 5
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 8,
+        "reach": 8
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 3,
+        "reach": 3
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 4,
+        "reach": 6
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 3,
+        "reach": 3
       }
     ]
   },
@@ -742,114 +850,6 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "henry-farrell",
-    "name": "Henry Farrell",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "SNF Agora Institute Professor of International Affairs at SAIS",
-    "profile_url": "https://snfagora.jhu.edu/directory/henry-farrell/",
-    "photo_url": null,
-    "categories": [
-      "Core Faculty"
-    ],
-    "is_ces": true,
-    "mentions_total": 76,
-    "mentions_in_digest": 52,
-    "reach_proxy": 124,
-    "first_mention_date": "2026-07-04",
-    "last_mention_date": "2026-12-14",
-    "sentiment": {
-      "positive": 5,
-      "neutral": 18,
-      "negative": 1,
-      "unknown": 52
-    },
-    "top_sources": [
-      {
-        "source": "Youtube",
-        "count": 12
-      },
-      {
-        "source": "The New York Times",
-        "count": 6
-      },
-      {
-        "source": "Twitter",
-        "count": 5
-      },
-      {
-        "source": "Jornal GGN",
-        "count": 3
-      },
-      {
-        "source": "Substack",
-        "count": 3
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 2,
-        "reach": 4
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 4,
-        "reach": 14
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 2,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 2,
-        "reach": 4
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 2,
-        "reach": 3
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 2,
-        "reach": 3
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 2,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 5,
-        "reach": 5
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 8,
-        "reach": 8
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 3,
-        "reach": 3
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 4,
-        "reach": 6
-      },
-      {
-        "week_start": "2026-12-14",
-        "count": 1,
-        "reach": 1
       }
     ]
   },
@@ -1401,16 +1401,16 @@
       "Affiliated Faculty"
     ],
     "is_ces": false,
-    "mentions_total": 51,
+    "mentions_total": 53,
     "mentions_in_digest": 17,
-    "reach_proxy": 80,
+    "reach_proxy": 82,
     "first_mention_date": "2026-07-03",
-    "last_mention_date": "2026-12-16",
+    "last_mention_date": "2026-12-17",
     "sentiment": {
-      "positive": 6,
+      "positive": 7,
       "neutral": 14,
       "negative": 1,
-      "unknown": 30
+      "unknown": 31
     },
     "top_sources": [
       {
@@ -1492,8 +1492,8 @@
       },
       {
         "week_start": "2026-12-14",
-        "count": 1,
-        "reach": 1
+        "count": 3,
+        "reach": 3
       }
     ]
   },
@@ -1615,16 +1615,16 @@
       "Continuing Faculty + Fellows"
     ],
     "is_ces": false,
-    "mentions_total": 38,
+    "mentions_total": 39,
     "mentions_in_digest": 28,
-    "reach_proxy": 2968,
+    "reach_proxy": 2969,
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-14",
+    "last_mention_date": "2026-12-17",
     "sentiment": {
       "positive": 10,
       "neutral": 11,
       "negative": 0,
-      "unknown": 17
+      "unknown": 18
     },
     "top_sources": [
       {
@@ -1706,8 +1706,8 @@
       },
       {
         "week_start": "2026-12-14",
-        "count": 1,
-        "reach": 1
+        "count": 2,
+        "reach": 2
       }
     ]
   },
@@ -2886,6 +2886,114 @@
     ]
   },
   {
+    "id": "andre-nogueira",
+    "name": "André Nogueira",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Assistant Professor, Johns Hopkins School of Nursing",
+    "profile_url": "https://snfagora.jhu.edu/directory/andre-nogueira/",
+    "photo_url": null,
+    "categories": [
+      "Affiliated Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 17,
+    "mentions_in_digest": 0,
+    "reach_proxy": 19,
+    "first_mention_date": "2026-07-02",
+    "last_mention_date": "2026-12-18",
+    "sentiment": {
+      "positive": 1,
+      "neutral": 1,
+      "negative": 0,
+      "unknown": 15
+    },
+    "top_sources": [
+      {
+        "source": "G1",
+        "count": 3
+      },
+      {
+        "source": "Acritica",
+        "count": 2
+      },
+      {
+        "source": "Twitter",
+        "count": 2
+      },
+      {
+        "source": "Agência GBC",
+        "count": 1
+      },
+      {
+        "source": "Brasil em Folhas",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 2,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 6,
+        "reach": 9
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 4,
+        "reach": 4
+      }
+    ]
+  },
+  {
     "id": "namesake-noise-match-agora-johns-hopkins",
     "name": "Namesake/noise match: agora, Johns Hopkins",
     "kind": "unmatched",
@@ -2988,114 +3096,6 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "andre-nogueira",
-    "name": "André Nogueira",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Assistant Professor, Johns Hopkins School of Nursing",
-    "profile_url": "https://snfagora.jhu.edu/directory/andre-nogueira/",
-    "photo_url": null,
-    "categories": [
-      "Affiliated Faculty"
-    ],
-    "is_ces": false,
-    "mentions_total": 15,
-    "mentions_in_digest": 0,
-    "reach_proxy": 17,
-    "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-14",
-    "sentiment": {
-      "positive": 0,
-      "neutral": 1,
-      "negative": 0,
-      "unknown": 14
-    },
-    "top_sources": [
-      {
-        "source": "G1",
-        "count": 3
-      },
-      {
-        "source": "Acritica",
-        "count": 2
-      },
-      {
-        "source": "Twitter",
-        "count": 2
-      },
-      {
-        "source": "Agência GBC",
-        "count": 1
-      },
-      {
-        "source": "Brasil em Folhas",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 2,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 6,
-        "reach": 9
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-12-14",
-        "count": 2,
-        "reach": 2
       }
     ]
   },
@@ -5022,6 +5022,114 @@
     ]
   },
   {
+    "id": "steven-teles",
+    "name": "Steven Teles",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Professor of Political Science",
+    "profile_url": "https://snfagora.jhu.edu/directory/steven-teles/",
+    "photo_url": null,
+    "categories": [
+      "Core Faculty"
+    ],
+    "is_ces": true,
+    "mentions_total": 9,
+    "mentions_in_digest": 6,
+    "reach_proxy": 21,
+    "first_mention_date": "2026-07-16",
+    "last_mention_date": "2026-12-17",
+    "sentiment": {
+      "positive": 2,
+      "neutral": 1,
+      "negative": 0,
+      "unknown": 6
+    },
+    "top_sources": [
+      {
+        "source": "Cold Spring Shops",
+        "count": 1
+      },
+      {
+        "source": "EUROPE SAYS",
+        "count": 1
+      },
+      {
+        "source": "San Francisco Chronicle",
+        "count": 1
+      },
+      {
+        "source": "Substack (Glenn Loury)",
+        "count": 1
+      },
+      {
+        "source": "The Glenn Show (Substack)",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-28",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 3,
+        "reach": 11
+      }
+    ]
+  },
+  {
     "id": "false-positive",
     "name": "(false positive)",
     "kind": "unmatched",
@@ -5880,55 +5988,55 @@
     ]
   },
   {
-    "id": "steven-teles",
-    "name": "Steven Teles",
+    "id": "consuelo-amat",
+    "name": "Consuelo Amat",
     "kind": "faculty",
     "tracked": true,
-    "title": "Professor of Political Science",
-    "profile_url": "https://snfagora.jhu.edu/directory/steven-teles/",
+    "title": "SNF Agora Institute Assistant Professor of Political Science",
+    "profile_url": "https://snfagora.jhu.edu/directory/consuelo-amat/",
     "photo_url": null,
     "categories": [
       "Core Faculty"
     ],
-    "is_ces": true,
-    "mentions_total": 7,
+    "is_ces": false,
+    "mentions_total": 6,
     "mentions_in_digest": 6,
-    "reach_proxy": 11,
-    "first_mention_date": "2026-07-16",
-    "last_mention_date": "2026-12-15",
+    "reach_proxy": 14,
+    "first_mention_date": "2026-10-12",
+    "last_mention_date": "2026-12-17",
     "sentiment": {
-      "positive": 2,
-      "neutral": 1,
+      "positive": 3,
+      "neutral": 0,
       "negative": 0,
-      "unknown": 4
+      "unknown": 3
     },
     "top_sources": [
       {
-        "source": "Cold Spring Shops",
+        "source": "Big News Network",
         "count": 1
       },
       {
-        "source": "San Francisco Chronicle",
+        "source": "EUROPE SAYS",
         "count": 1
       },
       {
-        "source": "Substack (Glenn Loury)",
+        "source": "LinkedIn",
         "count": 1
       },
       {
-        "source": "The Glenn Show (Substack)",
+        "source": "Phys.org",
         "count": 1
       },
       {
-        "source": "The Johns Hopkins News-Letter",
+        "source": "Political Science | Johns Hopkins University",
         "count": 1
       }
     ],
     "weekly": [
       {
         "week_start": "2026-09-28",
-        "count": 1,
-        "reach": 1
+        "count": 0,
+        "reach": 0
       },
       {
         "week_start": "2026-10-05",
@@ -5977,13 +6085,13 @@
       },
       {
         "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
+        "count": 3,
+        "reach": 11
       },
       {
         "week_start": "2026-12-14",
-        "count": 1,
-        "reach": 1
+        "count": 2,
+        "reach": 2
       }
     ]
   },
@@ -6510,6 +6618,114 @@
     ]
   },
   {
+    "id": "adam-seth-levine",
+    "name": "Adam Seth Levine",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "SNF Agora Professor of Health Policy and Management",
+    "profile_url": "https://snfagora.jhu.edu/directory/adam-seth-levine/",
+    "photo_url": "images/people/adam-seth-levine.jpg",
+    "categories": [
+      "Core Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 5,
+    "mentions_in_digest": 4,
+    "reach_proxy": 4,
+    "first_mention_date": "2026-07-21",
+    "last_mention_date": "2026-12-17",
+    "sentiment": {
+      "positive": 2,
+      "neutral": 1,
+      "negative": 0,
+      "unknown": 2
+    },
+    "top_sources": [
+      {
+        "source": "Baltimore Fishbowl",
+        "count": 1
+      },
+      {
+        "source": "Cleveland.com",
+        "count": 1
+      },
+      {
+        "source": "LinkedIn",
+        "count": 1
+      },
+      {
+        "source": "The Hub",
+        "count": 1
+      },
+      {
+        "source": "Youtube",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-09-28",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-05",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 1,
+        "reach": 1
+      }
+    ]
+  },
+  {
     "id": "benjamin-storey",
     "name": "Benjamin Storey",
     "kind": "faculty",
@@ -6614,114 +6830,6 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "consuelo-amat",
-    "name": "Consuelo Amat",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "SNF Agora Institute Assistant Professor of Political Science",
-    "profile_url": "https://snfagora.jhu.edu/directory/consuelo-amat/",
-    "photo_url": null,
-    "categories": [
-      "Core Faculty"
-    ],
-    "is_ces": false,
-    "mentions_total": 5,
-    "mentions_in_digest": 5,
-    "reach_proxy": 13,
-    "first_mention_date": "2026-10-12",
-    "last_mention_date": "2026-12-16",
-    "sentiment": {
-      "positive": 2,
-      "neutral": 0,
-      "negative": 0,
-      "unknown": 3
-    },
-    "top_sources": [
-      {
-        "source": "Big News Network",
-        "count": 1
-      },
-      {
-        "source": "EUROPE SAYS",
-        "count": 1
-      },
-      {
-        "source": "Phys.org",
-        "count": 1
-      },
-      {
-        "source": "Political Science | Johns Hopkins University",
-        "count": 1
-      },
-      {
-        "source": "The Hub",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 3,
-        "reach": 11
-      },
-      {
-        "week_start": "2026-12-14",
-        "count": 1,
-        "reach": 1
       }
     ]
   },
@@ -6914,110 +7022,6 @@
         "week_start": "2026-11-16",
         "count": 1,
         "reach": 1
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "adam-seth-levine",
-    "name": "Adam Seth Levine",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "SNF Agora Professor of Health Policy and Management",
-    "profile_url": "https://snfagora.jhu.edu/directory/adam-seth-levine/",
-    "photo_url": "images/people/adam-seth-levine.jpg",
-    "categories": [
-      "Core Faculty"
-    ],
-    "is_ces": false,
-    "mentions_total": 4,
-    "mentions_in_digest": 3,
-    "reach_proxy": 3,
-    "first_mention_date": "2026-07-21",
-    "last_mention_date": "2026-11-11",
-    "sentiment": {
-      "positive": 1,
-      "neutral": 1,
-      "negative": 0,
-      "unknown": 2
-    },
-    "top_sources": [
-      {
-        "source": "Baltimore Fishbowl",
-        "count": 1
-      },
-      {
-        "source": "Cleveland.com",
-        "count": 1
-      },
-      {
-        "source": "The Hub",
-        "count": 1
-      },
-      {
-        "source": "Youtube",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
       },
       {
         "week_start": "2026-11-23",

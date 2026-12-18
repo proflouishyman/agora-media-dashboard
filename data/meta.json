@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T07:05:45-05:00",
-  "generated_date": "2026-12-17",
+  "generated_at": "2026-12-18T07:05:16-05:00",
+  "generated_date": "2026-12-18",
   "pipeline_live_since": "2026-07-31",
   "db_snapshot": {
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-17",
+    "last_mention_date": "2026-12-18",
     "observed_dates": [
       "2026-07-02",
       "2026-07-03",
@@ -173,10 +173,11 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
-    "total_mentions": 2827,
-    "total_raw_documents": 18869,
+    "total_mentions": 2841,
+    "total_raw_documents": 19354,
     "total_tracked_people": 100,
     "total_ces_people": 17
   },
@@ -184,19 +185,19 @@
     "all": {
       "label": "SNF Agora Institute",
       "people": 100,
-      "mentions": 2827
+      "mentions": 2841
     },
     "ces": {
       "label": "Center for Economy and Society",
       "people": 17,
-      "mentions": 200
+      "mentions": 204
     }
   },
   "data_quality": {
-    "mentions_missing_url": 407,
+    "mentions_missing_url": 412,
     "mentions_no_text_captured": 90,
-    "mentions_sentiment_unknown": 2371,
-    "mentions_shareable": 2401,
+    "mentions_sentiment_unknown": 2380,
+    "mentions_shareable": 2410,
     "unmatched_persons": [
       {
         "person": "Johns Hopkins",
