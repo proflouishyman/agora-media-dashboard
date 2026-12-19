@@ -1,7 +1,128 @@
 {
-  "generated_at": "2026-12-18T07:05:16-05:00",
-  "count": 2841,
+  "generated_at": "2026-12-19T07:04:53-05:00",
+  "count": 2860,
   "stories": [
+    {
+      "id": 2856,
+      "date": "2026-12-19",
+      "week_start": "2026-12-14",
+      "person_id": "unmatched",
+      "person": "unmatched",
+      "is_ces": false,
+      "title": "Disfunção erétil e baixa contagem de espermatozoides podem ser sinais de problemas graves de saúde",
+      "has_text": true,
+      "url": "https://noticias.r7.com/saude/disfuncao-eretil-e-baixa-contagem-de-espermatozoides-podem-ser-sinais-de-problemas-graves-de-saude-19122026/",
+      "source": "Portal R7",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Disfunção erétil e baixa contagem de espermatozoides podem ser sinais de problemas graves de saúde https://noticias.r7.com/saude/disfuncao-eretil-e-baixa-contagem-de-espermatozoides-podem-ser-sinais-de-problemas-graves-de-saude-19122026/",
+          "chars": 122
+        },
+        "bluesky": {
+          "text": "Disfunção erétil e baixa contagem de espermatozoides podem ser sinais de problemas graves de saúde https://noticias.r7.com/saude/disfuncao-eretil-e-baixa-contagem-de-espermatozoides-podem-ser-sinais-de-problemas-graves-de-saude-19122026/",
+          "chars": 237
+        }
+      }
+    },
+    {
+      "id": 2855,
+      "date": "2026-12-19",
+      "week_start": "2026-12-14",
+      "person_id": "unmatched",
+      "person": "unmatched",
+      "is_ces": false,
+      "title": "Athlete of the Week: Maddie Austin",
+      "has_text": true,
+      "url": "https://www.wandtv.com/2026/12/19/athlete-week-maddie-austin/",
+      "source": "WAND-TV",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Athlete of the Week: Maddie Austin https://www.wandtv.com/2026/12/19/athlete-week-maddie-austin/",
+          "chars": 58
+        },
+        "bluesky": {
+          "text": "Athlete of the Week: Maddie Austin https://www.wandtv.com/2026/12/19/athlete-week-maddie-austin/",
+          "chars": 96
+        }
+      }
+    },
+    {
+      "id": 2854,
+      "date": "2026-12-19",
+      "week_start": "2026-12-14",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2853,
+      "date": "2026-12-19",
+      "week_start": "2026-12-14",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "QT: AfD Correctiv Sachsen-Anhalt-Monitor correctiv.org/aktuelles/af gesellt sich zu den globalen Trackern project2025 ww",
+      "has_text": true,
+      "url": "https://bsky.app/profile/patrickneithard.eurosky.social/post/3n4yx7ehqoc2e",
+      "source": "Bluesky",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "neutral",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "QT: AfD Correctiv Sachsen-Anhalt-Monitor correctiv.org/aktuelles/af gesellt sich zu den globalen Trackern project2025 ww https://bsky.app/profile/patrickneithard.eurosky.social/post/3n4yx7ehqoc2e",
+          "chars": 144
+        },
+        "bluesky": {
+          "text": "QT: AfD Correctiv Sachsen-Anhalt-Monitor correctiv.org/aktuelles/af gesellt sich zu den globalen Trackern project2025 ww https://bsky.app/profile/patrickneithard.eurosky.social/post/3n4yx7ehqoc2e",
+          "chars": 195
+        }
+      }
+    },
+    {
+      "id": 2852,
+      "date": "2026-12-19",
+      "week_start": "2026-12-14",
+      "person_id": "unmatched",
+      "person": "unmatched",
+      "is_ces": false,
+      "title": "NASA descobre novas estruturas nos limites do Sistema Solar",
+      "has_text": true,
+      "url": "https://sicnoticias.pt/ciencia/2026-12-19-nasa-descobre-novas-estruturas-nos-limites-do-sistema-solar-a504cbc2",
+      "source": "SIC Notícias - Sapo",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "NASA descobre novas estruturas nos limites do Sistema Solar https://sicnoticias.pt/ciencia/2026-12-19-nasa-descobre-novas-estruturas-nos-limites-do-sistema-solar-a504cbc2",
+          "chars": 83
+        },
+        "bluesky": {
+          "text": "NASA descobre novas estruturas nos limites do Sistema Solar https://sicnoticias.pt/ciencia/2026-12-19-nasa-descobre-novas-estruturas-nos-limites-do-sistema-solar-a504cbc2",
+          "chars": 170
+        }
+      }
+    },
     {
       "id": 2847,
       "date": "2026-12-18",
@@ -15,6 +136,334 @@
       "source": "Twitter/Reddit",
       "source_type": null,
       "similar_mention_count": 191,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2870,
+      "date": "2026-12-18",
+      "week_start": "2026-12-14",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2869,
+      "date": "2026-12-18",
+      "week_start": "2026-12-14",
+      "person_id": "unmatched",
+      "person": "unmatched",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2868,
+      "date": "2026-12-18",
+      "week_start": "2026-12-14",
+      "person_id": "unmatched",
+      "person": "unmatched",
+      "is_ces": false,
+      "title": "From Penn State’s Eberly College of Science : [Physics/Gravity/Quantum Mechanics] ‘Q&A – How 40 years of “loop quantum gravity” has shaped astronomy and physics’",
+      "has_text": true,
+      "url": "https://sciencesprings.wordpress.com/2026/12/18/from-penn-states-eberly-college-of-science-physics-gravity-quantum-mechanics-qa-how-40-years-of-loop-quantum-gravity-has-shaped-astronomy-and-physics/",
+      "source": "sciencesprings",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "From Penn State’s Eberly College of Science : [Physics/Gravity/Quantum Mechanics] ‘Q&A – How 40 years of “loop quantum gravity” has shaped astronomy and physics’ https://sciencesprings.wordpress.com/2026/12/18/from-penn-states-eberly-college-of-science-physics-gravity-quantum-mechanics-qa-how-40-years-of-loop-quantum-gravity-has-shaped-astronomy-and-physics/",
+          "chars": 185
+        },
+        "bluesky": {
+          "text": "From Penn State’s Eberly College of Science : [Physics/Gravity/Quantum Mechanics] ‘Q&A – How 40 yea… https://sciencesprings.wordpress.com/2026/12/18/from-penn-states-eberly-college-of-science-physics-gravity-quantum-mechanics-qa-how-40-years-of-loop-quantum-gravity-has-shaped-astronomy-and-physics/",
+          "chars": 299
+        }
+      }
+    },
+    {
+      "id": 2867,
+      "date": "2026-12-18",
+      "week_start": "2026-12-14",
+      "person_id": "unmatched",
+      "person": "unmatched",
+      "is_ces": false,
+      "title": "Johns Hopkins: The University That Waited",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=gZnm1q5naVk",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Johns Hopkins: The University That Waited https://www.youtube.com/watch?v=gZnm1q5naVk",
+          "chars": 65
+        },
+        "bluesky": {
+          "text": "Johns Hopkins: The University That Waited https://www.youtube.com/watch?v=gZnm1q5naVk",
+          "chars": 85
+        }
+      }
+    },
+    {
+      "id": 2866,
+      "date": "2026-12-18",
+      "week_start": "2026-12-14",
+      "person_id": "snf-agora-institute",
+      "person": "SNF Agora Institute",
+      "is_ces": false,
+      "title": "We're thrilled to support this group of scholars! Thanks @[SNF Agora Institute at Johns Hopkins University](urn:li:organ",
+      "has_text": true,
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7539748783417475073",
+      "source": "LinkedIn",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "We're thrilled to support this group of scholars! Thanks @[SNF Agora Institute at Johns Hopkins University](urn:li:organ https://www.linkedin.com/feed/update/urn:li:share:7539748783417475073",
+          "chars": 144
+        },
+        "bluesky": {
+          "text": "We're thrilled to support this group of scholars! Thanks @[SNF Agora Institute at Johns Hopkins University](urn:li:organ https://www.linkedin.com/feed/update/urn:li:share:7539748783417475073",
+          "chars": 190
+        }
+      }
+    },
+    {
+      "id": 2865,
+      "date": "2026-12-18",
+      "week_start": "2026-12-14",
+      "person_id": "unmatched",
+      "person": "unmatched",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2864,
+      "date": "2026-12-18",
+      "week_start": "2026-12-14",
+      "person_id": "unmatched",
+      "person": "unmatched",
+      "is_ces": false,
+      "title": "Só usamos 10% do cérebro? 🧠 Mito ou Verdade #shorts",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=Oa_e9dWbONM",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Só usamos 10% do cérebro? 🧠 Mito ou Verdade #shorts https://www.youtube.com/watch?v=Oa_e9dWbONM",
+          "chars": 75
+        },
+        "bluesky": {
+          "text": "Só usamos 10% do cérebro? 🧠 Mito ou Verdade #shorts https://www.youtube.com/watch?v=Oa_e9dWbONM",
+          "chars": 95
+        }
+      }
+    },
+    {
+      "id": 2863,
+      "date": "2026-12-18",
+      "week_start": "2026-12-14",
+      "person_id": "unmatched",
+      "person": "unmatched",
+      "is_ces": false,
+      "title": "Todos os personagens da Marvel presentes em ‘Vingadores: Doutor Destino’",
+      "has_text": true,
+      "url": "https://rollingstone.com.br/cinema/todos-os-personagens-da-marvel-presentes-em-vingadores-doutor-destino/",
+      "source": "Rolling Stone Brasil",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Todos os personagens da Marvel presentes em ‘Vingadores: Doutor Destino’ https://rollingstone.com.br/cinema/todos-os-personagens-da-marvel-presentes-em-vingadores-doutor-destino/",
+          "chars": 96
+        },
+        "bluesky": {
+          "text": "Todos os personagens da Marvel presentes em ‘Vingadores: Doutor Destino’ https://rollingstone.com.br/cinema/todos-os-personagens-da-marvel-presentes-em-vingadores-doutor-destino/",
+          "chars": 178
+        }
+      }
+    },
+    {
+      "id": 2862,
+      "date": "2026-12-18",
+      "week_start": "2026-12-14",
+      "person_id": "unmatched",
+      "person": "unmatched",
+      "is_ces": false,
+      "title": "Todos os personagens da Marvel presentes em 'Vingadores: Doutor Destino'",
+      "has_text": true,
+      "url": "https://www.terra.com.br/diversao/entre-telas/todos-os-personagens-da-marvel-presentes-em-vingadores-doutor-destino,b349df803513742d1579f889314515e25igfq5tp.html",
+      "source": "Terra",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Todos os personagens da Marvel presentes em 'Vingadores: Doutor Destino' https://www.terra.com.br/diversao/entre-telas/todos-os-personagens-da-marvel-presentes-em-vingadores-doutor-destino,b349df803513742d1579f889314515e25igfq5tp.html",
+          "chars": 96
+        },
+        "bluesky": {
+          "text": "Todos os personagens da Marvel presentes em 'Vingadores: Doutor Destino' https://www.terra.com.br/diversao/entre-telas/todos-os-personagens-da-marvel-presentes-em-vingadores-doutor-destino,b349df803513742d1579f889314515e25igfq5tp.html",
+          "chars": 234
+        }
+      }
+    },
+    {
+      "id": 2861,
+      "date": "2026-12-18",
+      "week_start": "2026-12-14",
+      "person_id": "unmatched",
+      "person": "unmatched",
+      "is_ces": false,
+      "title": "Year in review: ASU's top news stories for 2026",
+      "has_text": true,
+      "url": "https://news.asu.edu/20261218-university-news-year-review-asus-top-news-stories-2026",
+      "source": "Arizona State University",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Year in review: ASU's top news stories for 2026 https://news.asu.edu/20261218-university-news-year-review-asus-top-news-stories-2026",
+          "chars": 71
+        },
+        "bluesky": {
+          "text": "Year in review: ASU's top news stories for 2026 https://news.asu.edu/20261218-university-news-year-review-asus-top-news-stories-2026",
+          "chars": 132
+        }
+      }
+    },
+    {
+      "id": 2860,
+      "date": "2026-12-18",
+      "week_start": "2026-12-14",
+      "person_id": "unmatched",
+      "person": "unmatched",
+      "is_ces": false,
+      "title": "Todos os personagens da Marvel presentes em ‘Vingadores: Doutor Destino’",
+      "has_text": true,
+      "url": "https://agoralitoral.com.br/2026/12/18/todos-os-personagens-da-marvel-presentes-em-vingadores-doutor-destino/",
+      "source": "Agora Litoral",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Todos os personagens da Marvel presentes em ‘Vingadores: Doutor Destino’ https://agoralitoral.com.br/2026/12/18/todos-os-personagens-da-marvel-presentes-em-vingadores-doutor-destino/",
+          "chars": 96
+        },
+        "bluesky": {
+          "text": "Todos os personagens da Marvel presentes em ‘Vingadores: Doutor Destino’ https://agoralitoral.com.br/2026/12/18/todos-os-personagens-da-marvel-presentes-em-vingadores-doutor-destino/",
+          "chars": 182
+        }
+      }
+    },
+    {
+      "id": 2859,
+      "date": "2026-12-18",
+      "week_start": "2026-12-14",
+      "person_id": "unmatched",
+      "person": "unmatched",
+      "is_ces": false,
+      "title": "Todos os personagens da Marvel presentes em ‘Vingadores: Doutor Destino’ – Rolling Stone Brasil",
+      "has_text": true,
+      "url": "https://portalnine.com.br/todos-os-personagens-da-marvel-presentes-em-vingadores-doutor-destino-rolling-stone-brasil/",
+      "source": "Portal Nine Notícias",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Todos os personagens da Marvel presentes em ‘Vingadores: Doutor Destino’ – Rolling Stone Brasil https://portalnine.com.br/todos-os-personagens-da-marvel-presentes-em-vingadores-doutor-destino-rolling-stone-brasil/",
+          "chars": 119
+        },
+        "bluesky": {
+          "text": "Todos os personagens da Marvel presentes em ‘Vingadores: Doutor Destino’ – Rolling Stone Brasil https://portalnine.com.br/todos-os-personagens-da-marvel-presentes-em-vingadores-doutor-destino-rolling-stone-brasil/",
+          "chars": 213
+        }
+      }
+    },
+    {
+      "id": 2858,
+      "date": "2026-12-18",
+      "week_start": "2026-12-14",
+      "person_id": "unmatched",
+      "person": "unmatched",
+      "is_ces": false,
+      "title": "Crítica Vingadores Doutor Destino",
+      "has_text": true,
+      "url": "https://cinemaparasempre.com.br/critica-vingadores-doutor-destino/",
+      "source": "Cinema Para Sempre",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Crítica Vingadores Doutor Destino https://cinemaparasempre.com.br/critica-vingadores-doutor-destino/",
+          "chars": 57
+        },
+        "bluesky": {
+          "text": "Crítica Vingadores Doutor Destino https://cinemaparasempre.com.br/critica-vingadores-doutor-destino/",
+          "chars": 100
+        }
+      }
+    },
+    {
+      "id": 2857,
+      "date": "2026-12-18",
+      "week_start": "2026-12-14",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
       "entity_sentiment": "unknown",
       "in_digest": false,
       "share": null

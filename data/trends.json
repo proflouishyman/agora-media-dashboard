@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-18T07:05:16-05:00",
+  "generated_at": "2026-12-19T07:04:53-05:00",
   "window": {
     "start": "2026-07-02",
-    "end": "2026-12-18"
+    "end": "2026-12-19"
   },
   "scopes": {
     "all": {
       "totals": {
-        "mentions": 2841,
-        "in_digest": 589,
-        "reach_proxy": 15513,
-        "people_covered": 240,
+        "mentions": 2860,
+        "in_digest": 590,
+        "reach_proxy": 15532,
+        "people_covered": 241,
         "people_tracked": 100,
-        "sources": 1078,
+        "sources": 1082,
         "negative": 18
       },
       "deltas": {
@@ -1223,9 +1223,16 @@
         },
         {
           "date": "2026-12-18",
-          "count": 2,
-          "reach": 192,
+          "count": 16,
+          "reach": 206,
           "in_digest": 0,
+          "observed": true
+        },
+        {
+          "date": "2026-12-19",
+          "count": 5,
+          "reach": 5,
+          "in_digest": 1,
           "observed": true
         }
       ],
@@ -1544,23 +1551,23 @@
         },
         {
           "week_start": "2026-12-14",
-          "count": 60,
-          "reach": 778,
-          "in_digest": 20,
-          "people": 22,
+          "count": 79,
+          "reach": 797,
+          "in_digest": 21,
+          "people": 24,
           "sentiment": {
             "positive": 10,
-            "neutral": 7,
+            "neutral": 8,
             "negative": 0,
-            "unknown": 43
+            "unknown": 61
           }
         }
       ],
       "sentiment": {
         "positive": 165,
-        "neutral": 278,
+        "neutral": 279,
         "negative": 18,
-        "unknown": 2380
+        "unknown": 2398
       },
       "top_people": [
         {
@@ -1580,15 +1587,15 @@
         {
           "person_id": "anne-applebaum",
           "name": "Anne Applebaum",
-          "count": 155,
-          "reach": 2006,
+          "count": 159,
+          "reach": 2010,
           "is_ces": false
         },
         {
           "person_id": "snf-agora-institute",
           "name": "SNF Agora Institute",
-          "count": 147,
-          "reach": 1351,
+          "count": 148,
+          "reach": 1352,
           "is_ces": false
         },
         {
@@ -1637,20 +1644,20 @@
       "top_sources": [
         {
           "source": "Twitter",
-          "count": 412,
-          "reach": 6335,
+          "count": 417,
+          "reach": 6340,
           "is_other": false
         },
         {
           "source": "Youtube",
-          "count": 301,
-          "reach": 310,
+          "count": 303,
+          "reach": 312,
           "is_other": false
         },
         {
           "source": "LinkedIn",
-          "count": 85,
-          "reach": 90,
+          "count": 86,
+          "reach": 91,
           "is_other": false
         },
         {
@@ -1673,8 +1680,8 @@
         },
         {
           "source": "Bluesky",
-          "count": 40,
-          "reach": 58,
+          "count": 41,
+          "reach": 59,
           "is_other": false
         },
         {
@@ -1685,19 +1692,19 @@
         },
         {
           "source": "Other",
-          "count": 1759,
-          "reach": 8439,
+          "count": 1769,
+          "reach": 8449,
           "is_other": true
         }
       ],
       "source_types": [
         {
           "source_type": "online news",
-          "count": 1651
+          "count": 1661
         },
         {
           "source_type": "social network",
-          "count": 542
+          "count": 546
         },
         {
           "source_type": "blog",
@@ -1705,7 +1712,7 @@
         },
         {
           "source_type": "unresolved",
-          "count": 544
+          "count": 549
         }
       ],
       "negative_stories": [
@@ -1754,10 +1761,10 @@
           "person_id": "anne-applebaum",
           "is_ces": false,
           "positive": 18,
-          "neutral": 20,
+          "neutral": 21,
           "negative": 9,
-          "unknown": 108,
-          "total": 155
+          "unknown": 111,
+          "total": 159
         },
         {
           "row_label": "SNF Agora Institute",
@@ -1766,8 +1773,8 @@
           "positive": 28,
           "neutral": 42,
           "negative": 3,
-          "unknown": 74,
-          "total": 147
+          "unknown": 75,
+          "total": 148
         },
         {
           "row_label": "unknown",
@@ -2072,6 +2079,16 @@
         {
           "row_label": "Unattributed (institutional keyword only)",
           "person_id": "unattributed-institutional-keyword-only",
+          "is_ces": false,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 0,
+          "unknown": 14,
+          "total": 14
+        },
+        {
+          "row_label": "unmatched",
+          "person_id": "unmatched",
           "is_ces": false,
           "positive": 0,
           "neutral": 0,
@@ -4136,16 +4153,16 @@
           "positive": 57,
           "neutral": 170,
           "negative": 6,
-          "unknown": 1418,
-          "total": 1651
+          "unknown": 1428,
+          "total": 1661
         },
         {
           "row_label": "social network",
           "positive": 74,
-          "neutral": 85,
+          "neutral": 86,
           "negative": 1,
-          "unknown": 382,
-          "total": 542
+          "unknown": 385,
+          "total": 546
         },
         {
           "row_label": "blog",
@@ -4160,8 +4177,8 @@
           "positive": 25,
           "neutral": 12,
           "negative": 10,
-          "unknown": 497,
-          "total": 544
+          "unknown": 502,
+          "total": 549
         }
       ],
       "sentiment_examples": {
@@ -7307,6 +7324,13 @@
         },
         {
           "date": "2026-12-18",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": true
+        },
+        {
+          "date": "2026-12-19",
           "count": 0,
           "reach": 0,
           "in_digest": 0,
