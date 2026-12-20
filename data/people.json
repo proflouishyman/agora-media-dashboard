@@ -223,21 +223,21 @@
       "Continuing Faculty + Fellows"
     ],
     "is_ces": false,
-    "mentions_total": 159,
+    "mentions_total": 162,
     "mentions_in_digest": 69,
-    "reach_proxy": 2010,
+    "reach_proxy": 2013,
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-19",
+    "last_mention_date": "2026-12-20",
     "sentiment": {
       "positive": 18,
       "neutral": 21,
       "negative": 9,
-      "unknown": 111
+      "unknown": 114
     },
     "top_sources": [
       {
         "source": "Twitter",
-        "count": 40
+        "count": 43
       },
       {
         "source": "Substack",
@@ -314,8 +314,8 @@
       },
       {
         "week_start": "2026-12-14",
-        "count": 8,
-        "reach": 705
+        "count": 11,
+        "reach": 708
       }
     ]
   },
@@ -435,25 +435,25 @@
     "photo_url": null,
     "categories": [],
     "is_ces": false,
-    "mentions_total": 91,
+    "mentions_total": 103,
     "mentions_in_digest": 0,
-    "reach_proxy": 119,
+    "reach_proxy": 131,
     "first_mention_date": "2026-09-14",
-    "last_mention_date": "2026-12-09",
+    "last_mention_date": "2026-12-20",
     "sentiment": {
       "positive": 0,
       "neutral": 0,
       "negative": 0,
-      "unknown": 91
+      "unknown": 103
     },
     "top_sources": [
       {
         "source": "Twitter",
-        "count": 8
+        "count": 11
       },
       {
         "source": "Youtube",
-        "count": 7
+        "count": 8
       },
       {
         "source": "Springer",
@@ -464,7 +464,7 @@
         "count": 3
       },
       {
-        "source": "Women We Admire",
+        "source": "Medical Xpress",
         "count": 3
       }
     ],
@@ -526,8 +526,8 @@
       },
       {
         "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
+        "count": 12,
+        "reach": 12
       }
     ]
   },

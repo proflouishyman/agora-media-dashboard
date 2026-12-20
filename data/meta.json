@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T07:04:53-05:00",
-  "generated_date": "2026-12-19",
+  "generated_at": "2026-12-20T07:04:48-05:00",
+  "generated_date": "2026-12-20",
   "pipeline_live_since": "2026-07-31",
   "db_snapshot": {
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-19",
+    "last_mention_date": "2026-12-20",
     "observed_dates": [
       "2026-07-02",
       "2026-07-03",
@@ -175,10 +175,11 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-19"
+      "2026-12-19",
+      "2026-12-20"
     ],
-    "total_mentions": 2860,
-    "total_raw_documents": 19373,
+    "total_mentions": 2875,
+    "total_raw_documents": 19388,
     "total_tracked_people": 100,
     "total_ces_people": 17
   },
@@ -186,7 +187,7 @@
     "all": {
       "label": "SNF Agora Institute",
       "people": 100,
-      "mentions": 2860
+      "mentions": 2875
     },
     "ces": {
       "label": "Center for Economy and Society",
@@ -195,10 +196,10 @@
     }
   },
   "data_quality": {
-    "mentions_missing_url": 417,
+    "mentions_missing_url": 423,
     "mentions_no_text_captured": 90,
-    "mentions_sentiment_unknown": 2398,
-    "mentions_shareable": 2424,
+    "mentions_sentiment_unknown": 2413,
+    "mentions_shareable": 2433,
     "unmatched_persons": [
       {
         "person": "Johns Hopkins",
@@ -210,7 +211,7 @@
       },
       {
         "person": "unknown",
-        "mentions": 91
+        "mentions": 103
       },
       {
         "person": "Namesake/noise match: Johns Hopkins, higher education",
