@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:04:48-05:00",
+  "generated_at": "2026-12-21T07:04:51-05:00",
   "window": {
     "start": "2026-07-02",
     "end": "2026-12-20"
@@ -7,34 +7,34 @@
   "scopes": {
     "all": {
       "totals": {
-        "mentions": 2875,
+        "mentions": 2883,
         "in_digest": 590,
-        "reach_proxy": 15547,
+        "reach_proxy": 15555,
         "people_covered": 241,
         "people_tracked": 100,
-        "sources": 1082,
+        "sources": 1085,
         "negative": 18
       },
       "deltas": {
-        "week_start": "2026-12-07",
-        "prev_week_start": "2026-11-30",
+        "week_start": "2026-12-14",
+        "prev_week_start": "2026-12-07",
         "mentions": {
-          "current": 117,
-          "previous": 198,
-          "change": -81,
-          "pct_change": -40.9
+          "current": 102,
+          "previous": 117,
+          "change": -15,
+          "pct_change": -12.8
         },
         "reach_proxy": {
-          "current": 263,
-          "previous": 395,
-          "change": -132,
-          "pct_change": -33.4
+          "current": 820,
+          "previous": 263,
+          "change": 557,
+          "pct_change": 211.8
         },
         "people_covered": {
-          "current": 33,
-          "previous": 12,
-          "change": 21,
-          "pct_change": 175.0
+          "current": 26,
+          "previous": 33,
+          "change": -7,
+          "pct_change": -21.2
         }
       },
       "daily": [
@@ -1237,8 +1237,8 @@
         },
         {
           "date": "2026-12-20",
-          "count": 4,
-          "reach": 4,
+          "count": 12,
+          "reach": 12,
           "in_digest": 0,
           "observed": true
         }
@@ -1558,15 +1558,15 @@
         },
         {
           "week_start": "2026-12-14",
-          "count": 94,
-          "reach": 812,
+          "count": 102,
+          "reach": 820,
           "in_digest": 21,
-          "people": 25,
+          "people": 26,
           "sentiment": {
             "positive": 10,
             "neutral": 8,
             "negative": 0,
-            "unknown": 76
+            "unknown": 84
           }
         }
       ],
@@ -1574,7 +1574,7 @@
         "positive": 165,
         "neutral": 279,
         "negative": 18,
-        "unknown": 2413
+        "unknown": 2421
       },
       "top_people": [
         {
@@ -1594,8 +1594,8 @@
         {
           "person_id": "anne-applebaum",
           "name": "Anne Applebaum",
-          "count": 162,
-          "reach": 2013,
+          "count": 163,
+          "reach": 2014,
           "is_ces": false
         },
         {
@@ -1608,8 +1608,8 @@
         {
           "person_id": "unknown",
           "name": "unknown",
-          "count": 103,
-          "reach": 131,
+          "count": 109,
+          "reach": 137,
           "is_ces": false
         },
         {
@@ -1651,8 +1651,8 @@
       "top_sources": [
         {
           "source": "Twitter",
-          "count": 423,
-          "reach": 6346,
+          "count": 425,
+          "reach": 6348,
           "is_other": false
         },
         {
@@ -1699,15 +1699,15 @@
         },
         {
           "source": "Other",
-          "count": 1777,
-          "reach": 8457,
+          "count": 1783,
+          "reach": 8463,
           "is_other": true
         }
       ],
       "source_types": [
         {
           "source_type": "online news",
-          "count": 1667
+          "count": 1673
         },
         {
           "source_type": "social network",
@@ -1719,7 +1719,7 @@
         },
         {
           "source_type": "unresolved",
-          "count": 555
+          "count": 557
         }
       ],
       "negative_stories": [
@@ -1770,8 +1770,8 @@
           "positive": 18,
           "neutral": 21,
           "negative": 9,
-          "unknown": 114,
-          "total": 162
+          "unknown": 115,
+          "total": 163
         },
         {
           "row_label": "SNF Agora Institute",
@@ -1790,8 +1790,8 @@
           "positive": 0,
           "neutral": 0,
           "negative": 0,
-          "unknown": 103,
-          "total": 103
+          "unknown": 109,
+          "total": 109
         },
         {
           "row_label": "Hahrie Han",
@@ -2264,6 +2264,16 @@
           "total": 8
         },
         {
+          "row_label": "Ling Chen",
+          "person_id": "ling-chen",
+          "is_ces": false,
+          "positive": 0,
+          "neutral": 2,
+          "negative": 0,
+          "unknown": 6,
+          "total": 8
+        },
+        {
           "row_label": "Ben Cardin",
           "person_id": "ben-cardin",
           "is_ces": false,
@@ -2281,16 +2291,6 @@
           "neutral": 3,
           "negative": 0,
           "unknown": 3,
-          "total": 7
-        },
-        {
-          "row_label": "Ling Chen",
-          "person_id": "ling-chen",
-          "is_ces": false,
-          "positive": 0,
-          "neutral": 2,
-          "negative": 0,
-          "unknown": 5,
           "total": 7
         },
         {
@@ -4160,8 +4160,8 @@
           "positive": 57,
           "neutral": 170,
           "negative": 6,
-          "unknown": 1434,
-          "total": 1667
+          "unknown": 1440,
+          "total": 1673
         },
         {
           "row_label": "social network",
@@ -4184,8 +4184,8 @@
           "positive": 25,
           "neutral": 12,
           "negative": 10,
-          "unknown": 508,
-          "total": 555
+          "unknown": 510,
+          "total": 557
         }
       ],
       "sentiment_examples": {
@@ -6124,25 +6124,25 @@
         "negative": 1
       },
       "deltas": {
-        "week_start": "2026-12-07",
-        "prev_week_start": "2026-11-30",
+        "week_start": "2026-12-14",
+        "prev_week_start": "2026-12-07",
         "mentions": {
-          "current": 15,
-          "previous": 12,
-          "change": 3,
-          "pct_change": 25.0
+          "current": 8,
+          "previous": 15,
+          "change": -7,
+          "pct_change": -46.7
         },
         "reach_proxy": {
-          "current": 68,
-          "previous": 19,
-          "change": 49,
-          "pct_change": 257.9
+          "current": 16,
+          "previous": 68,
+          "change": -52,
+          "pct_change": -76.5
         },
         "people_covered": {
           "current": 4,
-          "previous": 3,
-          "change": 1,
-          "pct_change": 33.3
+          "previous": 4,
+          "change": 0,
+          "pct_change": 0.0
         }
       },
       "daily": [
