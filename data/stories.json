@@ -1,7 +1,1048 @@
 {
-  "generated_at": "2026-12-21T07:04:51-05:00",
-  "count": 2883,
+  "generated_at": "2026-12-22T07:04:57-05:00",
+  "count": 2931,
   "stories": [
+    {
+      "id": 2902,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Agência de Desenvolvimento da União Africana (AUDA-NEPAD) confirma que a crise de infraestruturas em África é um problema de originação, não de financiamento",
+      "has_text": true,
+      "url": "https://fbisecuritycorps.blogspot.com/?pr?q=african-union-development-agency-audanepad-confirms-africas-infrastructure-crisis-is-an-origination-problem-not-a-funding-problem&pr=401962&lang=pt",
+      "source": "Falcon Brunt Intelligence Security - PRNewswire",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Agência de Desenvolvimento da União Africana (AUDA-NEPAD) confirma que a crise de infraestruturas em África é um problema de originação, não de financiamento https://fbisecuritycorps.blogspot.com/?pr?q=african-union-development-agency-audanepad-confirms-africas-infrastructure-crisis-is-an-origination-problem-not-a-funding-problem&pr=401962&lang=pt",
+          "chars": 181
+        },
+        "bluesky": {
+          "text": "Agência de Desenvolvimento da União Africana (AUDA-NEPAD) confirma que a crise de infraestruturas em Áfric… https://fbisecuritycorps.blogspot.com/?pr?q=african-union-development-agency-audanepad-confirms-africas-infrastructure-crisis-is-an-origination-problem-not-a-funding-problem&pr=401962&lang=pt",
+          "chars": 299
+        }
+      }
+    },
+    {
+      "id": 2901,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Hegseth’s Latest Assault on the Uniformed Military",
+      "has_text": true,
+      "url": "https://www.counterpunch.org/2026/12/22/hegseths-latest-assault-on-the-uniformed-military/",
+      "source": "CounterPunch",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Hegseth’s Latest Assault on the Uniformed Military https://www.counterpunch.org/2026/12/22/hegseths-latest-assault-on-the-uniformed-military/",
+          "chars": 74
+        },
+        "bluesky": {
+          "text": "Hegseth’s Latest Assault on the Uniformed Military https://www.counterpunch.org/2026/12/22/hegseths-latest-assault-on-the-uniformed-military/",
+          "chars": 141
+        }
+      }
+    },
+    {
+      "id": 2900,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "Lažovi i korisni idioti: Glen Grinvald raskrinkava propagandu Zapada o Bariču",
+      "has_text": true,
+      "url": "https://balkan.news-pravda.com/serbia/2026/12/22/204467.html",
+      "source": "Pravda Eesti - Uudised Eestist",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Lažovi i korisni idioti: Glen Grinvald raskrinkava propagandu Zapada o Bariču https://balkan.news-pravda.com/serbia/2026/12/22/204467.html",
+          "chars": 101
+        },
+        "bluesky": {
+          "text": "Lažovi i korisni idioti: Glen Grinvald raskrinkava propagandu Zapada o Bariču https://balkan.news-pravda.com/serbia/2026/12/22/204467.html",
+          "chars": 138
+        }
+      }
+    },
+    {
+      "id": 2899,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2898,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2897,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2896,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "UK awards 56 prestigious Marshall Scholarships to American students amid 250th anniversary celebrations",
+      "has_text": true,
+      "url": "https://thelondonweekly.net/eeducation/12672-uk-awards-56-prestigious-marshall-scholarships-to-american-students-amid-250th-anniversary-celebrations",
+      "source": "The London Weekly",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "UK awards 56 prestigious Marshall Scholarships to American students amid 250th anniversary celebrations https://thelondonweekly.net/eeducation/12672-uk-awards-56-prestigious-marshall-scholarships-to-american-students-amid-250th-anniversary-celebrations",
+          "chars": 127
+        },
+        "bluesky": {
+          "text": "UK awards 56 prestigious Marshall Scholarships to American students amid 250th anniversary celebrations https://thelondonweekly.net/eeducation/12672-uk-awards-56-prestigious-marshall-scholarships-to-american-students-amid-250th-anniversary-celebrations",
+          "chars": 252
+        }
+      }
+    },
+    {
+      "id": 2895,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Williamstown man convicted of murder-for-hire plot in Philadelphia",
+      "has_text": true,
+      "url": "https://www.yahoo.com/news/us/articles/williamstown-man-convicted-murder-hire-103104557.html",
+      "source": "Yahoo! News",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Williamstown man convicted of murder-for-hire plot in Philadelphia https://www.yahoo.com/news/us/articles/williamstown-man-convicted-murder-hire-103104557.html",
+          "chars": 90
+        },
+        "bluesky": {
+          "text": "Williamstown man convicted of murder-for-hire plot in Philadelphia https://www.yahoo.com/news/us/articles/williamstown-man-convicted-murder-hire-103104557.html",
+          "chars": 159
+        }
+      }
+    },
+    {
+      "id": 2894,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2932,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "56 American leaders awarded Marshall Scholarships to study in UK",
+      "has_text": true,
+      "url": "https://govwire.co.uk/news/marshall-aid-commemoration-commission/56-american-leaders-awarded-marshall-scholarships-to-study-in-uk-g3565587",
+      "source": "govwire",
+      "source_type": "online news",
+      "similar_mention_count": 4,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "56 American leaders awarded Marshall Scholarships to study in UK https://govwire.co.uk/news/marshall-aid-commemoration-commission/56-american-leaders-awarded-marshall-scholarships-to-study-in-uk-g3565587",
+          "chars": 88
+        },
+        "bluesky": {
+          "text": "56 American leaders awarded Marshall Scholarships to study in UK https://govwire.co.uk/news/marshall-aid-commemoration-commission/56-american-leaders-awarded-marshall-scholarships-to-study-in-uk-g3565587",
+          "chars": 203
+        }
+      }
+    },
+    {
+      "id": 2941,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "“A extrema-direita está crescendo ao acusar a esquerda de ser a elite”. Entrevista com Pablo Stefanoni",
+      "has_text": true,
+      "url": "https://www.ihu.unisinos.br/674449-a-extrema-direita-esta-crescendo-ao-acusar-a-esquerda-de-ser-a-elite",
+      "source": "Instituto Humanitas Unisinos",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "“A extrema-direita está crescendo ao acusar a esquerda de ser a elite”. Entrevista com Pablo Stefanoni https://www.ihu.unisinos.br/674449-a-extrema-direita-esta-crescendo-ao-acusar-a-esquerda-de-ser-a-elite",
+          "chars": 126
+        },
+        "bluesky": {
+          "text": "“A extrema-direita está crescendo ao acusar a esquerda de ser a elite”. Entrevista com Pablo Stefanoni https://www.ihu.unisinos.br/674449-a-extrema-direita-esta-crescendo-ao-acusar-a-esquerda-de-ser-a-elite",
+          "chars": 206
+        }
+      }
+    },
+    {
+      "id": 2940,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Polêmica sobre liberdade de expressão fortaleceu Festival de Berlim, diz diretora",
+      "has_text": true,
+      "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/polemica-sobre-liberdade-de-expressao-fortaleceu-festival-de-berlim-diz-diretora.shtml",
+      "source": "UOL ",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Polêmica sobre liberdade de expressão fortaleceu Festival de Berlim, diz diretora https://www1.folha.uol.com.br/ilustrada/2026/12/polemica-sobre-liberdade-de-expressao-fortaleceu-festival-de-berlim-diz-diretora.shtml",
+          "chars": 105
+        },
+        "bluesky": {
+          "text": "Polêmica sobre liberdade de expressão fortaleceu Festival de Berlim, diz diretora https://www1.folha.uol.com.br/ilustrada/2026/12/polemica-sobre-liberdade-de-expressao-fortaleceu-festival-de-berlim-diz-diretora.shtml",
+          "chars": 216
+        }
+      }
+    },
+    {
+      "id": 2939,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "The War College Report is Out",
+      "has_text": true,
+      "url": "https://cdrsalamander.substack.com/p/the-war-college-report-is-out",
+      "source": "Substack",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "The War College Report is Out https://cdrsalamander.substack.com/p/the-war-college-report-is-out",
+          "chars": 53
+        },
+        "bluesky": {
+          "text": "The War College Report is Out https://cdrsalamander.substack.com/p/the-war-college-report-is-out",
+          "chars": 96
+        }
+      }
+    },
+    {
+      "id": 2938,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Emotional and pregnancy-specific abuse, mental distress, and coping strategies among pregnant women in Nepal: a hospital-based cross-sectional study in two districts",
+      "has_text": true,
+      "url": "https://link.springer.com/article/10.1186/s12889-026-30906-8",
+      "source": "Springer",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Emotional and pregnancy-specific abuse, mental distress, and coping strategies among pregnant women in Nepal: a hospital-based cross-sectional study in two districts https://link.springer.com/article/10.1186/s12889-026-30906-8",
+          "chars": 189
+        },
+        "bluesky": {
+          "text": "Emotional and pregnancy-specific abuse, mental distress, and coping strategies among pregnant women in Nepal: a hospital-based cross-sectional study in two districts https://link.springer.com/article/10.1186/s12889-026-30906-8",
+          "chars": 226
+        }
+      }
+    },
+    {
+      "id": 2937,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "One hospitalized after overnight donut shop fire in Lindenwold",
+      "has_text": true,
+      "url": "https://www.yahoo.com/news/articles/one-hospitalized-overnight-donut-shop-144859334.html",
+      "source": "Yahoo! News",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "One hospitalized after overnight donut shop fire in Lindenwold https://www.yahoo.com/news/articles/one-hospitalized-overnight-donut-shop-144859334.html",
+          "chars": 86
+        },
+        "bluesky": {
+          "text": "One hospitalized after overnight donut shop fire in Lindenwold https://www.yahoo.com/news/articles/one-hospitalized-overnight-donut-shop-144859334.html",
+          "chars": 151
+        }
+      }
+    },
+    {
+      "id": 2936,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "56 US Leaders Awarded Marshall Scholarships to Study in UK",
+      "has_text": true,
+      "url": "https://www.miragenews.com/56-us-leaders-awarded-marshall-scholarships-to-1798445/",
+      "source": "Mirage.News",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "56 US Leaders Awarded Marshall Scholarships to Study in UK https://www.miragenews.com/56-us-leaders-awarded-marshall-scholarships-to-1798445/",
+          "chars": 82
+        },
+        "bluesky": {
+          "text": "56 US Leaders Awarded Marshall Scholarships to Study in UK https://www.miragenews.com/56-us-leaders-awarded-marshall-scholarships-to-1798445/",
+          "chars": 141
+        }
+      }
+    },
+    {
+      "id": 2935,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7540794445999341568",
+      "source": "LinkedIn",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": " https://www.linkedin.com/feed/update/urn:li:share:7540794445999341568",
+          "chars": 24
+        },
+        "bluesky": {
+          "text": " https://www.linkedin.com/feed/update/urn:li:share:7540794445999341568",
+          "chars": 70
+        }
+      }
+    },
+    {
+      "id": 2934,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2933,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Polk State Distinguished Alumna Beth Luckett Builds on Four Decades of Patient Care and Student Opportunity",
+      "has_text": true,
+      "url": "https://centralfloridahealthnews.com/polk-state-distinguished-alumna-beth-luckett-builds-on-four-decades-of-patient-care-and-student-opportunity/",
+      "source": "Central Florida Health News",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Polk State Distinguished Alumna Beth Luckett Builds on Four Decades of Patient Care and Student Opportunity https://centralfloridahealthnews.com/polk-state-distinguished-alumna-beth-luckett-builds-on-four-decades-of-patient-care-and-student-opportunity/",
+          "chars": 131
+        },
+        "bluesky": {
+          "text": "Polk State Distinguished Alumna Beth Luckett Builds on Four Decades of Patient Care and Student Opportunity https://centralfloridahealthnews.com/polk-state-distinguished-alumna-beth-luckett-builds-on-four-decades-of-patient-care-and-student-opportunity/",
+          "chars": 253
+        }
+      }
+    },
+    {
+      "id": 2931,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Operação Rolling Thunder: Os Ataques Aéreos dos EUA e a Defesa do Vietnã do Norte 1965-1968",
+      "has_text": true,
+      "url": "https://velhogeneral.com.br/2026/12/21/operacao-rolling-thunder-os-ataques-aereos-dos-eua-e-a-defesa-do-vietna-do-norte-1965-1968/",
+      "source": "O Velho General",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Operação Rolling Thunder: Os Ataques Aéreos dos EUA e a Defesa do Vietnã do Norte 1965-1968 https://velhogeneral.com.br/2026/12/21/operacao-rolling-thunder-os-ataques-aereos-dos-eua-e-a-defesa-do-vietna-do-norte-1965-1968/",
+          "chars": 115
+        },
+        "bluesky": {
+          "text": "Operação Rolling Thunder: Os Ataques Aéreos dos EUA e a Defesa do Vietnã do Norte 1965-1968 https://velhogeneral.com.br/2026/12/21/operacao-rolling-thunder-os-ataques-aereos-dos-eua-e-a-defesa-do-vietna-do-norte-1965-1968/",
+          "chars": 222
+        }
+      }
+    },
+    {
+      "id": 2930,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2929,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Thomas Jefferson University names Dr. Laura Henderson Kelley Associate Dean of New Delaware Regional Medical School Campus",
+      "has_text": true,
+      "url": "https://hoyendelaware.com/thomas-jefferson-university-names-dr-laura-henderson-kelley-associate-dean-of-new-delaware-regional-medical-school-campus/",
+      "source": "Hoy en Delaware",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Thomas Jefferson University names Dr. Laura Henderson Kelley Associate Dean of New Delaware Regional Medical School Campus https://hoyendelaware.com/thomas-jefferson-university-names-dr-laura-henderson-kelley-associate-dean-of-new-delaware-regional-medical-school-campus/",
+          "chars": 146
+        },
+        "bluesky": {
+          "text": "Thomas Jefferson University names Dr. Laura Henderson Kelley Associate Dean of New Delaware Regional Medical School Campus https://hoyendelaware.com/thomas-jefferson-university-names-dr-laura-henderson-kelley-associate-dean-of-new-delaware-regional-medical-school-campus/",
+          "chars": 271
+        }
+      }
+    },
+    {
+      "id": 2928,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2927,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2926,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2925,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Sua lista de tarefas não precisa zerar em dezembro por esse simples motivo",
+      "has_text": true,
+      "url": "https://exame.com/carreira/sua-lista-de-tarefas-nao-precisa-zerar-em-dezembro-por-esse-simples-motivo/",
+      "source": "Exame",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Sua lista de tarefas não precisa zerar em dezembro por esse simples motivo https://exame.com/carreira/sua-lista-de-tarefas-nao-precisa-zerar-em-dezembro-por-esse-simples-motivo/",
+          "chars": 98
+        },
+        "bluesky": {
+          "text": "Sua lista de tarefas não precisa zerar em dezembro por esse simples motivo https://exame.com/carreira/sua-lista-de-tarefas-nao-precisa-zerar-em-dezembro-por-esse-simples-motivo/",
+          "chars": 177
+        }
+      }
+    },
+    {
+      "id": 2924,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2923,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Thomas Jefferson University names dean for Delaware medical school",
+      "has_text": true,
+      "url": "https://spotlightdelaware.org/2026/12/21/thomas-jefferson-university-names-dean-for-delaware-medical-school/",
+      "source": "Spotlight Delaware",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Thomas Jefferson University names dean for Delaware medical school https://spotlightdelaware.org/2026/12/21/thomas-jefferson-university-names-dean-for-delaware-medical-school/",
+          "chars": 90
+        },
+        "bluesky": {
+          "text": "Thomas Jefferson University names dean for Delaware medical school https://spotlightdelaware.org/2026/12/21/thomas-jefferson-university-names-dean-for-delaware-medical-school/",
+          "chars": 175
+        }
+      }
+    },
+    {
+      "id": 2922,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Beaufort County appoints Christopher McDonald as procurement director",
+      "has_text": true,
+      "url": "https://whosonthemove.com/beaufort-county-appoints-christopher-mcdonald-as-procurement-director/",
+      "source": "WhosOnTheMove.com",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Beaufort County appoints Christopher McDonald as procurement director https://whosonthemove.com/beaufort-county-appoints-christopher-mcdonald-as-procurement-director/",
+          "chars": 93
+        },
+        "bluesky": {
+          "text": "Beaufort County appoints Christopher McDonald as procurement director https://whosonthemove.com/beaufort-county-appoints-christopher-mcdonald-as-procurement-director/",
+          "chars": 166
+        }
+      }
+    },
+    {
+      "id": 2921,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2920,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "john-sarbanes",
+      "person": "John Sarbanes",
+      "is_ces": false,
+      "title": "If You Cannot Do, Then Teach",
+      "has_text": true,
+      "url": "https://conservativedailynews.com/2026/12/if-you-cannot-do-then-teach/",
+      "source": "Conservative Daily News",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "If You Cannot Do, Then Teach https://conservativedailynews.com/2026/12/if-you-cannot-do-then-teach/",
+          "chars": 52
+        },
+        "bluesky": {
+          "text": "If You Cannot Do, Then Teach https://conservativedailynews.com/2026/12/if-you-cannot-do-then-teach/",
+          "chars": 99
+        }
+      }
+    },
+    {
+      "id": 2919,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540883840421228544",
+      "source": "LinkedIn",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": " https://www.linkedin.com/feed/update/urn:li:ugcPost:7540883840421228544",
+          "chars": 24
+        },
+        "bluesky": {
+          "text": " https://www.linkedin.com/feed/update/urn:li:ugcPost:7540883840421228544",
+          "chars": 72
+        }
+      }
+    },
+    {
+      "id": 2918,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "InGen Dynamics' Futurenauts Education Initiative Surpasses 100,000 Students",
+      "has_text": true,
+      "url": "https://fortune.com/press-releases/ingen-dynamics-custom-syllabus-stanford-ivy-interns-2026-12-21/",
+      "source": "Fortune",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "InGen Dynamics' Futurenauts Education Initiative Surpasses 100,000 Students https://fortune.com/press-releases/ingen-dynamics-custom-syllabus-stanford-ivy-interns-2026-12-21/",
+          "chars": 99
+        },
+        "bluesky": {
+          "text": "InGen Dynamics' Futurenauts Education Initiative Surpasses 100,000 Students https://fortune.com/press-releases/ingen-dynamics-custom-syllabus-stanford-ivy-interns-2026-12-21/",
+          "chars": 174
+        }
+      }
+    },
+    {
+      "id": 2917,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "The Refineries of the Digital Economy",
+      "has_text": true,
+      "url": "https://schiffsovereign.substack.com/p/the-refineries-of-the-digital-economy",
+      "source": "Substack",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "The Refineries of the Digital Economy https://schiffsovereign.substack.com/p/the-refineries-of-the-digital-economy",
+          "chars": 61
+        },
+        "bluesky": {
+          "text": "The Refineries of the Digital Economy https://schiffsovereign.substack.com/p/the-refineries-of-the-digital-economy",
+          "chars": 114
+        }
+      }
+    },
+    {
+      "id": 2916,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2915,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2914,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Doutor Destino: quem vive e quem cai rumo a Guerras Secretas",
+      "has_text": true,
+      "url": "https://www.einerd.com/vingadores-doutor-destino-status-herois-guerras-secretas/",
+      "source": "Ei Nerd",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Doutor Destino: quem vive e quem cai rumo a Guerras Secretas https://www.einerd.com/vingadores-doutor-destino-status-herois-guerras-secretas/",
+          "chars": 84
+        },
+        "bluesky": {
+          "text": "Doutor Destino: quem vive e quem cai rumo a Guerras Secretas https://www.einerd.com/vingadores-doutor-destino-status-herois-guerras-secretas/",
+          "chars": 141
+        }
+      }
+    },
+    {
+      "id": 2913,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2912,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "steven-teles",
+      "person": "Steven Teles",
+      "is_ces": true,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2911,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2910,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2909,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2908,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2907,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2906,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Federal Research Money Is Spreading to 50 Schools. Lab Suppliers Are Still Waiting for It",
+      "has_text": true,
+      "url": "https://www.ainvest.com/news/federal-research-money-is-spreading-to-50-schools-lab-suppliers-are-still-waiting-for-it-2612/",
+      "source": "AInvest",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Federal Research Money Is Spreading to 50 Schools. Lab Suppliers Are Still Waiting for It https://www.ainvest.com/news/federal-research-money-is-spreading-to-50-schools-lab-suppliers-are-still-waiting-for-it-2612/",
+          "chars": 113
+        },
+        "bluesky": {
+          "text": "Federal Research Money Is Spreading to 50 Schools. Lab Suppliers Are Still Waiting for It https://www.ainvest.com/news/federal-research-money-is-spreading-to-50-schools-lab-suppliers-are-still-waiting-for-it-2612/",
+          "chars": 213
+        }
+      }
+    },
+    {
+      "id": 2905,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2904,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2903,
+      "date": "2026-12-21",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
     {
       "id": 2893,
       "date": "2026-12-20",

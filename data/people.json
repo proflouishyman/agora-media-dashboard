@@ -44,11 +44,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 160,
-        "reach": 650
-      },
-      {
         "week_start": "2026-10-05",
         "count": 109,
         "reach": 613
@@ -102,6 +97,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -149,11 +149,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -208,6 +203,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -223,21 +223,21 @@
       "Continuing Faculty + Fellows"
     ],
     "is_ces": false,
-    "mentions_total": 163,
+    "mentions_total": 184,
     "mentions_in_digest": 69,
-    "reach_proxy": 2014,
+    "reach_proxy": 2038,
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-20",
+    "last_mention_date": "2026-12-22",
     "sentiment": {
       "positive": 18,
       "neutral": 21,
       "negative": 9,
-      "unknown": 115
+      "unknown": 136
     },
     "top_sources": [
       {
         "source": "Twitter",
-        "count": 44
+        "count": 60
       },
       {
         "source": "Substack",
@@ -257,11 +257,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 4,
-        "reach": 5
-      },
       {
         "week_start": "2026-10-05",
         "count": 6,
@@ -316,6 +311,11 @@
         "week_start": "2026-12-14",
         "count": 12,
         "reach": 709
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 21,
+        "reach": 24
       }
     ]
   },
@@ -363,11 +363,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 15,
-        "reach": 20
-      },
       {
         "week_start": "2026-10-05",
         "count": 14,
@@ -422,6 +417,11 @@
         "week_start": "2026-12-14",
         "count": 1,
         "reach": 1
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -435,21 +435,21 @@
     "photo_url": null,
     "categories": [],
     "is_ces": false,
-    "mentions_total": 109,
+    "mentions_total": 134,
     "mentions_in_digest": 0,
-    "reach_proxy": 137,
+    "reach_proxy": 162,
     "first_mention_date": "2026-09-14",
-    "last_mention_date": "2026-12-20",
+    "last_mention_date": "2026-12-22",
     "sentiment": {
       "positive": 0,
       "neutral": 0,
       "negative": 0,
-      "unknown": 109
+      "unknown": 134
     },
     "top_sources": [
       {
         "source": "Twitter",
-        "count": 12
+        "count": 18
       },
       {
         "source": "Youtube",
@@ -457,23 +457,18 @@
       },
       {
         "source": "Springer",
+        "count": 5
+      },
+      {
+        "source": "Yahoo! News",
+        "count": 5
+      },
+      {
+        "source": "Substack",
         "count": 4
-      },
-      {
-        "source": "Bluesky",
-        "count": 3
-      },
-      {
-        "source": "Medical Xpress",
-        "count": 3
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -528,6 +523,11 @@
         "week_start": "2026-12-14",
         "count": 18,
         "reach": 18
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 25,
+        "reach": 25
       }
     ]
   },
@@ -577,11 +577,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 2,
-        "reach": 3
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -636,6 +631,11 @@
         "week_start": "2026-12-14",
         "count": 2,
         "reach": 2
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -685,11 +685,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 2,
-        "reach": 4
-      },
       {
         "week_start": "2026-10-05",
         "count": 4,
@@ -744,6 +739,11 @@
         "week_start": "2026-12-14",
         "count": 3,
         "reach": 3
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -791,11 +791,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -850,6 +845,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -897,11 +897,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -956,6 +951,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -1005,11 +1005,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 4,
-        "reach": 4
-      },
       {
         "week_start": "2026-10-05",
         "count": 2,
@@ -1064,6 +1059,11 @@
         "week_start": "2026-12-14",
         "count": 4,
         "reach": 7
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -1111,11 +1111,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -1170,6 +1165,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -1219,11 +1219,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 1,
@@ -1278,6 +1273,11 @@
         "week_start": "2026-12-14",
         "count": 1,
         "reach": 1
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -1327,11 +1327,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 4,
-        "reach": 4
-      },
       {
         "week_start": "2026-10-05",
         "count": 1,
@@ -1386,6 +1381,11 @@
         "week_start": "2026-12-14",
         "count": 1,
         "reach": 1
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -1435,11 +1435,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 2,
-        "reach": 4
-      },
       {
         "week_start": "2026-10-05",
         "count": 1,
@@ -1494,6 +1489,11 @@
         "week_start": "2026-12-14",
         "count": 3,
         "reach": 3
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -1541,11 +1541,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -1600,6 +1595,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -1649,11 +1649,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 2,
@@ -1708,6 +1703,11 @@
         "week_start": "2026-12-14",
         "count": 2,
         "reach": 2
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -1755,11 +1755,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -1814,6 +1809,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -1861,11 +1861,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -1920,6 +1915,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -1967,11 +1967,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -2026,6 +2021,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -2075,11 +2075,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 2,
-        "reach": 2
-      },
       {
         "week_start": "2026-10-05",
         "count": 1,
@@ -2134,6 +2129,11 @@
         "week_start": "2026-12-14",
         "count": 1,
         "reach": 1
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -2183,11 +2183,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 5,
-        "reach": 5
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -2242,6 +2237,11 @@
         "week_start": "2026-12-14",
         "count": 4,
         "reach": 7
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -2289,11 +2289,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 1,
@@ -2348,6 +2343,11 @@
         "week_start": "2026-12-14",
         "count": 1,
         "reach": 5
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -2397,11 +2397,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 3,
-        "reach": 4
-      },
       {
         "week_start": "2026-10-05",
         "count": 1,
@@ -2456,6 +2451,11 @@
         "week_start": "2026-12-14",
         "count": 1,
         "reach": 1
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -2503,11 +2503,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -2562,6 +2557,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -2609,11 +2609,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -2668,6 +2663,11 @@
         "week_start": "2026-12-14",
         "count": 16,
         "reach": 17
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -2715,11 +2715,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -2774,6 +2769,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -2823,11 +2823,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 2,
@@ -2882,6 +2877,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -2931,11 +2931,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -2990,6 +2985,11 @@
         "week_start": "2026-12-14",
         "count": 4,
         "reach": 4
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -3037,11 +3037,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -3096,6 +3091,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -3145,11 +3145,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -3204,6 +3199,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -3253,11 +3253,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -3312,6 +3307,11 @@
         "week_start": "2026-12-14",
         "count": 1,
         "reach": 1
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -3361,11 +3361,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 1,
-        "reach": 1
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -3420,6 +3415,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -3469,11 +3469,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 1,
@@ -3528,6 +3523,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -3577,11 +3577,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 1,
@@ -3636,6 +3631,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -3675,11 +3675,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -3734,6 +3729,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -3781,11 +3781,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -3840,6 +3835,11 @@
         "week_start": "2026-12-14",
         "count": 14,
         "reach": 14
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -3889,11 +3889,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 2,
-        "reach": 3
-      },
       {
         "week_start": "2026-10-05",
         "count": 1,
@@ -3948,6 +3943,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -3995,11 +3995,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -4054,6 +4049,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -4101,11 +4101,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -4160,6 +4155,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -4209,11 +4209,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -4268,6 +4263,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -4317,11 +4317,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 1,
-        "reach": 1
-      },
       {
         "week_start": "2026-10-05",
         "count": 1,
@@ -4376,6 +4371,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -4423,11 +4423,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -4482,6 +4477,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -4529,11 +4529,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -4588,6 +4583,11 @@
         "week_start": "2026-12-14",
         "count": 3,
         "reach": 4
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -4637,11 +4637,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -4696,6 +4691,119 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
+      }
+    ]
+  },
+  {
+    "id": "steven-teles",
+    "name": "Steven Teles",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Professor of Political Science",
+    "profile_url": "https://snfagora.jhu.edu/directory/steven-teles/",
+    "photo_url": null,
+    "categories": [
+      "Core Faculty"
+    ],
+    "is_ces": true,
+    "mentions_total": 10,
+    "mentions_in_digest": 6,
+    "reach_proxy": 22,
+    "first_mention_date": "2026-07-16",
+    "last_mention_date": "2026-12-21",
+    "sentiment": {
+      "positive": 2,
+      "neutral": 1,
+      "negative": 0,
+      "unknown": 7
+    },
+    "top_sources": [
+      {
+        "source": "Twitter",
+        "count": 2
+      },
+      {
+        "source": "Cold Spring Shops",
+        "count": 1
+      },
+      {
+        "source": "EUROPE SAYS",
+        "count": 1
+      },
+      {
+        "source": "San Francisco Chronicle",
+        "count": 1
+      },
+      {
+        "source": "Substack (Glenn Loury)",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 3,
+        "reach": 11
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 1,
+        "reach": 1
       }
     ]
   },
@@ -4745,11 +4853,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 1,
@@ -4804,6 +4907,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -4851,11 +4959,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -4910,6 +5013,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -4957,11 +5065,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -5016,6 +5119,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -5065,11 +5173,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 1,
-        "reach": 1
-      },
       {
         "week_start": "2026-10-05",
         "count": 1,
@@ -5124,114 +5227,11 @@
         "week_start": "2026-12-14",
         "count": 1,
         "reach": 2
-      }
-    ]
-  },
-  {
-    "id": "steven-teles",
-    "name": "Steven Teles",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Professor of Political Science",
-    "profile_url": "https://snfagora.jhu.edu/directory/steven-teles/",
-    "photo_url": null,
-    "categories": [
-      "Core Faculty"
-    ],
-    "is_ces": true,
-    "mentions_total": 9,
-    "mentions_in_digest": 6,
-    "reach_proxy": 21,
-    "first_mention_date": "2026-07-16",
-    "last_mention_date": "2026-12-17",
-    "sentiment": {
-      "positive": 2,
-      "neutral": 1,
-      "negative": 0,
-      "unknown": 6
-    },
-    "top_sources": [
-      {
-        "source": "Cold Spring Shops",
-        "count": 1
       },
       {
-        "source": "EUROPE SAYS",
-        "count": 1
-      },
-      {
-        "source": "San Francisco Chronicle",
-        "count": 1
-      },
-      {
-        "source": "Substack (Glenn Loury)",
-        "count": 1
-      },
-      {
-        "source": "The Glenn Show (Substack)",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-05",
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-14",
-        "count": 3,
-        "reach": 11
       }
     ]
   },
@@ -5280,11 +5280,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -5336,6 +5331,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -5387,11 +5387,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 1,
-        "reach": 1
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -5446,6 +5441,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -5495,11 +5495,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -5554,6 +5549,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -5603,11 +5603,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 1,
@@ -5662,6 +5657,11 @@
         "week_start": "2026-12-14",
         "count": 1,
         "reach": 1
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -5711,11 +5711,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -5770,6 +5765,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -5819,11 +5819,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -5878,6 +5873,11 @@
         "week_start": "2026-12-14",
         "count": 1,
         "reach": 1
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -5925,11 +5925,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -5984,6 +5979,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -6031,11 +6031,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -6090,6 +6085,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -6139,11 +6139,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -6198,6 +6193,11 @@
         "week_start": "2026-12-14",
         "count": 2,
         "reach": 2
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -6246,11 +6246,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -6302,6 +6297,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -6346,11 +6346,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -6402,6 +6397,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -6447,11 +6447,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -6506,6 +6501,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -6553,11 +6553,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -6612,6 +6607,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -6661,11 +6661,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -6718,6 +6713,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -6770,11 +6770,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 1,
         "reach": 1
@@ -6828,6 +6823,11 @@
         "week_start": "2026-12-14",
         "count": 1,
         "reach": 1
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -6878,11 +6878,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 1,
-        "reach": 1
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -6936,6 +6931,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -6983,11 +6983,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -7042,6 +7037,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -7089,11 +7089,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -7148,6 +7143,115 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
+      }
+    ]
+  },
+  {
+    "id": "john-sarbanes",
+    "name": "John Sarbanes",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Distinguished Practitioner in Residence",
+    "profile_url": "https://snfagora.jhu.edu/directory/john-sarbanes/",
+    "photo_url": null,
+    "categories": [
+      "Continuing Faculty + Fellows"
+    ],
+    "is_ces": false,
+    "mentions_total": 4,
+    "mentions_in_digest": 3,
+    "reach_proxy": 7,
+    "first_mention_date": "2026-10-28",
+    "last_mention_date": "2026-12-21",
+    "sentiment": {
+      "positive": 1,
+      "neutral": 2,
+      "negative": 0,
+      "unknown": 1
+    },
+    "top_sources": [
+      {
+        "source": "Baltimore Fishbowl",
+        "count": 1
+      },
+      {
+        "source": "Bytes Europe",
+        "count": 1
+      },
+      {
+        "source": "Conservative Daily News",
+        "count": 1
+      },
+      {
+        "source": "Youtube",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-10-05",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 1,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 1,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 1,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 1,
+        "reach": 1
       }
     ]
   },
@@ -7191,11 +7295,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 1,
-        "reach": 1
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -7250,6 +7349,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -7293,11 +7397,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -7352,6 +7451,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -7395,11 +7499,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -7454,6 +7553,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -7493,11 +7597,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -7552,6 +7651,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -7591,11 +7695,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -7648,6 +7747,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -7696,11 +7800,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 2,
         "reach": 2
@@ -7754,6 +7853,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -7797,11 +7901,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 3,
-        "reach": 8
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -7856,6 +7955,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -7895,11 +7999,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -7954,104 +8053,9 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "john-sarbanes",
-    "name": "John Sarbanes",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Distinguished Practitioner in Residence",
-    "profile_url": "https://snfagora.jhu.edu/directory/john-sarbanes/",
-    "photo_url": null,
-    "categories": [
-      "Continuing Faculty + Fellows"
-    ],
-    "is_ces": false,
-    "mentions_total": 3,
-    "mentions_in_digest": 3,
-    "reach_proxy": 6,
-    "first_mention_date": "2026-10-28",
-    "last_mention_date": "2026-11-20",
-    "sentiment": {
-      "positive": 1,
-      "neutral": 2,
-      "negative": 0,
-      "unknown": 0
-    },
-    "top_sources": [
-      {
-        "source": "Baltimore Fishbowl",
-        "count": 1
       },
       {
-        "source": "Bytes Europe",
-        "count": 1
-      },
-      {
-        "source": "Youtube",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-05",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 1,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 1,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 1,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-14",
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -8089,11 +8093,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -8148,6 +8147,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -8187,11 +8191,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -8246,6 +8245,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -8281,11 +8285,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -8340,6 +8339,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -8379,11 +8383,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -8438,6 +8437,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -8477,11 +8481,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -8536,6 +8535,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -8571,11 +8575,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -8630,6 +8629,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -8669,11 +8673,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -8728,6 +8727,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -8767,11 +8771,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -8824,6 +8823,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -8868,11 +8872,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -8926,6 +8925,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -8965,11 +8969,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -9024,6 +9023,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -9059,11 +9063,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -9118,6 +9117,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -9149,11 +9153,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -9206,6 +9205,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -9246,11 +9250,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -9302,6 +9301,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -9342,11 +9346,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -9400,6 +9399,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -9435,11 +9439,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -9492,6 +9491,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -9532,11 +9536,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -9588,6 +9587,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -9622,11 +9626,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -9678,6 +9677,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -9715,11 +9719,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -9774,6 +9773,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -9809,11 +9813,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -9868,6 +9867,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -9903,11 +9907,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -9962,6 +9961,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -9997,11 +10001,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -10054,6 +10053,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -10092,11 +10096,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -10148,6 +10147,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -10182,11 +10186,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -10238,6 +10237,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -10272,11 +10276,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -10328,6 +10327,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -10362,11 +10366,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -10420,6 +10419,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -10451,11 +10455,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -10508,6 +10507,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -10546,11 +10550,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -10602,6 +10601,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -10640,11 +10644,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -10696,6 +10695,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -10734,11 +10738,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -10790,6 +10789,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -10828,11 +10832,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -10884,6 +10883,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -10922,11 +10926,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -10980,6 +10979,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -11015,11 +11019,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -11074,6 +11073,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -11105,11 +11109,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -11162,6 +11161,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -11200,11 +11204,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -11258,6 +11257,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -11293,11 +11297,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -11352,6 +11351,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -11387,11 +11391,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -11446,6 +11445,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -11477,11 +11481,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -11534,6 +11533,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -11574,11 +11578,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -11632,6 +11631,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -11667,11 +11671,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -11726,6 +11725,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -11761,11 +11765,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -11820,6 +11819,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -11851,11 +11855,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -11908,6 +11907,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -11942,11 +11946,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -11998,6 +11997,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -12034,11 +12038,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -12090,6 +12089,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -12124,11 +12128,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 1,
-        "reach": 1
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -12180,6 +12179,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -12214,11 +12218,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -12270,6 +12269,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -12304,11 +12308,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -12360,6 +12359,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -12394,11 +12398,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -12450,6 +12449,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -12486,11 +12490,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 1,
         "reach": 1
@@ -12542,6 +12541,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -12578,11 +12582,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -12634,6 +12633,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -12670,11 +12674,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -12726,6 +12725,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -12762,11 +12766,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -12818,6 +12817,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -12854,11 +12858,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -12910,6 +12909,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -12946,11 +12950,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -13002,6 +13001,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -13036,11 +13040,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -13092,6 +13091,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -13126,11 +13130,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -13182,6 +13181,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -13216,11 +13220,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -13274,6 +13273,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -13305,11 +13309,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -13362,6 +13361,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -13398,11 +13402,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -13454,6 +13453,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -13488,11 +13492,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -13544,6 +13543,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -13578,11 +13582,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -13634,6 +13633,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -13670,11 +13674,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -13726,6 +13725,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -13762,11 +13766,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -13818,6 +13817,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -13852,11 +13856,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -13908,6 +13907,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -13942,11 +13946,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -13998,6 +13997,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -14034,11 +14038,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -14090,6 +14089,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -14124,11 +14128,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -14180,6 +14179,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -14216,11 +14220,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -14272,6 +14271,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -14308,11 +14312,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -14364,6 +14363,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -14400,11 +14404,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -14456,6 +14455,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -14490,11 +14494,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -14548,6 +14547,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -14579,11 +14583,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -14636,6 +14635,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -14672,11 +14676,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -14728,6 +14727,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -14764,11 +14768,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -14822,6 +14821,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -14853,11 +14857,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -14912,6 +14911,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -14943,11 +14947,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -15002,6 +15001,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -15033,11 +15037,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -15090,6 +15089,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -15126,11 +15130,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -15182,6 +15181,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -15216,11 +15220,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -15272,6 +15271,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -15306,11 +15310,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -15364,6 +15363,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -15395,11 +15399,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -15454,6 +15453,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -15485,11 +15489,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -15542,6 +15541,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -15576,11 +15580,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -15632,6 +15631,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -15666,11 +15670,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -15722,6 +15721,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -15756,11 +15760,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -15812,6 +15811,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -15846,11 +15850,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -15902,6 +15901,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -15936,11 +15940,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -15992,6 +15991,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -16026,11 +16030,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -16082,6 +16081,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -16116,11 +16120,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -16172,6 +16171,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -16206,11 +16210,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -16262,6 +16261,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -16296,11 +16300,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -16352,6 +16351,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -16386,11 +16390,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -16442,6 +16441,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -16476,11 +16480,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -16532,6 +16531,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -16566,11 +16570,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -16622,6 +16621,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -16656,11 +16660,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -16712,6 +16711,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -16746,11 +16750,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -16802,6 +16801,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -16836,11 +16840,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -16892,6 +16891,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -16926,11 +16930,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -16982,6 +16981,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -17016,11 +17020,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -17072,6 +17071,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -17106,11 +17110,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -17162,6 +17161,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -17196,11 +17200,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -17252,6 +17251,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -17286,11 +17290,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -17342,6 +17341,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -17376,11 +17380,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -17432,6 +17431,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -17466,11 +17470,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -17522,6 +17521,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -17556,11 +17560,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -17612,6 +17611,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -17646,11 +17650,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -17702,6 +17701,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -17736,11 +17740,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -17792,6 +17791,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -17826,11 +17830,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -17882,6 +17881,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -17916,11 +17920,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -17974,6 +17973,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -18005,11 +18009,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -18064,6 +18063,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -18095,11 +18099,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -18152,6 +18151,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -18186,11 +18190,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -18242,6 +18241,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -18276,11 +18280,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -18332,6 +18331,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -18366,11 +18370,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -18422,6 +18421,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -18456,11 +18460,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -18512,6 +18511,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -18546,11 +18550,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -18604,6 +18603,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -18635,11 +18639,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -18694,6 +18693,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -18725,11 +18729,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -18784,6 +18783,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -18815,11 +18819,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -18874,6 +18873,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -18905,11 +18909,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -18964,6 +18963,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -18995,11 +18999,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -19052,6 +19051,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -19086,11 +19090,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -19142,6 +19141,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -19176,11 +19180,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -19232,6 +19231,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -19266,11 +19270,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -19322,6 +19321,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -19356,11 +19360,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -19414,6 +19413,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -19445,11 +19449,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -19504,6 +19503,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -19535,11 +19539,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -19594,6 +19593,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -19625,11 +19629,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -19682,6 +19681,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -19716,11 +19720,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -19772,6 +19771,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -19806,11 +19810,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -19864,6 +19863,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -19895,11 +19899,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -19952,6 +19951,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -19986,11 +19990,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -20042,6 +20041,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -20076,11 +20080,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -20134,6 +20133,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -20165,11 +20169,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -20224,6 +20223,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -20255,11 +20259,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -20312,6 +20311,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -20346,11 +20350,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -20402,6 +20401,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -20436,11 +20440,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -20492,6 +20491,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -20526,11 +20530,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -20582,6 +20581,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -20616,11 +20620,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -20674,6 +20673,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -20705,11 +20709,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -20764,6 +20763,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -20795,11 +20799,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -20852,6 +20851,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -20886,11 +20890,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -20942,6 +20941,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -20976,11 +20980,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -21032,6 +21031,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -21066,11 +21070,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -21122,6 +21121,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -21156,11 +21160,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -21212,6 +21211,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -21246,11 +21250,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -21302,6 +21301,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -21336,11 +21340,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -21392,6 +21391,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -21426,11 +21430,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -21482,6 +21481,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -21516,11 +21520,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -21572,6 +21571,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -21606,11 +21610,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -21662,6 +21661,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -21696,11 +21700,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -21752,6 +21751,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -21786,11 +21790,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -21842,6 +21841,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -21876,11 +21880,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -21934,6 +21933,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -21965,11 +21969,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -22024,6 +22023,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -22055,11 +22059,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -22112,6 +22111,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -22146,11 +22150,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -22202,6 +22201,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -22236,11 +22240,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -22294,6 +22293,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -22325,11 +22329,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -22384,6 +22383,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -22415,11 +22419,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -22472,6 +22471,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -22508,11 +22512,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -22564,6 +22563,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -22598,11 +22602,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -22654,6 +22653,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -22688,11 +22692,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -22746,6 +22745,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -22777,11 +22781,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -22836,6 +22835,11 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -22867,11 +22871,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -22926,6 +22925,11 @@
         "week_start": "2026-12-14",
         "count": 1,
         "reach": 1
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
       }
     ]
   },
@@ -22957,11 +22961,6 @@
       }
     ],
     "weekly": [
-      {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
       {
         "week_start": "2026-10-05",
         "count": 0,
@@ -23014,6 +23013,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -23048,11 +23052,6 @@
     ],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -23104,6 +23103,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -23135,11 +23139,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -23191,6 +23190,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -23222,11 +23226,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -23278,6 +23277,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -23309,11 +23313,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -23365,6 +23364,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -23396,11 +23400,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -23452,6 +23451,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -23483,11 +23487,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -23539,6 +23538,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -23570,11 +23574,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -23626,6 +23625,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -23657,11 +23661,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -23713,6 +23712,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -23744,11 +23748,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -23800,6 +23799,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -23831,11 +23835,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -23887,6 +23886,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -23918,11 +23922,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -23974,6 +23973,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -24005,11 +24009,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -24061,6 +24060,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -24092,11 +24096,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -24148,6 +24147,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -24179,11 +24183,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -24235,6 +24234,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -24266,11 +24270,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -24322,6 +24321,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -24353,11 +24357,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -24409,6 +24408,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -24440,11 +24444,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -24496,6 +24495,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -24527,11 +24531,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -24583,6 +24582,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -24614,11 +24618,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -24670,6 +24669,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -24701,11 +24705,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -24757,6 +24756,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -24788,11 +24792,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -24844,6 +24843,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -24875,11 +24879,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -24931,6 +24930,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -24962,11 +24966,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -25018,6 +25017,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -25049,11 +25053,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -25105,6 +25104,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -25136,11 +25140,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -25192,6 +25191,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -25223,11 +25227,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -25279,6 +25278,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -25310,11 +25314,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -25366,6 +25365,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -25397,11 +25401,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -25453,6 +25452,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -25484,11 +25488,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -25540,6 +25539,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -25571,11 +25575,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -25627,6 +25626,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -25658,11 +25662,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -25714,6 +25713,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -25745,11 +25749,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -25801,6 +25800,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -25832,11 +25836,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -25888,6 +25887,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -25919,11 +25923,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -25975,6 +25974,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -26006,11 +26010,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -26062,6 +26061,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -26093,11 +26097,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -26149,6 +26148,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -26180,11 +26184,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -26236,6 +26235,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -26267,11 +26271,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -26323,6 +26322,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -26354,11 +26358,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -26410,6 +26409,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -26441,11 +26445,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -26497,6 +26496,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }
@@ -26528,11 +26532,6 @@
     "top_sources": [],
     "weekly": [
       {
-        "week_start": "2026-09-28",
-        "count": 0,
-        "reach": 0
-      },
-      {
         "week_start": "2026-10-05",
         "count": 0,
         "reach": 0
@@ -26584,6 +26583,11 @@
       },
       {
         "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
       }

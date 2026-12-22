@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-21T07:04:51-05:00",
+  "generated_at": "2026-12-22T07:04:57-05:00",
   "window": {
     "start": "2026-07-02",
-    "end": "2026-12-20"
+    "end": "2026-12-22"
   },
   "scopes": {
     "all": {
       "totals": {
-        "mentions": 2883,
+        "mentions": 2931,
         "in_digest": 590,
-        "reach_proxy": 15555,
+        "reach_proxy": 15606,
         "people_covered": 241,
         "people_tracked": 100,
-        "sources": 1085,
+        "sources": 1096,
         "negative": 18
       },
       "deltas": {
@@ -1241,6 +1241,20 @@
           "reach": 12,
           "in_digest": 0,
           "observed": true
+        },
+        {
+          "date": "2026-12-21",
+          "count": 39,
+          "reach": 42,
+          "in_digest": 0,
+          "observed": true
+        },
+        {
+          "date": "2026-12-22",
+          "count": 9,
+          "reach": 9,
+          "in_digest": 0,
+          "observed": true
         }
       ],
       "weekly": [
@@ -1568,13 +1582,26 @@
             "negative": 0,
             "unknown": 84
           }
+        },
+        {
+          "week_start": "2026-12-21",
+          "count": 48,
+          "reach": 51,
+          "in_digest": 0,
+          "people": 4,
+          "sentiment": {
+            "positive": 0,
+            "neutral": 0,
+            "negative": 0,
+            "unknown": 48
+          }
         }
       ],
       "sentiment": {
         "positive": 165,
         "neutral": 279,
         "negative": 18,
-        "unknown": 2421
+        "unknown": 2469
       },
       "top_people": [
         {
@@ -1594,8 +1621,8 @@
         {
           "person_id": "anne-applebaum",
           "name": "Anne Applebaum",
-          "count": 163,
-          "reach": 2014,
+          "count": 184,
+          "reach": 2038,
           "is_ces": false
         },
         {
@@ -1608,8 +1635,8 @@
         {
           "person_id": "unknown",
           "name": "unknown",
-          "count": 109,
-          "reach": 137,
+          "count": 134,
+          "reach": 162,
           "is_ces": false
         },
         {
@@ -1651,8 +1678,8 @@
       "top_sources": [
         {
           "source": "Twitter",
-          "count": 425,
-          "reach": 6348,
+          "count": 448,
+          "reach": 6371,
           "is_other": false
         },
         {
@@ -1663,20 +1690,20 @@
         },
         {
           "source": "LinkedIn",
-          "count": 86,
-          "reach": 91,
+          "count": 88,
+          "reach": 93,
           "is_other": false
         },
         {
           "source": "Springer",
-          "count": 85,
-          "reach": 85,
+          "count": 86,
+          "reach": 86,
           "is_other": false
         },
         {
           "source": "Substack",
-          "count": 68,
-          "reach": 85,
+          "count": 70,
+          "reach": 87,
           "is_other": false
         },
         {
@@ -1699,19 +1726,19 @@
         },
         {
           "source": "Other",
-          "count": 1783,
-          "reach": 8463,
+          "count": 1803,
+          "reach": 8486,
           "is_other": true
         }
       ],
       "source_types": [
         {
           "source_type": "online news",
-          "count": 1673
+          "count": 1696
         },
         {
           "source_type": "social network",
-          "count": 547
+          "count": 549
         },
         {
           "source_type": "blog",
@@ -1719,7 +1746,7 @@
         },
         {
           "source_type": "unresolved",
-          "count": 557
+          "count": 580
         }
       ],
       "negative_stories": [
@@ -1770,8 +1797,8 @@
           "positive": 18,
           "neutral": 21,
           "negative": 9,
-          "unknown": 115,
-          "total": 163
+          "unknown": 136,
+          "total": 184
         },
         {
           "row_label": "SNF Agora Institute",
@@ -1790,8 +1817,8 @@
           "positive": 0,
           "neutral": 0,
           "negative": 0,
-          "unknown": 109,
-          "total": 109
+          "unknown": 134,
+          "total": 134
         },
         {
           "row_label": "Hahrie Han",
@@ -2184,6 +2211,16 @@
           "total": 10
         },
         {
+          "row_label": "Steven Teles",
+          "person_id": "steven-teles",
+          "is_ces": true,
+          "positive": 2,
+          "neutral": 1,
+          "negative": 0,
+          "unknown": 7,
+          "total": 10
+        },
+        {
           "row_label": "Angus Burgin",
           "person_id": "angus-burgin",
           "is_ces": true,
@@ -2221,16 +2258,6 @@
           "neutral": 3,
           "negative": 0,
           "unknown": 5,
-          "total": 9
-        },
-        {
-          "row_label": "Steven Teles",
-          "person_id": "steven-teles",
-          "is_ces": true,
-          "positive": 2,
-          "neutral": 1,
-          "negative": 0,
-          "unknown": 6,
           "total": 9
         },
         {
@@ -2414,6 +2441,16 @@
           "total": 5
         },
         {
+          "row_label": "John Sarbanes",
+          "person_id": "john-sarbanes",
+          "is_ces": false,
+          "positive": 1,
+          "neutral": 2,
+          "negative": 0,
+          "unknown": 1,
+          "total": 4
+        },
+        {
           "row_label": "Johnnie Moore",
           "person_id": "johnnie-moore",
           "is_ces": false,
@@ -2491,16 +2528,6 @@
           "neutral": 0,
           "negative": 0,
           "unknown": 3,
-          "total": 3
-        },
-        {
-          "row_label": "John Sarbanes",
-          "person_id": "john-sarbanes",
-          "is_ces": false,
-          "positive": 1,
-          "neutral": 2,
-          "negative": 0,
-          "unknown": 0,
           "total": 3
         },
         {
@@ -4160,16 +4187,16 @@
           "positive": 57,
           "neutral": 170,
           "negative": 6,
-          "unknown": 1440,
-          "total": 1673
+          "unknown": 1463,
+          "total": 1696
         },
         {
           "row_label": "social network",
           "positive": 74,
           "neutral": 86,
           "negative": 1,
-          "unknown": 386,
-          "total": 547
+          "unknown": 388,
+          "total": 549
         },
         {
           "row_label": "blog",
@@ -4184,8 +4211,8 @@
           "positive": 25,
           "neutral": 12,
           "negative": 10,
-          "unknown": 510,
-          "total": 557
+          "unknown": 533,
+          "total": 580
         }
       ],
       "sentiment_examples": {
@@ -6115,9 +6142,9 @@
     },
     "ces": {
       "totals": {
-        "mentions": 204,
+        "mentions": 205,
         "in_digest": 134,
-        "reach_proxy": 390,
+        "reach_proxy": 391,
         "people_covered": 11,
         "people_tracked": 17,
         "sources": 122,
@@ -7349,6 +7376,20 @@
           "reach": 0,
           "in_digest": 0,
           "observed": true
+        },
+        {
+          "date": "2026-12-21",
+          "count": 1,
+          "reach": 1,
+          "in_digest": 0,
+          "observed": true
+        },
+        {
+          "date": "2026-12-22",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": true
         }
       ],
       "weekly": [
@@ -7676,13 +7717,26 @@
             "negative": 0,
             "unknown": 7
           }
+        },
+        {
+          "week_start": "2026-12-21",
+          "count": 1,
+          "reach": 1,
+          "in_digest": 0,
+          "people": 1,
+          "sentiment": {
+            "positive": 0,
+            "neutral": 0,
+            "negative": 0,
+            "unknown": 1
+          }
         }
       ],
       "sentiment": {
         "positive": 24,
         "neutral": 55,
         "negative": 1,
-        "unknown": 124
+        "unknown": 125
       },
       "top_people": [
         {
@@ -7707,17 +7761,17 @@
           "is_ces": true
         },
         {
+          "person_id": "steven-teles",
+          "name": "Steven Teles",
+          "count": 10,
+          "reach": 22,
+          "is_ces": true
+        },
+        {
           "person_id": "angus-burgin",
           "name": "Angus Burgin",
           "count": 9,
           "reach": 58,
-          "is_ces": true
-        },
-        {
-          "person_id": "steven-teles",
-          "name": "Steven Teles",
-          "count": 9,
-          "reach": 21,
           "is_ces": true
         },
         {
@@ -7759,8 +7813,8 @@
       "top_sources": [
         {
           "source": "Twitter",
-          "count": 24,
-          "reach": 33,
+          "count": 25,
+          "reach": 34,
           "is_other": false
         },
         {
@@ -7827,7 +7881,7 @@
         },
         {
           "source_type": "unresolved",
-          "count": 43
+          "count": 44
         }
       ],
       "negative_stories": [
@@ -7865,6 +7919,16 @@
           "total": 31
         },
         {
+          "row_label": "Steven Teles",
+          "person_id": "steven-teles",
+          "is_ces": true,
+          "positive": 2,
+          "neutral": 1,
+          "negative": 0,
+          "unknown": 7,
+          "total": 10
+        },
+        {
           "row_label": "Angus Burgin",
           "person_id": "angus-burgin",
           "is_ces": true,
@@ -7872,16 +7936,6 @@
           "neutral": 4,
           "negative": 0,
           "unknown": 4,
-          "total": 9
-        },
-        {
-          "row_label": "Steven Teles",
-          "person_id": "steven-teles",
-          "is_ces": true,
-          "positive": 2,
-          "neutral": 1,
-          "negative": 0,
-          "unknown": 6,
           "total": 9
         },
         {
@@ -7975,8 +8029,8 @@
           "positive": 4,
           "neutral": 1,
           "negative": 0,
-          "unknown": 38,
-          "total": 43
+          "unknown": 39,
+          "total": 44
         }
       ],
       "sentiment_examples": {
