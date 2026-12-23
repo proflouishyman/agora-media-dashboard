@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-22T07:04:57-05:00",
-  "count": 110,
+  "generated_at": "2026-12-23T07:05:38-05:00",
+  "count": 111,
   "picks": [
+    {
+      "id": 129,
+      "mention_id": 2964,
+      "digest_date": "2026-12-22",
+      "person": "Henry Farrell",
+      "person_id": "henry-farrell",
+      "person_ids": [
+        "henry-farrell"
+      ],
+      "is_ces": true,
+      "punchy_title": "AI Lands in Washington, and Congress Scrambles to Keep Up",
+      "headline": "AI Lands in Washington, and Congress Scrambles to Keep Up",
+      "pull_quote": "Her interlocutor, the Johns Hopkins professor Henry Farrell, brought up the same difficulty Masad ...",
+      "rationale": "Her interlocutor, the Johns Hopkins professor Henry Farrell, brought up the same difficulty Masad ...",
+      "url": "https://sfstandard.com/2026/12/22/ai-regulation-congress-political-theater/",
+      "story_url": "https://sfstandard.com/2026/12/22/ai-regulation-congress-political-theater/",
+      "created_at": "2026-12-23 12:05:34",
+      "posts": [
+        {
+          "platform": "x",
+          "label": "X/Twitter",
+          "text": "Henry Farrell of Johns Hopkins weighs in on whether Congress is ready to regulate AI, in The San Francisco Standard: https://sfstandard.com/2026/12/22/ai-regulation-congress-political-theater/",
+          "chars": 192,
+          "char_limit": 280,
+          "compose_url": "https://twitter.com/intent/tweet?text=Henry%20Farrell%20of%20Johns%20Hopkins%20weighs%20in%20on%20whether%20Congress%20is%20ready%20to%20regulate%20AI%2C%20in%20The%20San%20Francisco%20Standard%3A%20https%3A//sfstandard.com/2026/12/22/ai-regulation-congress-political-theater/"
+        },
+        {
+          "platform": "bluesky",
+          "label": "Bluesky",
+          "text": "Henry Farrell of Johns Hopkins weighs in on whether Congress is ready to regulate AI, in The San Francisco Standard: https://sfstandard.com/2026/12/22/ai-regulation-congress-political-theater/",
+          "chars": 192,
+          "char_limit": 300,
+          "compose_url": "https://bsky.app/intent/compose?text=Henry%20Farrell%20of%20Johns%20Hopkins%20weighs%20in%20on%20whether%20Congress%20is%20ready%20to%20regulate%20AI%2C%20in%20The%20San%20Francisco%20Standard%3A%20https%3A//sfstandard.com/2026/12/22/ai-regulation-congress-political-theater/"
+        }
+      ]
+    },
     {
       "id": 128,
       "mention_id": 2816,

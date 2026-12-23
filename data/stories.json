@@ -1,7 +1,785 @@
 {
-  "generated_at": "2026-12-22T07:04:57-05:00",
-  "count": 2931,
+  "generated_at": "2026-12-23T07:05:38-05:00",
+  "count": 2963,
   "stories": [
+    {
+      "id": 2947,
+      "date": "2026-12-23",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Real-world wisdom for when the textbook ends. Why do some of the most successful people in the world--from Bill Gates to Steve Jobs, Oprah Winfrey to Ralph Lauren--never finish college, while others with every academic advantage still struggle to find their way? For William R. Brody, a renowned physician-scientist and the former president of Johns Hopkins University, the answer lies in a truth higher education all too often overlooks: life, unlike textbooks, has no answer key. Most of the truly important questions we face rarely have a ready rubric and a simple solution. In Uncommon Sense, Brody distills lessons from decades in medicine, engineering, entrepreneurship, and academic leadership into a thoughtful, surprising, and often humorous exploration of how to think--and live--beyond t",
+      "has_text": true,
+      "url": "https://ie.pinterest.com/pin/713750240994710822/",
+      "source": "Pinterest",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Real-world wisdom for when the textbook ends. Why do some of the most successful people in the world--from Bill Gates to Steve Jobs, Oprah Winfrey to Ralph Lauren--never finish college, while others with every academic advantage still struggle to find the… https://ie.pinterest.com/pin/713750240994710822/",
+          "chars": 280
+        },
+        "bluesky": {
+          "text": "Real-world wisdom for when the textbook ends. Why do some of the most successful people in the world--from Bill Gates to Steve Jobs, Oprah Winfrey to Ralph Lauren--never finish college, while others with every academic advantage still struggle to fi… https://ie.pinterest.com/pin/713750240994710822/",
+          "chars": 299
+        }
+      }
+    },
+    {
+      "id": 2946,
+      "date": "2026-12-23",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "How to recycle holiday wrapping paper, boxes in Burlington County",
+      "has_text": true,
+      "url": "https://www.yahoo.com/news/articles/recycle-holiday-wrapping-paper-boxes-095418001.html",
+      "source": "Yahoo! News",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "How to recycle holiday wrapping paper, boxes in Burlington County https://www.yahoo.com/news/articles/recycle-holiday-wrapping-paper-boxes-095418001.html",
+          "chars": 89
+        },
+        "bluesky": {
+          "text": "How to recycle holiday wrapping paper, boxes in Burlington County https://www.yahoo.com/news/articles/recycle-holiday-wrapping-paper-boxes-095418001.html",
+          "chars": 153
+        }
+      }
+    },
+    {
+      "id": 2945,
+      "date": "2026-12-23",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "New Jersey overdose deaths fall for third straight year in 2025",
+      "has_text": true,
+      "url": "https://www.yahoo.com/news/us/articles/jersey-overdose-deaths-fall-third-095534149.html",
+      "source": "Yahoo! News",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "New Jersey overdose deaths fall for third straight year in 2025 https://www.yahoo.com/news/us/articles/jersey-overdose-deaths-fall-third-095534149.html",
+          "chars": 87
+        },
+        "bluesky": {
+          "text": "New Jersey overdose deaths fall for third straight year in 2025 https://www.yahoo.com/news/us/articles/jersey-overdose-deaths-fall-third-095534149.html",
+          "chars": 151
+        }
+      }
+    },
+    {
+      "id": 2944,
+      "date": "2026-12-23",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Pennsauken apartment complex nears groundbreaking",
+      "has_text": true,
+      "url": "https://www.yahoo.com/news/articles/pennsauken-apartment-complex-nears-groundbreaking-100718583.html",
+      "source": "Yahoo! News",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Pennsauken apartment complex nears groundbreaking https://www.yahoo.com/news/articles/pennsauken-apartment-complex-nears-groundbreaking-100718583.html",
+          "chars": 73
+        },
+        "bluesky": {
+          "text": "Pennsauken apartment complex nears groundbreaking https://www.yahoo.com/news/articles/pennsauken-apartment-complex-nears-groundbreaking-100718583.html",
+          "chars": 150
+        }
+      }
+    },
+    {
+      "id": 2943,
+      "date": "2026-12-23",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Pathmark brand is returning to South Jersey and Philadelphia region",
+      "has_text": true,
+      "url": "https://www.yahoo.com/news/articles/pathmark-brand-returning-south-jersey-100734894.html",
+      "source": "Yahoo! News",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Pathmark brand is returning to South Jersey and Philadelphia region https://www.yahoo.com/news/articles/pathmark-brand-returning-south-jersey-100734894.html",
+          "chars": 91
+        },
+        "bluesky": {
+          "text": "Pathmark brand is returning to South Jersey and Philadelphia region https://www.yahoo.com/news/articles/pathmark-brand-returning-south-jersey-100734894.html",
+          "chars": 156
+        }
+      }
+    },
+    {
+      "id": 2942,
+      "date": "2026-12-23",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2948,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Em seu último aniversário, Clint Eastwood foi alvo de Fake News com foto manipulada com IA",
+      "has_text": true,
+      "url": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/22/e-fake-foto-de-ultimo-aniversario-de-clint-eastwood-com-atores-renomados.ghtml",
+      "source": "G1",
+      "source_type": "online news",
+      "similar_mention_count": 5,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Em seu último aniversário, Clint Eastwood foi alvo de Fake News com foto manipulada com IA https://g1.globo.com/fato-ou-fake/noticia/2026/12/22/e-fake-foto-de-ultimo-aniversario-de-clint-eastwood-com-atores-renomados.ghtml",
+          "chars": 114
+        },
+        "bluesky": {
+          "text": "Em seu último aniversário, Clint Eastwood foi alvo de Fake News com foto manipulada com IA https://g1.globo.com/fato-ou-fake/noticia/2026/12/22/e-fake-foto-de-ultimo-aniversario-de-clint-eastwood-com-atores-renomados.ghtml",
+          "chars": 222
+        }
+      }
+    },
+    {
+      "id": 2964,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "henry-farrell",
+      "person": "Henry Farrell",
+      "is_ces": true,
+      "title": "AI has finally arrived in Washington. Cue the political theater",
+      "has_text": true,
+      "url": "https://sfstandard.com/2026/12/22/ai-regulation-congress-political-theater/",
+      "source": "The San Francisco Standard",
+      "source_type": "online news",
+      "similar_mention_count": 2,
+      "entity_sentiment": "unknown",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "AI has finally arrived in Washington. Cue the political theater https://sfstandard.com/2026/12/22/ai-regulation-congress-political-theater/",
+          "chars": 87
+        },
+        "bluesky": {
+          "text": "AI has finally arrived in Washington. Cue the political theater https://sfstandard.com/2026/12/22/ai-regulation-congress-political-theater/",
+          "chars": 139
+        }
+      }
+    },
+    {
+      "id": 2959,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "henry-farrell",
+      "person": "Henry Farrell",
+      "is_ces": true,
+      "title": "A ordem mundial está a perder as suas regras: três conflitos podem mudar o equilíbrio de forças em 2027",
+      "has_text": true,
+      "url": "https://executivedigest.sapo.pt/a-ordem-mundial-esta-a-perder-as-suas-regras-tres-conflitos-podem-mudar-o-equilibrio-de-forcas-em-2027/",
+      "source": "Executive Digest",
+      "source_type": "online news",
+      "similar_mention_count": 2,
+      "entity_sentiment": "unknown",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "A ordem mundial está a perder as suas regras: três conflitos podem mudar o equilíbrio de forças em 2027 https://executivedigest.sapo.pt/a-ordem-mundial-esta-a-perder-as-suas-regras-tres-conflitos-podem-mudar-o-equilibrio-de-forcas-em-2027/",
+          "chars": 127
+        },
+        "bluesky": {
+          "text": "A ordem mundial está a perder as suas regras: três conflitos podem mudar o equilíbrio de forças em 2027 https://executivedigest.sapo.pt/a-ordem-mundial-esta-a-perder-as-suas-regras-tres-conflitos-podem-mudar-o-equilibrio-de-forcas-em-2027/",
+          "chars": 239
+        }
+      }
+    },
+    {
+      "id": 2973,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "56 American leaders awarded Marshall Scholarships to study in UK",
+      "has_text": true,
+      "url": "https://www.wired-gov.net/wg/news.nsf/articles/56+American+leaders+awarded+Marshall+Scholarships+to+study+in+UK+22122026102500?open",
+      "source": "Wired-Gov",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "56 American leaders awarded Marshall Scholarships to study in UK https://www.wired-gov.net/wg/news.nsf/articles/56+American+leaders+awarded+Marshall+Scholarships+to+study+in+UK+22122026102500?open",
+          "chars": 88
+        },
+        "bluesky": {
+          "text": "56 American leaders awarded Marshall Scholarships to study in UK https://www.wired-gov.net/wg/news.nsf/articles/56+American+leaders+awarded+Marshall+Scholarships+to+study+in+UK+22122026102500?open",
+          "chars": 196
+        }
+      }
+    },
+    {
+      "id": 2972,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2971,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "The Dutch Leaks 3: ‘Institutional Capture’",
+      "has_text": true,
+      "url": "https://genspect.substack.com/p/the-dutch-leaks-3-institutional-capture",
+      "source": "Substack",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "The Dutch Leaks 3: ‘Institutional Capture’ https://genspect.substack.com/p/the-dutch-leaks-3-institutional-capture",
+          "chars": 66
+        },
+        "bluesky": {
+          "text": "The Dutch Leaks 3: ‘Institutional Capture’ https://genspect.substack.com/p/the-dutch-leaks-3-institutional-capture",
+          "chars": 114
+        }
+      }
+    },
+    {
+      "id": 2970,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2969,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Ambulance fatally strikes teen on Route 130 in Pennsauken",
+      "has_text": true,
+      "url": "https://www.yahoo.com/news/articles/ambulance-fatally-strikes-teen-route-133308520.html",
+      "source": "Yahoo! News",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Ambulance fatally strikes teen on Route 130 in Pennsauken https://www.yahoo.com/news/articles/ambulance-fatally-strikes-teen-route-133308520.html",
+          "chars": 81
+        },
+        "bluesky": {
+          "text": "Ambulance fatally strikes teen on Route 130 in Pennsauken https://www.yahoo.com/news/articles/ambulance-fatally-strikes-teen-route-133308520.html",
+          "chars": 145
+        }
+      }
+    },
+    {
+      "id": 2968,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Fatal Salem City shooting prompts mayor to pledge safety commitment",
+      "has_text": true,
+      "url": "https://www.yahoo.com/news/articles/fatal-salem-city-shooting-prompts-133737378.html",
+      "source": "Yahoo! News",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Fatal Salem City shooting prompts mayor to pledge safety commitment https://www.yahoo.com/news/articles/fatal-salem-city-shooting-prompts-133737378.html",
+          "chars": 91
+        },
+        "bluesky": {
+          "text": "Fatal Salem City shooting prompts mayor to pledge safety commitment https://www.yahoo.com/news/articles/fatal-salem-city-shooting-prompts-133737378.html",
+          "chars": 152
+        }
+      }
+    },
+    {
+      "id": 2967,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Vineland data center paying nearly $2M to settle state complaints",
+      "has_text": true,
+      "url": "https://www.yahoo.com/news/us/articles/vineland-data-center-paying-nearly-134326020.html",
+      "source": "Yahoo! News",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Vineland data center paying nearly $2M to settle state complaints https://www.yahoo.com/news/us/articles/vineland-data-center-paying-nearly-134326020.html",
+          "chars": 89
+        },
+        "bluesky": {
+          "text": "Vineland data center paying nearly $2M to settle state complaints https://www.yahoo.com/news/us/articles/vineland-data-center-paying-nearly-134326020.html",
+          "chars": 154
+        }
+      }
+    },
+    {
+      "id": 2966,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Mercúrio: o Planeta que Desafia a Física | Poeira de Estrelas",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=CNRHZAIFlbg",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Mercúrio: o Planeta que Desafia a Física | Poeira de Estrelas https://www.youtube.com/watch?v=CNRHZAIFlbg",
+          "chars": 85
+        },
+        "bluesky": {
+          "text": "Mercúrio: o Planeta que Desafia a Física | Poeira de Estrelas https://www.youtube.com/watch?v=CNRHZAIFlbg",
+          "chars": 105
+        }
+      }
+    },
+    {
+      "id": 2965,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Sua lista de tarefas não precisa zerar em dezembro por esse simples motivo",
+      "has_text": true,
+      "url": "https://porbrasilia.com.br/2026/12/22/sua-lista-de-tarefas-nao-precisa-zerar-em-dezembro-por-esse-simples-motivo/",
+      "source": "Por BRASILIA",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Sua lista de tarefas não precisa zerar em dezembro por esse simples motivo https://porbrasilia.com.br/2026/12/22/sua-lista-de-tarefas-nao-precisa-zerar-em-dezembro-por-esse-simples-motivo/",
+          "chars": 98
+        },
+        "bluesky": {
+          "text": "Sua lista de tarefas não precisa zerar em dezembro por esse simples motivo https://porbrasilia.com.br/2026/12/22/sua-lista-de-tarefas-nao-precisa-zerar-em-dezembro-por-esse-simples-motivo/",
+          "chars": 188
+        }
+      }
+    },
+    {
+      "id": 2963,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "20 parenting rules from history that sound horrifying now",
+      "has_text": true,
+      "url": "https://www.msn.com/en-us/news/other/20-parenting-rules-from-history-that-sound-horrifying-now/ar-AA2k8wcv",
+      "source": "MSN.com",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "20 parenting rules from history that sound horrifying now https://www.msn.com/en-us/news/other/20-parenting-rules-from-history-that-sound-horrifying-now/ar-AA2k8wcv",
+          "chars": 81
+        },
+        "bluesky": {
+          "text": "20 parenting rules from history that sound horrifying now https://www.msn.com/en-us/news/other/20-parenting-rules-from-history-that-sound-horrifying-now/ar-AA2k8wcv",
+          "chars": 164
+        }
+      }
+    },
+    {
+      "id": 2962,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": "https://www.reddit.com/r/perguntas/comments/1yr3phq/comment/19uijgrb0ygo2/",
+      "source": "reddit.com/r/perguntas",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": " https://www.reddit.com/r/perguntas/comments/1yr3phq/comment/19uijgrb0ygo2/",
+          "chars": 24
+        },
+        "bluesky": {
+          "text": " https://www.reddit.com/r/perguntas/comments/1yr3phq/comment/19uijgrb0ygo2/",
+          "chars": 75
+        }
+      }
+    },
+    {
+      "id": 2961,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "KIKA VESELKO GARANTIDA NA ELITE MUNDIAL EM 2027",
+      "has_text": true,
+      "url": "https://www.opraticante.pt/kika-veselko-garantida-na-elite-mundial-em-2027/",
+      "source": "Opraticante",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "KIKA VESELKO GARANTIDA NA ELITE MUNDIAL EM 2027 https://www.opraticante.pt/kika-veselko-garantida-na-elite-mundial-em-2027/",
+          "chars": 71
+        },
+        "bluesky": {
+          "text": "KIKA VESELKO GARANTIDA NA ELITE MUNDIAL EM 2027 https://www.opraticante.pt/kika-veselko-garantida-na-elite-mundial-em-2027/",
+          "chars": 123
+        }
+      }
+    },
+    {
+      "id": 2960,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "The Business of Space",
+      "has_text": true,
+      "url": "https://www.rhsmith.umd.edu/news/business-space",
+      "source": "UMIACS",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "The Business of Space https://www.rhsmith.umd.edu/news/business-space",
+          "chars": 45
+        },
+        "bluesky": {
+          "text": "The Business of Space https://www.rhsmith.umd.edu/news/business-space",
+          "chars": 69
+        }
+      }
+    },
+    {
+      "id": 2958,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "PSICÓLOGA EXPÕE O LADO SUJO DO MARKETING DIGITAL",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=-MEPQuMXM5c",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "PSICÓLOGA EXPÕE O LADO SUJO DO MARKETING DIGITAL https://www.youtube.com/watch?v=-MEPQuMXM5c",
+          "chars": 72
+        },
+        "bluesky": {
+          "text": "PSICÓLOGA EXPÕE O LADO SUJO DO MARKETING DIGITAL https://www.youtube.com/watch?v=-MEPQuMXM5c",
+          "chars": 92
+        }
+      }
+    },
+    {
+      "id": 2957,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "SAÚDE DO CÉREBRO: os ERROS do Dia a Dia que ROUBAM sua MEMÓRIA e INDEPENDÊNCIA! DESCUBRA AGORA",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=AQCdiSWtEwI",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "SAÚDE DO CÉREBRO: os ERROS do Dia a Dia que ROUBAM sua MEMÓRIA e INDEPENDÊNCIA! DESCUBRA AGORA https://www.youtube.com/watch?v=AQCdiSWtEwI",
+          "chars": 118
+        },
+        "bluesky": {
+          "text": "SAÚDE DO CÉREBRO: os ERROS do Dia a Dia que ROUBAM sua MEMÓRIA e INDEPENDÊNCIA! DESCUBRA AGORA https://www.youtube.com/watch?v=AQCdiSWtEwI",
+          "chars": 138
+        }
+      }
+    },
+    {
+      "id": 2956,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Agência de Desenvolvimento da União Africana (AUDA-NEPAD) confirma que a crise de infraestruturas em África é um problema de originação, não de financiamento",
+      "has_text": true,
+      "url": "https://africancollaborationsgroupacg.africa-newsroom.com/press/african-union-development-agency-audanepad-confirms-africas-infrastructure-crisis-is-an-origination-problem-not-a-funding-problem?lang=pt",
+      "source": "Africa Newsroom",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Agência de Desenvolvimento da União Africana (AUDA-NEPAD) confirma que a crise de infraestruturas em África é um problema de originação, não de financiamento https://africancollaborationsgroupacg.africa-newsroom.com/press/african-union-development-agency-audanepad-confirms-africas-infrastructure-crisis-is-an-origination-problem-not-a-funding-problem?lang=pt",
+          "chars": 181
+        },
+        "bluesky": {
+          "text": "Agência de Desenvolvimento da União Africana (AUDA-NEPAD) confirma que a crise de infraestrutura… https://africancollaborationsgroupacg.africa-newsroom.com/press/african-union-development-agency-audanepad-confirms-africas-infrastructure-crisis-is-an-origination-problem-not-a-funding-problem?lang=pt",
+          "chars": 299
+        }
+      }
+    },
+    {
+      "id": 2955,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2954,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Estrogen face cream is all over social media. Does it really work?",
+      "has_text": true,
+      "url": "https://medicalxpress.com/news/2026-12-estrogen-cream-social-media.html",
+      "source": "Medical Xpress",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Estrogen face cream is all over social media. Does it really work? https://medicalxpress.com/news/2026-12-estrogen-cream-social-media.html",
+          "chars": 90
+        },
+        "bluesky": {
+          "text": "Estrogen face cream is all over social media. Does it really work? https://medicalxpress.com/news/2026-12-estrogen-cream-social-media.html",
+          "chars": 138
+        }
+      }
+    },
+    {
+      "id": 2953,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2952,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "john-sarbanes",
+      "person": "John Sarbanes",
+      "is_ces": false,
+      "title": "CARDELLO: If You Can’t Do, Teach",
+      "has_text": true,
+      "url": "https://granitegrok.com/national/2026/12/cardello-if-you-cant-do-teach",
+      "source": "Granite Grok",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "CARDELLO: If You Can’t Do, Teach https://granitegrok.com/national/2026/12/cardello-if-you-cant-do-teach",
+          "chars": 56
+        },
+        "bluesky": {
+          "text": "CARDELLO: If You Can’t Do, Teach https://granitegrok.com/national/2026/12/cardello-if-you-cant-do-teach",
+          "chars": 103
+        }
+      }
+    },
+    {
+      "id": 2951,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Todos os personagens da Marvel presentes em Vingadores: Doutor Destino",
+      "has_text": true,
+      "url": "https://cinebuzz.com.br/noticias/cinema/todos-os-personagens-da-marvel-presentes-em-vingadores-doutor-destino.phtml",
+      "source": "CineBuzz Brasil",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Todos os personagens da Marvel presentes em Vingadores: Doutor Destino https://cinebuzz.com.br/noticias/cinema/todos-os-personagens-da-marvel-presentes-em-vingadores-doutor-destino.phtml",
+          "chars": 94
+        },
+        "bluesky": {
+          "text": "Todos os personagens da Marvel presentes em Vingadores: Doutor Destino https://cinebuzz.com.br/noticias/cinema/todos-os-personagens-da-marvel-presentes-em-vingadores-doutor-destino.phtml",
+          "chars": 186
+        }
+      }
+    },
+    {
+      "id": 2950,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Thor e Loki em Doomsday: cena pós-créditos é fake",
+      "has_text": true,
+      "url": "https://culpadolag.com.br/thor-e-loki-em-doomsday-cena-pos-creditos-e-fake",
+      "source": "Culpa do Lag",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Thor e Loki em Doomsday: cena pós-créditos é fake https://culpadolag.com.br/thor-e-loki-em-doomsday-cena-pos-creditos-e-fake",
+          "chars": 73
+        },
+        "bluesky": {
+          "text": "Thor e Loki em Doomsday: cena pós-créditos é fake https://culpadolag.com.br/thor-e-loki-em-doomsday-cena-pos-creditos-e-fake",
+          "chars": 124
+        }
+      }
+    },
+    {
+      "id": 2949,
+      "date": "2026-12-22",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
     {
       "id": 2902,
       "date": "2026-12-22",
