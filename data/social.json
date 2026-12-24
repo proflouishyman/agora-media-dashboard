@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-23T07:05:38-05:00",
-  "count": 111,
+  "generated_at": "2026-12-24T07:05:46-05:00",
+  "count": 112,
   "picks": [
+    {
+      "id": 130,
+      "mention_id": 2974,
+      "digest_date": "2026-12-24",
+      "person": "Louis Hyman",
+      "person_id": "louis-hyman",
+      "person_ids": [
+        "louis-hyman"
+      ],
+      "is_ces": true,
+      "punchy_title": "The historian who let Claude plan a conference from the beach",
+      "headline": "The historian who let Claude plan a conference from the beach",
+      "pull_quote": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away…",
+      "rationale": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away…",
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "story_url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "created_at": "2026-12-24 12:05:40",
+      "posts": [
+        {
+          "platform": "x",
+          "label": "X/Twitter",
+          "text": "Johns Hopkins historian Louis Hyman let AI organize a conference while he spent the day at the beach with his son. MIT Technology Review on AI and future shock: https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "chars": 256,
+          "char_limit": 280,
+          "compose_url": "https://twitter.com/intent/tweet?text=Johns%20Hopkins%20historian%20Louis%20Hyman%20let%20AI%20organize%20a%20conference%20while%20he%20spent%20the%20day%20at%20the%20beach%20with%20his%20son.%20MIT%20Technology%20Review%20on%20AI%20and%20future%20shock%3A%20https%3A//www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+        },
+        {
+          "platform": "bluesky",
+          "label": "Bluesky",
+          "text": "Johns Hopkins historian Louis Hyman let AI organize a conference while he spent the day at the beach with his son. MIT Technology Review on AI and future shock: https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "chars": 256,
+          "char_limit": 300,
+          "compose_url": "https://bsky.app/intent/compose?text=Johns%20Hopkins%20historian%20Louis%20Hyman%20let%20AI%20organize%20a%20conference%20while%20he%20spent%20the%20day%20at%20the%20beach%20with%20his%20son.%20MIT%20Technology%20Review%20on%20AI%20and%20future%20shock%3A%20https%3A//www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/"
+        }
+      ]
+    },
     {
       "id": 129,
       "mention_id": 2964,

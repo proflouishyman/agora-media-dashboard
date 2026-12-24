@@ -329,36 +329,36 @@
     "photo_url": null,
     "categories": [],
     "is_ces": false,
-    "mentions_total": 159,
+    "mentions_total": 171,
     "mentions_in_digest": 0,
-    "reach_proxy": 191,
+    "reach_proxy": 204,
     "first_mention_date": "2026-09-14",
     "last_mention_date": "2026-12-23",
     "sentiment": {
       "positive": 0,
       "neutral": 0,
       "negative": 0,
-      "unknown": 159
+      "unknown": 171
     },
     "top_sources": [
       {
         "source": "Twitter",
-        "count": 21
+        "count": 23
       },
       {
         "source": "Yahoo! News",
-        "count": 12
+        "count": 14
       },
       {
         "source": "Youtube",
-        "count": 11
+        "count": 12
       },
       {
-        "source": "Springer",
+        "source": "Medical Xpress",
         "count": 5
       },
       {
-        "source": "Substack",
+        "source": "Springer",
         "count": 5
       }
     ],
@@ -420,8 +420,8 @@
       },
       {
         "week_start": "2026-12-21",
-        "count": 50,
-        "reach": 54
+        "count": 62,
+        "reach": 67
       }
     ]
   },
@@ -1293,13 +1293,13 @@
       "Core Faculty"
     ],
     "is_ces": false,
-    "mentions_total": 53,
-    "mentions_in_digest": 37,
-    "reach_proxy": 103,
+    "mentions_total": 54,
+    "mentions_in_digest": 38,
+    "reach_proxy": 104,
     "first_mention_date": "2026-07-08",
-    "last_mention_date": "2026-12-16",
+    "last_mention_date": "2026-12-23",
     "sentiment": {
-      "positive": 10,
+      "positive": 11,
       "neutral": 12,
       "negative": 1,
       "unknown": 30
@@ -1315,7 +1315,7 @@
       },
       {
         "source": "LinkedIn",
-        "count": 4
+        "count": 5
       },
       {
         "source": "Baltimore Fishbowl",
@@ -1384,8 +1384,8 @@
       },
       {
         "week_start": "2026-12-21",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       }
     ]
   },
@@ -1818,6 +1818,114 @@
     ]
   },
   {
+    "id": "louis-hyman",
+    "name": "Louis Hyman",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Dorothy Ross Professor of History",
+    "profile_url": "https://snfagora.jhu.edu/directory/louis-hyman/",
+    "photo_url": "images/people/louis-hyman.jpg",
+    "categories": [
+      "Core Faculty"
+    ],
+    "is_ces": true,
+    "mentions_total": 33,
+    "mentions_in_digest": 19,
+    "reach_proxy": 58,
+    "first_mention_date": "2026-07-10",
+    "last_mention_date": "2026-12-24",
+    "sentiment": {
+      "positive": 7,
+      "neutral": 13,
+      "negative": 0,
+      "unknown": 13
+    },
+    "top_sources": [
+      {
+        "source": "Twitter",
+        "count": 11
+      },
+      {
+        "source": "LinkedIn",
+        "count": 4
+      },
+      {
+        "source": "Youtube",
+        "count": 4
+      },
+      {
+        "source": "CNBC",
+        "count": 2
+      },
+      {
+        "source": "Marketplace",
+        "count": 2
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-10-05",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-10-12",
+        "count": 2,
+        "reach": 5
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 5,
+        "reach": 12
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 3,
+        "reach": 3
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 2,
+        "reach": 9
+      }
+    ]
+  },
+  {
     "id": "namesake-noise-match-johns-hopkins-agora",
     "name": "Namesake/noise match: Johns Hopkins, agora",
     "kind": "unmatched",
@@ -2021,114 +2129,6 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
-      },
-      {
-        "week_start": "2026-12-21",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "louis-hyman",
-    "name": "Louis Hyman",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Dorothy Ross Professor of History",
-    "profile_url": "https://snfagora.jhu.edu/directory/louis-hyman/",
-    "photo_url": "images/people/louis-hyman.jpg",
-    "categories": [
-      "Core Faculty"
-    ],
-    "is_ces": true,
-    "mentions_total": 31,
-    "mentions_in_digest": 18,
-    "reach_proxy": 49,
-    "first_mention_date": "2026-07-10",
-    "last_mention_date": "2026-12-14",
-    "sentiment": {
-      "positive": 6,
-      "neutral": 13,
-      "negative": 0,
-      "unknown": 12
-    },
-    "top_sources": [
-      {
-        "source": "Twitter",
-        "count": 10
-      },
-      {
-        "source": "LinkedIn",
-        "count": 4
-      },
-      {
-        "source": "Youtube",
-        "count": 4
-      },
-      {
-        "source": "CNBC",
-        "count": 2
-      },
-      {
-        "source": "Marketplace",
-        "count": 2
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-10-05",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-10-12",
-        "count": 2,
-        "reach": 5
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 5,
-        "reach": 12
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 3,
-        "reach": 3
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-14",
-        "count": 1,
-        "reach": 1
       },
       {
         "week_start": "2026-12-21",

@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-23T07:05:38-05:00",
+  "generated_at": "2026-12-24T07:05:46-05:00",
   "window": {
     "start": "2026-07-02",
-    "end": "2026-12-23"
+    "end": "2026-12-24"
   },
   "scopes": {
     "all": {
       "totals": {
-        "mentions": 2963,
-        "in_digest": 592,
-        "reach_proxy": 15644,
+        "mentions": 2978,
+        "in_digest": 594,
+        "reach_proxy": 15667,
         "people_covered": 241,
         "people_tracked": 100,
-        "sources": 1102,
+        "sources": 1106,
         "negative": 18
       },
       "deltas": {
@@ -1258,9 +1258,16 @@
         },
         {
           "date": "2026-12-23",
-          "count": 6,
-          "reach": 6,
-          "in_digest": 0,
+          "count": 19,
+          "reach": 20,
+          "in_digest": 1,
+          "observed": true
+        },
+        {
+          "date": "2026-12-24",
+          "count": 2,
+          "reach": 9,
+          "in_digest": 1,
           "observed": true
         }
       ],
@@ -1592,23 +1599,23 @@
         },
         {
           "week_start": "2026-12-21",
-          "count": 80,
-          "reach": 89,
-          "in_digest": 2,
-          "people": 5,
+          "count": 95,
+          "reach": 112,
+          "in_digest": 4,
+          "people": 7,
           "sentiment": {
-            "positive": 0,
+            "positive": 2,
             "neutral": 0,
             "negative": 0,
-            "unknown": 80
+            "unknown": 93
           }
         }
       ],
       "sentiment": {
-        "positive": 165,
+        "positive": 167,
         "neutral": 279,
         "negative": 18,
-        "unknown": 2501
+        "unknown": 2514
       },
       "top_people": [
         {
@@ -1635,8 +1642,8 @@
         {
           "person_id": "unknown",
           "name": "unknown",
-          "count": 159,
-          "reach": 191,
+          "count": 171,
+          "reach": 204,
           "is_ces": false
         },
         {
@@ -1685,20 +1692,20 @@
       "top_sources": [
         {
           "source": "Twitter",
-          "count": 454,
-          "reach": 6377,
+          "count": 457,
+          "reach": 6380,
           "is_other": false
         },
         {
           "source": "Youtube",
-          "count": 307,
-          "reach": 316,
+          "count": 308,
+          "reach": 317,
           "is_other": false
         },
         {
           "source": "LinkedIn",
-          "count": 88,
-          "reach": 93,
+          "count": 89,
+          "reach": 94,
           "is_other": false
         },
         {
@@ -1733,19 +1740,19 @@
         },
         {
           "source": "Other",
-          "count": 1825,
-          "reach": 8514,
+          "count": 1835,
+          "reach": 8532,
           "is_other": true
         }
       ],
       "source_types": [
         {
           "source_type": "online news",
-          "count": 1717
+          "count": 1725
         },
         {
           "source_type": "social network",
-          "count": 554
+          "count": 557
         },
         {
           "source_type": "blog",
@@ -1753,7 +1760,7 @@
         },
         {
           "source_type": "unresolved",
-          "count": 586
+          "count": 590
         }
       ],
       "negative_stories": [
@@ -1814,8 +1821,8 @@
           "positive": 0,
           "neutral": 0,
           "negative": 0,
-          "unknown": 159,
-          "total": 159
+          "unknown": 171,
+          "total": 171
         },
         {
           "row_label": "SNF Agora Institute",
@@ -1901,11 +1908,11 @@
           "row_label": "Lilliana Mason",
           "person_id": "lilliana-mason",
           "is_ces": false,
-          "positive": 10,
+          "positive": 11,
           "neutral": 12,
           "negative": 1,
           "unknown": 30,
-          "total": 53
+          "total": 54
         },
         {
           "row_label": "Sean Carroll",
@@ -1948,6 +1955,16 @@
           "total": 35
         },
         {
+          "row_label": "Louis Hyman",
+          "person_id": "louis-hyman",
+          "is_ces": true,
+          "positive": 7,
+          "neutral": 13,
+          "negative": 0,
+          "unknown": 13,
+          "total": 33
+        },
+        {
           "row_label": "Namesake/noise match: Johns Hopkins, agora",
           "person_id": "namesake-noise-match-johns-hopkins-agora",
           "is_ces": false,
@@ -1966,16 +1983,6 @@
           "negative": 0,
           "unknown": 32,
           "total": 32
-        },
-        {
-          "row_label": "Louis Hyman",
-          "person_id": "louis-hyman",
-          "is_ces": true,
-          "positive": 6,
-          "neutral": 13,
-          "negative": 0,
-          "unknown": 12,
-          "total": 31
         },
         {
           "row_label": "Ruth Braunstein",
@@ -4194,16 +4201,16 @@
           "positive": 57,
           "neutral": 170,
           "negative": 6,
-          "unknown": 1484,
-          "total": 1717
+          "unknown": 1492,
+          "total": 1725
         },
         {
           "row_label": "social network",
-          "positive": 74,
+          "positive": 75,
           "neutral": 86,
           "negative": 1,
-          "unknown": 393,
-          "total": 554
+          "unknown": 395,
+          "total": 557
         },
         {
           "row_label": "blog",
@@ -4215,11 +4222,11 @@
         },
         {
           "row_label": "unresolved",
-          "positive": 25,
+          "positive": 26,
           "neutral": 12,
           "negative": 10,
-          "unknown": 539,
-          "total": 586
+          "unknown": 542,
+          "total": 590
         }
       ],
       "sentiment_examples": {
@@ -4451,6 +4458,26 @@
         },
         "positive": {
           "stories": [
+            {
+              "id": 2974,
+              "person": "Louis Hyman",
+              "person_id": "louis-hyman",
+              "is_ces": true,
+              "title": "AI is giving people an extreme case of future shock",
+              "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+              "source": "MIT Technology Review",
+              "date": "2026-12-24"
+            },
+            {
+              "id": 2975,
+              "person": "Lilliana Mason",
+              "person_id": "lilliana-mason",
+              "is_ces": false,
+              "title": "\"Polarization Is Not the Problem\" named Journal of Democracy's most-read essay of 2026 (HFG LinkedIn post)",
+              "url": "https://www.linkedin.com/feed/update/urn:li:share:7541612002012463105",
+              "source": "LinkedIn",
+              "date": "2026-12-23"
+            },
             {
               "id": 2846,
               "person": "Adam Seth Levine",
@@ -6105,11 +6132,15 @@
           "top_keyphrases": [
             {
               "keyphrase": "organization",
-              "count": 16
+              "count": 17
             },
             {
               "keyphrase": "democracy",
               "count": 16
+            },
+            {
+              "keyphrase": "person",
+              "count": 10
             },
             {
               "keyphrase": "book",
@@ -6117,10 +6148,6 @@
             },
             {
               "keyphrase": "author",
-              "count": 9
-            },
-            {
-              "keyphrase": "person",
               "count": 9
             },
             {
@@ -6149,12 +6176,12 @@
     },
     "ces": {
       "totals": {
-        "mentions": 207,
-        "in_digest": 136,
-        "reach_proxy": 395,
+        "mentions": 209,
+        "in_digest": 137,
+        "reach_proxy": 404,
         "people_covered": 11,
         "people_tracked": 17,
-        "sources": 124,
+        "sources": 125,
         "negative": 1
       },
       "deltas": {
@@ -7404,6 +7431,13 @@
           "reach": 0,
           "in_digest": 0,
           "observed": true
+        },
+        {
+          "date": "2026-12-24",
+          "count": 2,
+          "reach": 9,
+          "in_digest": 1,
+          "observed": true
         }
       ],
       "weekly": [
@@ -7734,23 +7768,23 @@
         },
         {
           "week_start": "2026-12-21",
-          "count": 3,
-          "reach": 5,
-          "in_digest": 2,
-          "people": 2,
+          "count": 5,
+          "reach": 14,
+          "in_digest": 3,
+          "people": 3,
           "sentiment": {
-            "positive": 0,
+            "positive": 1,
             "neutral": 0,
             "negative": 0,
-            "unknown": 3
+            "unknown": 4
           }
         }
       ],
       "sentiment": {
-        "positive": 24,
+        "positive": 25,
         "neutral": 55,
         "negative": 1,
-        "unknown": 127
+        "unknown": 128
       },
       "top_people": [
         {
@@ -7770,8 +7804,8 @@
         {
           "person_id": "louis-hyman",
           "name": "Louis Hyman",
-          "count": 31,
-          "reach": 49,
+          "count": 33,
+          "reach": 58,
           "is_ces": true
         },
         {
@@ -7827,8 +7861,8 @@
       "top_sources": [
         {
           "source": "Twitter",
-          "count": 25,
-          "reach": 34,
+          "count": 26,
+          "reach": 35,
           "is_other": false
         },
         {
@@ -7875,8 +7909,8 @@
         },
         {
           "source": "Other",
-          "count": 135,
-          "reach": 279,
+          "count": 136,
+          "reach": 287,
           "is_other": true
         }
       ],
@@ -7895,7 +7929,7 @@
         },
         {
           "source_type": "unresolved",
-          "count": 44
+          "count": 46
         }
       ],
       "negative_stories": [
@@ -7926,11 +7960,11 @@
           "row_label": "Louis Hyman",
           "person_id": "louis-hyman",
           "is_ces": true,
-          "positive": 6,
+          "positive": 7,
           "neutral": 13,
           "negative": 0,
-          "unknown": 12,
-          "total": 31
+          "unknown": 13,
+          "total": 33
         },
         {
           "row_label": "Steven Teles",
@@ -8040,11 +8074,11 @@
         },
         {
           "row_label": "unresolved",
-          "positive": 4,
+          "positive": 5,
           "neutral": 1,
           "negative": 0,
-          "unknown": 39,
-          "total": 44
+          "unknown": 40,
+          "total": 46
         }
       ],
       "sentiment_examples": {
@@ -8106,6 +8140,16 @@
         },
         "positive": {
           "stories": [
+            {
+              "id": 2974,
+              "person": "Louis Hyman",
+              "person_id": "louis-hyman",
+              "is_ces": true,
+              "title": "AI is giving people an extreme case of future shock",
+              "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+              "source": "MIT Technology Review",
+              "date": "2026-12-24"
+            },
             {
               "id": 2719,
               "person": "Yuen Yuen Ang",

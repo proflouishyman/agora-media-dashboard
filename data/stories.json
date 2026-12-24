@@ -1,7 +1,370 @@
 {
-  "generated_at": "2026-12-23T07:05:38-05:00",
-  "count": 2963,
+  "generated_at": "2026-12-24T07:05:46-05:00",
+  "count": 2978,
   "stories": [
+    {
+      "id": 2974,
+      "date": "2026-12-24",
+      "week_start": "2026-12-21",
+      "person_id": "louis-hyman",
+      "person": "Louis Hyman",
+      "is_ces": true,
+      "title": "AI is giving people an extreme case of future shock",
+      "has_text": true,
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Technology Review",
+      "source_type": null,
+      "similar_mention_count": 8,
+      "entity_sentiment": "positive",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "AI is giving people an extreme case of future shock https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "chars": 75
+        },
+        "bluesky": {
+          "text": "AI is giving people an extreme case of future shock https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "chars": 147
+        }
+      }
+    },
+    {
+      "id": 2976,
+      "date": "2026-12-24",
+      "week_start": "2026-12-21",
+      "person_id": "louis-hyman",
+      "person": "Louis Hyman",
+      "is_ces": true,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2988,
+      "date": "2026-12-23",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Por que esse gênio dos números virou um entusiasta da IA na Matemática",
+      "has_text": true,
+      "url": "https://www.estadao.com.br/educacao/por-que-esse-genio-dos-numeros-virou-um-entusiasta-da-ia-na-matematica/",
+      "source": "Mobilidade-estadao",
+      "source_type": "online news",
+      "similar_mention_count": 2,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Por que esse gênio dos números virou um entusiasta da IA na Matemática https://www.estadao.com.br/educacao/por-que-esse-genio-dos-numeros-virou-um-entusiasta-da-ia-na-matematica/",
+          "chars": 94
+        },
+        "bluesky": {
+          "text": "Por que esse gênio dos números virou um entusiasta da IA na Matemática https://www.estadao.com.br/educacao/por-que-esse-genio-dos-numeros-virou-um-entusiasta-da-ia-na-matematica/",
+          "chars": 178
+        }
+      }
+    },
+    {
+      "id": 2987,
+      "date": "2026-12-23",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Rain, flooding and wind may disrupt South Jersey holiday travel",
+      "has_text": true,
+      "url": "https://www.yahoo.com/news/weather-news/articles/rain-flooding-wind-may-disrupt-151324214.html",
+      "source": "Yahoo! News",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Rain, flooding and wind may disrupt South Jersey holiday travel https://www.yahoo.com/news/weather-news/articles/rain-flooding-wind-may-disrupt-151324214.html",
+          "chars": 87
+        },
+        "bluesky": {
+          "text": "Rain, flooding and wind may disrupt South Jersey holiday travel https://www.yahoo.com/news/weather-news/articles/rain-flooding-wind-may-disrupt-151324214.html",
+          "chars": 158
+        }
+      }
+    },
+    {
+      "id": 2986,
+      "date": "2026-12-23",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": "https://www.reddit.com/r/ApplyingToCollege/comments/1yryooz/college_endowment_ranking_fy2026/",
+      "source": "reddit.com/r/ApplyingToCollege",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": " https://www.reddit.com/r/ApplyingToCollege/comments/1yryooz/college_endowment_ranking_fy2026/",
+          "chars": 24
+        },
+        "bluesky": {
+          "text": " https://www.reddit.com/r/ApplyingToCollege/comments/1yryooz/college_endowment_ranking_fy2026/",
+          "chars": 94
+        }
+      }
+    },
+    {
+      "id": 2985,
+      "date": "2026-12-23",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "NJ state of emergency begins tonight ahead of Christmas Eve storm",
+      "has_text": true,
+      "url": "https://www.yahoo.com/news/weather-news/articles/nj-state-emergency-begins-tonight-180315669.html",
+      "source": "Yahoo! News",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "NJ state of emergency begins tonight ahead of Christmas Eve storm https://www.yahoo.com/news/weather-news/articles/nj-state-emergency-begins-tonight-180315669.html",
+          "chars": 89
+        },
+        "bluesky": {
+          "text": "NJ state of emergency begins tonight ahead of Christmas Eve storm https://www.yahoo.com/news/weather-news/articles/nj-state-emergency-begins-tonight-180315669.html",
+          "chars": 163
+        }
+      }
+    },
+    {
+      "id": 2984,
+      "date": "2026-12-23",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "He Never Stopped Making History [AAHIAH]",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=iUtxX6r621w",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "He Never Stopped Making History [AAHIAH] https://www.youtube.com/watch?v=iUtxX6r621w",
+          "chars": 64
+        },
+        "bluesky": {
+          "text": "He Never Stopped Making History [AAHIAH] https://www.youtube.com/watch?v=iUtxX6r621w",
+          "chars": 84
+        }
+      }
+    },
+    {
+      "id": 2983,
+      "date": "2026-12-23",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2982,
+      "date": "2026-12-23",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Growing beyond the office",
+      "has_text": true,
+      "url": "https://www.eurekalert.org/news-releases/1157167",
+      "source": "EurekAlert!",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Growing beyond the office https://www.eurekalert.org/news-releases/1157167",
+          "chars": 49
+        },
+        "bluesky": {
+          "text": "Growing beyond the office https://www.eurekalert.org/news-releases/1157167",
+          "chars": 74
+        }
+      }
+    },
+    {
+      "id": 2981,
+      "date": "2026-12-23",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(De)crescimento seletivo",
+      "has_text": true,
+      "url": "https://phenomenalworld.org/pt-br/analises/decrescimento-seletivo/",
+      "source": "Phenomenal World",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "(De)crescimento seletivo https://phenomenalworld.org/pt-br/analises/decrescimento-seletivo/",
+          "chars": 48
+        },
+        "bluesky": {
+          "text": "(De)crescimento seletivo https://phenomenalworld.org/pt-br/analises/decrescimento-seletivo/",
+          "chars": 91
+        }
+      }
+    },
+    {
+      "id": 2980,
+      "date": "2026-12-23",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "UCT’s Gaza ruling: A penalty for transparency?",
+      "has_text": true,
+      "url": "https://blogs.timesofisrael.com/ucts-gaza-ruling-a-penalty-for-transparency/",
+      "source": "The Times Of Israel: The Blogs",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "UCT’s Gaza ruling: A penalty for transparency? https://blogs.timesofisrael.com/ucts-gaza-ruling-a-penalty-for-transparency/",
+          "chars": 70
+        },
+        "bluesky": {
+          "text": "UCT’s Gaza ruling: A penalty for transparency? https://blogs.timesofisrael.com/ucts-gaza-ruling-a-penalty-for-transparency/",
+          "chars": 123
+        }
+      }
+    },
+    {
+      "id": 2979,
+      "date": "2026-12-23",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "SDSU nursing alum appointed dean of the Duke University School of Nursing",
+      "has_text": true,
+      "url": "https://www.sdstate.edu/news/2026/12/sdsu-nursing-alum-appointed-dean-duke-university-school-nursing",
+      "source": "South Dakota State University",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "SDSU nursing alum appointed dean of the Duke University School of Nursing https://www.sdstate.edu/news/2026/12/sdsu-nursing-alum-appointed-dean-duke-university-school-nursing",
+          "chars": 97
+        },
+        "bluesky": {
+          "text": "SDSU nursing alum appointed dean of the Duke University School of Nursing https://www.sdstate.edu/news/2026/12/sdsu-nursing-alum-appointed-dean-duke-university-school-nursing",
+          "chars": 174
+        }
+      }
+    },
+    {
+      "id": 2978,
+      "date": "2026-12-23",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "National trial finds free mobile app improves teen recovery after spine surgery",
+      "has_text": true,
+      "url": "https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html",
+      "source": "Medical Xpress",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "National trial finds free mobile app improves teen recovery after spine surgery https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html",
+          "chars": 103
+        },
+        "bluesky": {
+          "text": "National trial finds free mobile app improves teen recovery after spine surgery https://medicalxpress.com/news/2026-12-national-trial-free-mobile-app.html",
+          "chars": 154
+        }
+      }
+    },
+    {
+      "id": 2977,
+      "date": "2026-12-23",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2975,
+      "date": "2026-12-23",
+      "week_start": "2026-12-21",
+      "person_id": "lilliana-mason",
+      "person": "Lilliana Mason",
+      "is_ces": false,
+      "title": "\"Polarization Is Not the Problem\" named Journal of Democracy's most-read essay of 2026 (HFG LinkedIn post)",
+      "has_text": true,
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7541612002012463105",
+      "source": "LinkedIn",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "positive",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "\"Polarization Is Not the Problem\" named Journal of Democracy's most-read essay of 2026 (HFG LinkedIn post) https://www.linkedin.com/feed/update/urn:li:share:7541612002012463105",
+          "chars": 130
+        },
+        "bluesky": {
+          "text": "\"Polarization Is Not the Problem\" named Journal of Democracy's most-read essay of 2026 (HFG LinkedIn post) https://www.linkedin.com/feed/update/urn:li:share:7541612002012463105",
+          "chars": 176
+        }
+      }
+    },
     {
       "id": 2947,
       "date": "2026-12-23",
