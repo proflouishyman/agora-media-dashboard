@@ -1,7 +1,137 @@
 {
-  "generated_at": "2026-12-24T07:05:46-05:00",
-  "count": 2978,
+  "generated_at": "2026-12-25T07:05:49-05:00",
+  "count": 2996,
   "stories": [
+    {
+      "id": 2991,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "louis-hyman",
+      "person": "Louis Hyman",
+      "is_ces": true,
+      "title": "AI is giving people an extreme case of future shock (repeat pickup: YouTube/Bluesky reposts)",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=2KVoz_7q0Es",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 5,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "AI is giving people an extreme case of future shock (repeat pickup: YouTube/Bluesky reposts) https://www.youtube.com/watch?v=2KVoz_7q0Es",
+          "chars": 116
+        },
+        "bluesky": {
+          "text": "AI is giving people an extreme case of future shock (repeat pickup: YouTube/Bluesky reposts) https://www.youtube.com/watch?v=2KVoz_7q0Es",
+          "chars": 136
+        }
+      }
+    },
+    {
+      "id": 2989,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "lilliana-mason",
+      "person": "Lilliana Mason",
+      "is_ces": false,
+      "title": "A Year of Ugly Lies: 2026 in Review",
+      "has_text": true,
+      "url": "https://www.wnycstudios.org/podcasts/otm/articles/a-year-of-ugly-lies-2026-in-review",
+      "source": "WNYC Studios",
+      "source_type": "online news",
+      "similar_mention_count": 2,
+      "entity_sentiment": "unknown",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "A Year of Ugly Lies: 2026 in Review https://www.wnycstudios.org/podcasts/otm/articles/a-year-of-ugly-lies-2026-in-review",
+          "chars": 59
+        },
+        "bluesky": {
+          "text": "A Year of Ugly Lies: 2026 in Review https://www.wnycstudios.org/podcasts/otm/articles/a-year-of-ugly-lies-2026-in-review",
+          "chars": 120
+        }
+      }
+    },
+    {
+      "id": 3001,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Life on the enrollment cliff: Hungry colleges and cost-conscious high school seniors",
+      "has_text": true,
+      "url": "https://www.post-gazette.com/education/higher-ed/enrollment-cliff-college-applications-pittsburgh-CJOKJAXFZBGW5KRU3GTB36BW5Y/",
+      "source": "Pittsburgh Post-Gazette",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Life on the enrollment cliff: Hungry colleges and cost-conscious high school seniors https://www.post-gazette.com/education/higher-ed/enrollment-cliff-college-applications-pittsburgh-CJOKJAXFZBGW5KRU3GTB36BW5Y/",
+          "chars": 108
+        },
+        "bluesky": {
+          "text": "Life on the enrollment cliff: Hungry colleges and cost-conscious high school seniors https://www.post-gazette.com/education/higher-ed/enrollment-cliff-college-applications-pittsburgh-CJOKJAXFZBGW5KRU3GTB36BW5Y/",
+          "chars": 210
+        }
+      }
+    },
+    {
+      "id": 3000,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Harry Potter: os personagens que ficaram fora dos filmes e agora aparecem na série",
+      "has_text": true,
+      "url": "https://www.bra1.com.br/geral/id-759069/harry_potter_os_personagens_que_ficaram_fora_dos_filmes_e_agora_aparecem_na_serie",
+      "source": "BRA 1",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Harry Potter: os personagens que ficaram fora dos filmes e agora aparecem na série https://www.bra1.com.br/geral/id-759069/harry_potter_os_personagens_que_ficaram_fora_dos_filmes_e_agora_aparecem_na_serie",
+          "chars": 106
+        },
+        "bluesky": {
+          "text": "Harry Potter: os personagens que ficaram fora dos filmes e agora aparecem na série https://www.bra1.com.br/geral/id-759069/harry_potter_os_personagens_que_ficaram_fora_dos_filmes_e_agora_aparecem_na_serie",
+          "chars": 204
+        }
+      }
+    },
+    {
+      "id": 2998,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "Lažnivci in uporabni idioti: Glenn Greenwald razkrinkal propagando Zahoda o tragediji v Bariču",
+      "has_text": true,
+      "url": "https://insajder.com/svet/laznivci-uporabni-idioti-glenn-greenwald-razkrinkal-propagando-zahoda-o-tragediji-v-baricu",
+      "source": "Insajder.com",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Lažnivci in uporabni idioti: Glenn Greenwald razkrinkal propagando Zahoda o tragediji v Bariču https://insajder.com/svet/laznivci-uporabni-idioti-glenn-greenwald-razkrinkal-propagando-zahoda-o-tragediji-v-baricu",
+          "chars": 118
+        },
+        "bluesky": {
+          "text": "Lažnivci in uporabni idioti: Glenn Greenwald razkrinkal propagando Zahoda o tragediji v Bariču https://insajder.com/svet/laznivci-uporabni-idioti-glenn-greenwald-razkrinkal-propagando-zahoda-o-tragediji-v-baricu",
+          "chars": 211
+        }
+      }
+    },
     {
       "id": 2974,
       "date": "2026-12-24",
@@ -25,6 +155,299 @@
         "bluesky": {
           "text": "AI is giving people an extreme case of future shock https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
           "chars": 147
+        }
+      }
+    },
+    {
+      "id": 3006,
+      "date": "2026-12-24",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "From Penn State’s College of Earth and Mineral Sciences: [Geosciences/Physical Geography] ‘Satellite images illustrate Arctic river patterns amid melting sea ice’",
+      "has_text": true,
+      "url": "https://sciencesprings.wordpress.com/2026/12/24/from-penn-states-college-of-earth-and-mineral-sciences-geosciences-physical-geography-satellite-images-illustrate-arctic-river-patterns-amid-melting-sea-ice/",
+      "source": "sciencesprings",
+      "source_type": "online news",
+      "similar_mention_count": 2,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "From Penn State’s College of Earth and Mineral Sciences: [Geosciences/Physical Geography] ‘Satellite images illustrate Arctic river patterns amid melting sea ice’ https://sciencesprings.wordpress.com/2026/12/24/from-penn-states-college-of-earth-and-mineral-sciences-geosciences-physical-geography-satellite-images-illustrate-arctic-river-patterns-amid-melting-sea-ice/",
+          "chars": 186
+        },
+        "bluesky": {
+          "text": "From Penn State’s College of Earth and Mineral Sciences: [Geosciences/Physical Geography] ‘S… https://sciencesprings.wordpress.com/2026/12/24/from-penn-states-college-of-earth-and-mineral-sciences-geosciences-physical-geography-satellite-images-illustrate-arctic-river-patterns-amid-melting-sea-ice/",
+          "chars": 299
+        }
+      }
+    },
+    {
+      "id": 3005,
+      "date": "2026-12-24",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Uncommon Sense : Real-world wisdom for when the textbook ends.Why do some of the most successful people in the world—from Bill Gates to Steve Jobs, Oprah Winfrey to Ralph Lauren—never finish college, while others with every academic advantage still struggle to find their way? For William R. Brody, a renowned physician-scientist and the former president of Johns Hopkins University, the answer lies in a truth higher education all too often overlooks: life, unlike textbooks, has no a...",
+      "has_text": true,
+      "url": "https://ie.pinterest.com/pin/263179171971926643/",
+      "source": "Pinterest",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Uncommon Sense : Real-world wisdom for when the textbook ends.Why do some of the most successful people in the world—from Bill Gates to Steve Jobs, Oprah Winfrey to Ralph Lauren—never finish college, while others with every academic advantage still strugg… https://ie.pinterest.com/pin/263179171971926643/",
+          "chars": 280
+        },
+        "bluesky": {
+          "text": "Uncommon Sense : Real-world wisdom for when the textbook ends.Why do some of the most successful people in the world—from Bill Gates to Steve Jobs, Oprah Winfrey to Ralph Lauren—never finish college, while others with every academic advantage still … https://ie.pinterest.com/pin/263179171971926643/",
+          "chars": 299
+        }
+      }
+    },
+    {
+      "id": 3004,
+      "date": "2026-12-24",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Gloucester police release video in Lakeview Apartments arson",
+      "has_text": true,
+      "url": "https://www.yahoo.com/news/articles/gloucester-police-release-video-lakeview-133405719.html",
+      "source": "Yahoo! News",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Gloucester police release video in Lakeview Apartments arson https://www.yahoo.com/news/articles/gloucester-police-release-video-lakeview-133405719.html",
+          "chars": 84
+        },
+        "bluesky": {
+          "text": "Gloucester police release video in Lakeview Apartments arson https://www.yahoo.com/news/articles/gloucester-police-release-video-lakeview-133405719.html",
+          "chars": 152
+        }
+      }
+    },
+    {
+      "id": 3003,
+      "date": "2026-12-24",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Quanto PESA uma NUVEM? O ar pesa MUITO MAIS #shorts",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=tBOyyglxkco",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Quanto PESA uma NUVEM? O ar pesa MUITO MAIS #shorts https://www.youtube.com/watch?v=tBOyyglxkco",
+          "chars": 75
+        },
+        "bluesky": {
+          "text": "Quanto PESA uma NUVEM? O ar pesa MUITO MAIS #shorts https://www.youtube.com/watch?v=tBOyyglxkco",
+          "chars": 95
+        }
+      }
+    },
+    {
+      "id": 3002,
+      "date": "2026-12-24",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Amazon largou Artificial depois do CEO ver o filme sobre Sam Altman da OpenAI",
+      "has_text": true,
+      "url": "https://pt.ign.com/artificial/165778/amazon-largou-artificial-depois-do-ceo-ver-o-filme-sobre-sam-altman-da-openai",
+      "source": "IGN Portugal",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Amazon largou Artificial depois do CEO ver o filme sobre Sam Altman da OpenAI https://pt.ign.com/artificial/165778/amazon-largou-artificial-depois-do-ceo-ver-o-filme-sobre-sam-altman-da-openai",
+          "chars": 101
+        },
+        "bluesky": {
+          "text": "Amazon largou Artificial depois do CEO ver o filme sobre Sam Altman da OpenAI https://pt.ign.com/artificial/165778/amazon-largou-artificial-depois-do-ceo-ver-o-filme-sobre-sam-altman-da-openai",
+          "chars": 192
+        }
+      }
+    },
+    {
+      "id": 2999,
+      "date": "2026-12-24",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": "https://www.reddit.com/r/TrueUnpopularOpinion/comments/1ysnklb/comment/19um7uijfkv1g/",
+      "source": "reddit.com/r/TrueUnpopularOpinion",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": " https://www.reddit.com/r/TrueUnpopularOpinion/comments/1ysnklb/comment/19um7uijfkv1g/",
+          "chars": 24
+        },
+        "bluesky": {
+          "text": " https://www.reddit.com/r/TrueUnpopularOpinion/comments/1ysnklb/comment/19um7uijfkv1g/",
+          "chars": 86
+        }
+      }
+    },
+    {
+      "id": 2997,
+      "date": "2026-12-24",
+      "week_start": "2026-12-21",
+      "person_id": "louis-hyman",
+      "person": "Louis Hyman",
+      "is_ces": true,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2996,
+      "date": "2026-12-24",
+      "week_start": "2026-12-21",
+      "person_id": "louis-hyman",
+      "person": "Louis Hyman",
+      "is_ces": true,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2995,
+      "date": "2026-12-24",
+      "week_start": "2026-12-21",
+      "person_id": "louis-hyman",
+      "person": "Louis Hyman",
+      "is_ces": true,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2994,
+      "date": "2026-12-24",
+      "week_start": "2026-12-21",
+      "person_id": "louis-hyman",
+      "person": "Louis Hyman",
+      "is_ces": true,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2993,
+      "date": "2026-12-24",
+      "week_start": "2026-12-21",
+      "person_id": "louis-hyman",
+      "person": "Louis Hyman",
+      "is_ces": true,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 2992,
+      "date": "2026-12-24",
+      "week_start": "2026-12-21",
+      "person_id": "louis-hyman",
+      "person": "Louis Hyman",
+      "is_ces": true,
+      "title": "Historian Says 1,600-Person Conference Wouldn't Have Happened Without AI",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=1qkfsvf0UwM",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Historian Says 1,600-Person Conference Wouldn't Have Happened Without AI https://www.youtube.com/watch?v=1qkfsvf0UwM",
+          "chars": 96
+        },
+        "bluesky": {
+          "text": "Historian Says 1,600-Person Conference Wouldn't Have Happened Without AI https://www.youtube.com/watch?v=1qkfsvf0UwM",
+          "chars": 116
+        }
+      }
+    },
+    {
+      "id": 2990,
+      "date": "2026-12-24",
+      "week_start": "2026-12-21",
+      "person_id": "sean-carroll",
+      "person": "Sean Carroll",
+      "is_ces": false,
+      "title": "Why Does Time Go Forward? – Sean Carroll | 21st-Century Cosmologists #22",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=acP8yyic6N8",
+      "source": "YouTube",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Why Does Time Go Forward? – Sean Carroll | 21st-Century Cosmologists #22 https://www.youtube.com/watch?v=acP8yyic6N8",
+          "chars": 96
+        },
+        "bluesky": {
+          "text": "Why Does Time Go Forward? – Sean Carroll | 21st-Century Cosmologists #22 https://www.youtube.com/watch?v=acP8yyic6N8",
+          "chars": 116
         }
       }
     },

@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-24T07:05:46-05:00",
+  "generated_at": "2026-12-25T07:05:49-05:00",
   "window": {
     "start": "2026-07-02",
-    "end": "2026-12-24"
+    "end": "2026-12-25"
   },
   "scopes": {
     "all": {
       "totals": {
-        "mentions": 2978,
-        "in_digest": 594,
-        "reach_proxy": 15667,
+        "mentions": 2996,
+        "in_digest": 596,
+        "reach_proxy": 15691,
         "people_covered": 241,
         "people_tracked": 100,
-        "sources": 1106,
+        "sources": 1109,
         "negative": 18
       },
       "deltas": {
@@ -1265,8 +1265,15 @@
         },
         {
           "date": "2026-12-24",
-          "count": 2,
-          "reach": 9,
+          "count": 15,
+          "reach": 23,
+          "in_digest": 2,
+          "observed": true
+        },
+        {
+          "date": "2026-12-25",
+          "count": 5,
+          "reach": 10,
           "in_digest": 1,
           "observed": true
         }
@@ -1599,15 +1606,15 @@
         },
         {
           "week_start": "2026-12-21",
-          "count": 95,
-          "reach": 112,
-          "in_digest": 4,
-          "people": 7,
+          "count": 113,
+          "reach": 136,
+          "in_digest": 6,
+          "people": 8,
           "sentiment": {
             "positive": 2,
             "neutral": 0,
             "negative": 0,
-            "unknown": 93
+            "unknown": 111
           }
         }
       ],
@@ -1615,7 +1622,7 @@
         "positive": 167,
         "neutral": 279,
         "negative": 18,
-        "unknown": 2514
+        "unknown": 2532
       },
       "top_people": [
         {
@@ -1635,15 +1642,15 @@
         {
           "person_id": "anne-applebaum",
           "name": "Anne Applebaum",
-          "count": 188,
-          "reach": 2042,
+          "count": 189,
+          "reach": 2043,
           "is_ces": false
         },
         {
           "person_id": "unknown",
           "name": "unknown",
-          "count": 171,
-          "reach": 204,
+          "count": 179,
+          "reach": 213,
           "is_ces": false
         },
         {
@@ -1692,14 +1699,14 @@
       "top_sources": [
         {
           "source": "Twitter",
-          "count": 457,
-          "reach": 6380,
+          "count": 462,
+          "reach": 6385,
           "is_other": false
         },
         {
           "source": "Youtube",
-          "count": 308,
-          "reach": 317,
+          "count": 311,
+          "reach": 324,
           "is_other": false
         },
         {
@@ -1740,19 +1747,19 @@
         },
         {
           "source": "Other",
-          "count": 1835,
-          "reach": 8532,
+          "count": 1845,
+          "reach": 8544,
           "is_other": true
         }
       ],
       "source_types": [
         {
           "source_type": "online news",
-          "count": 1725
+          "count": 1732
         },
         {
           "source_type": "social network",
-          "count": 557
+          "count": 562
         },
         {
           "source_type": "blog",
@@ -1760,7 +1767,7 @@
         },
         {
           "source_type": "unresolved",
-          "count": 590
+          "count": 596
         }
       ],
       "negative_stories": [
@@ -1811,8 +1818,8 @@
           "positive": 18,
           "neutral": 21,
           "negative": 9,
-          "unknown": 140,
-          "total": 188
+          "unknown": 141,
+          "total": 189
         },
         {
           "row_label": "unknown",
@@ -1821,8 +1828,8 @@
           "positive": 0,
           "neutral": 0,
           "negative": 0,
-          "unknown": 171,
-          "total": 171
+          "unknown": 179,
+          "total": 179
         },
         {
           "row_label": "SNF Agora Institute",
@@ -1911,8 +1918,8 @@
           "positive": 11,
           "neutral": 12,
           "negative": 1,
-          "unknown": 30,
-          "total": 54
+          "unknown": 31,
+          "total": 55
         },
         {
           "row_label": "Sean Carroll",
@@ -1921,8 +1928,18 @@
           "positive": 7,
           "neutral": 14,
           "negative": 1,
-          "unknown": 31,
-          "total": 53
+          "unknown": 32,
+          "total": 54
+        },
+        {
+          "row_label": "Louis Hyman",
+          "person_id": "louis-hyman",
+          "is_ces": true,
+          "positive": 7,
+          "neutral": 13,
+          "negative": 0,
+          "unknown": 20,
+          "total": 40
         },
         {
           "row_label": "Namesake/noise match: Higher Education, Johns Hopkins",
@@ -1953,16 +1970,6 @@
           "negative": 0,
           "unknown": 35,
           "total": 35
-        },
-        {
-          "row_label": "Louis Hyman",
-          "person_id": "louis-hyman",
-          "is_ces": true,
-          "positive": 7,
-          "neutral": 13,
-          "negative": 0,
-          "unknown": 13,
-          "total": 33
         },
         {
           "row_label": "Namesake/noise match: Johns Hopkins, agora",
@@ -4201,16 +4208,16 @@
           "positive": 57,
           "neutral": 170,
           "negative": 6,
-          "unknown": 1492,
-          "total": 1725
+          "unknown": 1499,
+          "total": 1732
         },
         {
           "row_label": "social network",
           "positive": 75,
           "neutral": 86,
           "negative": 1,
-          "unknown": 395,
-          "total": 557
+          "unknown": 400,
+          "total": 562
         },
         {
           "row_label": "blog",
@@ -4225,8 +4232,8 @@
           "positive": 26,
           "neutral": 12,
           "negative": 10,
-          "unknown": 542,
-          "total": 590
+          "unknown": 548,
+          "total": 596
         }
       ],
       "sentiment_examples": {
@@ -6176,9 +6183,9 @@
     },
     "ces": {
       "totals": {
-        "mentions": 209,
+        "mentions": 216,
         "in_digest": 137,
-        "reach_proxy": 404,
+        "reach_proxy": 415,
         "people_covered": 11,
         "people_tracked": 17,
         "sources": 125,
@@ -7434,9 +7441,16 @@
         },
         {
           "date": "2026-12-24",
-          "count": 2,
-          "reach": 9,
+          "count": 8,
+          "reach": 15,
           "in_digest": 1,
+          "observed": true
+        },
+        {
+          "date": "2026-12-25",
+          "count": 1,
+          "reach": 5,
+          "in_digest": 0,
           "observed": true
         }
       ],
@@ -7768,15 +7782,15 @@
         },
         {
           "week_start": "2026-12-21",
-          "count": 5,
-          "reach": 14,
+          "count": 12,
+          "reach": 25,
           "in_digest": 3,
           "people": 3,
           "sentiment": {
             "positive": 1,
             "neutral": 0,
             "negative": 0,
-            "unknown": 4
+            "unknown": 11
           }
         }
       ],
@@ -7784,7 +7798,7 @@
         "positive": 25,
         "neutral": 55,
         "negative": 1,
-        "unknown": 128
+        "unknown": 135
       },
       "top_people": [
         {
@@ -7804,8 +7818,8 @@
         {
           "person_id": "louis-hyman",
           "name": "Louis Hyman",
-          "count": 33,
-          "reach": 58,
+          "count": 40,
+          "reach": 69,
           "is_ces": true
         },
         {
@@ -7861,14 +7875,14 @@
       "top_sources": [
         {
           "source": "Twitter",
-          "count": 26,
-          "reach": 35,
+          "count": 31,
+          "reach": 40,
           "is_other": false
         },
         {
           "source": "Youtube",
-          "count": 18,
-          "reach": 19,
+          "count": 20,
+          "reach": 25,
           "is_other": false
         },
         {
@@ -7921,7 +7935,7 @@
         },
         {
           "source_type": "social network",
-          "count": 36
+          "count": 38
         },
         {
           "source_type": "blog",
@@ -7929,7 +7943,7 @@
         },
         {
           "source_type": "unresolved",
-          "count": 46
+          "count": 51
         }
       ],
       "negative_stories": [
@@ -7963,8 +7977,8 @@
           "positive": 7,
           "neutral": 13,
           "negative": 0,
-          "unknown": 13,
-          "total": 33
+          "unknown": 20,
+          "total": 40
         },
         {
           "row_label": "Steven Teles",
@@ -8061,8 +8075,8 @@
           "positive": 4,
           "neutral": 17,
           "negative": 0,
-          "unknown": 15,
-          "total": 36
+          "unknown": 17,
+          "total": 38
         },
         {
           "row_label": "blog",
@@ -8077,8 +8091,8 @@
           "positive": 5,
           "neutral": 1,
           "negative": 0,
-          "unknown": 40,
-          "total": 46
+          "unknown": 45,
+          "total": 51
         }
       ],
       "sentiment_examples": {
