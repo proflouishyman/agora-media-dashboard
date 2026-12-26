@@ -1,7 +1,50 @@
 {
-  "generated_at": "2026-12-25T07:05:49-05:00",
-  "count": 2996,
+  "generated_at": "2026-12-26T07:05:40-05:00",
+  "count": 3016,
   "stories": [
+    {
+      "id": 3009,
+      "date": "2026-12-26",
+      "week_start": "2026-12-21",
+      "person_id": "louis-hyman",
+      "person": "Louis Hyman",
+      "is_ces": true,
+      "title": "AI is giving people an extreme case of future shock (repeat pickup: forum repost, French podcast)",
+      "has_text": true,
+      "url": "https://igeek.gamer-geek-news.com/@feed/statuses/01MARYBJW5H709PXMQGQTCYT8V",
+      "source": "Forums",
+      "source_type": "forum",
+      "similar_mention_count": 2,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "AI is giving people an extreme case of future shock (repeat pickup: forum repost, French podcast) https://igeek.gamer-geek-news.com/@feed/statuses/01MARYBJW5H709PXMQGQTCYT8V",
+          "chars": 121
+        },
+        "bluesky": {
+          "text": "AI is giving people an extreme case of future shock (repeat pickup: forum repost, French podcast) https://igeek.gamer-geek-news.com/@feed/statuses/01MARYBJW5H709PXMQGQTCYT8V",
+          "chars": 173
+        }
+      }
+    },
+    {
+      "id": 3013,
+      "date": "2026-12-26",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
     {
       "id": 2991,
       "date": "2026-12-25",
@@ -51,6 +94,375 @@
         "bluesky": {
           "text": "A Year of Ugly Lies: 2026 in Review https://www.wnycstudios.org/podcasts/otm/articles/a-year-of-ugly-lies-2026-in-review",
           "chars": 120
+        }
+      }
+    },
+    {
+      "id": 3026,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "330 dias de fila, 25 casas compradas prontas: a cidade que mede o que promete",
+      "has_text": true,
+      "url": "https://www.jornaltribuna.com.br/2026/12/330-dias-de-fila-25-casas-compradas-prontas-a-cidade-que-mede-o-que-promete",
+      "source": "Tribuna Catarinense",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "330 dias de fila, 25 casas compradas prontas: a cidade que mede o que promete https://www.jornaltribuna.com.br/2026/12/330-dias-de-fila-25-casas-compradas-prontas-a-cidade-que-mede-o-que-promete",
+          "chars": 101
+        },
+        "bluesky": {
+          "text": "330 dias de fila, 25 casas compradas prontas: a cidade que mede o que promete https://www.jornaltribuna.com.br/2026/12/330-dias-de-fila-25-casas-compradas-prontas-a-cidade-que-mede-o-que-promete",
+          "chars": 194
+        }
+      }
+    },
+    {
+      "id": 3025,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "David Garfinkel Interview - Copywriting Research That Sells, Part 1 (Copywriter Brain)",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=tuwV87Y9-Es",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "David Garfinkel Interview - Copywriting Research That Sells, Part 1 (Copywriter Brain) https://www.youtube.com/watch?v=tuwV87Y9-Es",
+          "chars": 110
+        },
+        "bluesky": {
+          "text": "David Garfinkel Interview - Copywriting Research That Sells, Part 1 (Copywriter Brain) https://www.youtube.com/watch?v=tuwV87Y9-Es",
+          "chars": 130
+        }
+      }
+    },
+    {
+      "id": 3024,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Disrupted TDP-43 protein interactions trigger ALS-like changes in mice",
+      "has_text": true,
+      "url": "https://medicalxpress.com/news/2026-12-disrupted-tdp-protein-interactions-trigger.html",
+      "source": "Medical Xpress",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Disrupted TDP-43 protein interactions trigger ALS-like changes in mice https://medicalxpress.com/news/2026-12-disrupted-tdp-protein-interactions-trigger.html",
+          "chars": 94
+        },
+        "bluesky": {
+          "text": "Disrupted TDP-43 protein interactions trigger ALS-like changes in mice https://medicalxpress.com/news/2026-12-disrupted-tdp-protein-interactions-trigger.html",
+          "chars": 157
+        }
+      }
+    },
+    {
+      "id": 3023,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "2026: The Year the Question Changed",
+      "has_text": true,
+      "url": "https://michellekassorla.substack.com/p/2026-the-year-the-question-changed",
+      "source": "Substack",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "2026: The Year the Question Changed https://michellekassorla.substack.com/p/2026-the-year-the-question-changed",
+          "chars": 59
+        },
+        "bluesky": {
+          "text": "2026: The Year the Question Changed https://michellekassorla.substack.com/p/2026-the-year-the-question-changed",
+          "chars": 110
+        }
+      }
+    },
+    {
+      "id": 3022,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Em seu último aniversário, Clint Eastwood foi alvo de Fake News com foto manipulada com IA",
+      "has_text": true,
+      "url": "https://diariodopiaui.com.br/em-seu-ultimo-aniversario-clint-eastwood-foi-alvo-de-fake-news-com-foto-manipulada-com-ia/",
+      "source": "Diário do Piauí",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Em seu último aniversário, Clint Eastwood foi alvo de Fake News com foto manipulada com IA https://diariodopiaui.com.br/em-seu-ultimo-aniversario-clint-eastwood-foi-alvo-de-fake-news-com-foto-manipulada-com-ia/",
+          "chars": 114
+        },
+        "bluesky": {
+          "text": "Em seu último aniversário, Clint Eastwood foi alvo de Fake News com foto manipulada com IA https://diariodopiaui.com.br/em-seu-ultimo-aniversario-clint-eastwood-foi-alvo-de-fake-news-com-foto-manipulada-com-ia/",
+          "chars": 210
+        }
+      }
+    },
+    {
+      "id": 3021,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3020,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3019,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3018,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3017,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3016,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3015,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3014,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3012,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3011,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3010,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3008,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "snf-agora-institute",
+      "person": "SNF Agora Institute",
+      "is_ces": false,
+      "title": "Video Podcast- Does Gen Z Want Socialism?",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=zJK-eRdXKc0",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Video Podcast- Does Gen Z Want Socialism? https://www.youtube.com/watch?v=zJK-eRdXKc0",
+          "chars": 65
+        },
+        "bluesky": {
+          "text": "Video Podcast- Does Gen Z Want Socialism? https://www.youtube.com/watch?v=zJK-eRdXKc0",
+          "chars": 85
+        }
+      }
+    },
+    {
+      "id": 3007,
+      "date": "2026-12-25",
+      "week_start": "2026-12-21",
+      "person_id": "eliot-cohen",
+      "person": "Eliot Cohen",
+      "is_ces": false,
+      "title": "My Review of Eliot Cohen's \"The Strategist: How to Think about War and Politics\"",
+      "has_text": true,
+      "url": "https://shulmaven.blogspot.com/2026/12/my-review-of-eliot-cohens-strategist.html",
+      "source": "Shulmaven",
+      "source_type": "blog",
+      "similar_mention_count": 1,
+      "entity_sentiment": "positive",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "My Review of Eliot Cohen's \"The Strategist: How to Think about War and Politics\" https://shulmaven.blogspot.com/2026/12/my-review-of-eliot-cohens-strategist.html",
+          "chars": 104
+        },
+        "bluesky": {
+          "text": "My Review of Eliot Cohen's \"The Strategist: How to Think about War and Politics\" https://shulmaven.blogspot.com/2026/12/my-review-of-eliot-cohens-strategist.html",
+          "chars": 161
         }
       }
     },
