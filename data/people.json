@@ -221,29 +221,29 @@
     "photo_url": null,
     "categories": [],
     "is_ces": false,
-    "mentions_total": 193,
+    "mentions_total": 201,
     "mentions_in_digest": 0,
-    "reach_proxy": 227,
+    "reach_proxy": 235,
     "first_mention_date": "2026-09-14",
-    "last_mention_date": "2026-12-26",
+    "last_mention_date": "2026-12-27",
     "sentiment": {
       "positive": 0,
       "neutral": 0,
       "negative": 0,
-      "unknown": 193
+      "unknown": 201
     },
     "top_sources": [
       {
         "source": "Twitter",
-        "count": 32
+        "count": 36
+      },
+      {
+        "source": "Youtube",
+        "count": 17
       },
       {
         "source": "Yahoo! News",
         "count": 15
-      },
-      {
-        "source": "Youtube",
-        "count": 14
       },
       {
         "source": "Medical Xpress",
@@ -312,8 +312,8 @@
       },
       {
         "week_start": "2026-12-21",
-        "count": 84,
-        "reach": 90
+        "count": 92,
+        "reach": 98
       }
     ]
   },
@@ -329,21 +329,21 @@
       "Continuing Faculty + Fellows"
     ],
     "is_ces": false,
-    "mentions_total": 192,
+    "mentions_total": 193,
     "mentions_in_digest": 69,
-    "reach_proxy": 2046,
+    "reach_proxy": 2047,
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-25",
+    "last_mention_date": "2026-12-26",
     "sentiment": {
       "positive": 18,
       "neutral": 21,
       "negative": 9,
-      "unknown": 144
+      "unknown": 145
     },
     "top_sources": [
       {
         "source": "Twitter",
-        "count": 66
+        "count": 67
       },
       {
         "source": "Substack",
@@ -420,8 +420,8 @@
       },
       {
         "week_start": "2026-12-21",
-        "count": 29,
-        "reach": 32
+        "count": 30,
+        "reach": 33
       }
     ]
   },
@@ -1509,16 +1509,16 @@
       "Core Faculty"
     ],
     "is_ces": true,
-    "mentions_total": 41,
+    "mentions_total": 42,
     "mentions_in_digest": 19,
-    "reach_proxy": 71,
+    "reach_proxy": 73,
     "first_mention_date": "2026-07-10",
     "last_mention_date": "2026-12-26",
     "sentiment": {
       "positive": 7,
       "neutral": 13,
       "negative": 0,
-      "unknown": 21
+      "unknown": 22
     },
     "top_sources": [
       {
@@ -1600,8 +1600,8 @@
       },
       {
         "week_start": "2026-12-21",
-        "count": 10,
-        "reach": 22
+        "count": 11,
+        "reach": 24
       }
     ]
   },
