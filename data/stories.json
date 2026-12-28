@@ -1,7 +1,448 @@
 {
-  "generated_at": "2026-12-27T07:04:57-05:00",
-  "count": 3026,
+  "generated_at": "2026-12-28T07:05:25-05:00",
+  "count": 3045,
   "stories": [
+    {
+      "id": 3039,
+      "date": "2026-12-28",
+      "week_start": "2026-12-28",
+      "person_id": "henry-farrell",
+      "person": "Henry Farrell",
+      "is_ces": true,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 3,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3043,
+      "date": "2026-12-28",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Brasil extradita suposto espião russo em troca por libertação de Lelê Villar",
+      "has_text": true,
+      "url": "https://www.bloomberglinea.com.br/brasil/brasil-extradita-suposto-espiao-russo-em-troca-por-libertacao-de-lele-villar/",
+      "source": "Bloomberg Línea",
+      "source_type": "online news",
+      "similar_mention_count": 2,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Brasil extradita suposto espião russo em troca por libertação de Lelê Villar https://www.bloomberglinea.com.br/brasil/brasil-extradita-suposto-espiao-russo-em-troca-por-libertacao-de-lele-villar/",
+          "chars": 100
+        },
+        "bluesky": {
+          "text": "Brasil extradita suposto espião russo em troca por libertação de Lelê Villar https://www.bloomberglinea.com.br/brasil/brasil-extradita-suposto-espiao-russo-em-troca-por-libertacao-de-lele-villar/",
+          "chars": 195
+        }
+      }
+    },
+    {
+      "id": 3046,
+      "date": "2026-12-28",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "The Adult Learner Is the New Majority. Higher Education Hasn’t Fully Caught Up [Year in Review]",
+      "has_text": true,
+      "url": "https://evolllution.com/the-adult-learner-is-the-new-majority.-higher-education-hasnt-fully-caught-up-year-in-review",
+      "source": "The EvoLLLution",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "The Adult Learner Is the New Majority. Higher Education Hasn’t Fully Caught Up [Year in Review] https://evolllution.com/the-adult-learner-is-the-new-majority.-higher-education-hasnt-fully-caught-up-year-in-review",
+          "chars": 119
+        },
+        "bluesky": {
+          "text": "The Adult Learner Is the New Majority. Higher Education Hasn’t Fully Caught Up [Year in Review] https://evolllution.com/the-adult-learner-is-the-new-majority.-higher-education-hasnt-fully-caught-up-year-in-review",
+          "chars": 212
+        }
+      }
+    },
+    {
+      "id": 3045,
+      "date": "2026-12-28",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "🗺️ Cartô #180: Pode entrar, 2027 | 28 de dezembro a 3 de janeiro",
+      "has_text": true,
+      "url": "https://cartograma.substack.com/p/carto-180",
+      "source": "Substack",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "🗺️ Cartô #180: Pode entrar, 2027 | 28 de dezembro a 3 de janeiro https://cartograma.substack.com/p/carto-180",
+          "chars": 88
+        },
+        "bluesky": {
+          "text": "🗺️ Cartô #180: Pode entrar, 2027 | 28 de dezembro a 3 de janeiro https://cartograma.substack.com/p/carto-180",
+          "chars": 108
+        }
+      }
+    },
+    {
+      "id": 3044,
+      "date": "2026-12-28",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Google bloqueia a ajuda do Gemini para quebrar a criptografia",
+      "has_text": true,
+      "url": "https://pt.cryptonomist.ch/2026/12/28/google-bloqueia-a-ajuda-do-gemini-para-quebrar-a-criptografia/",
+      "source": "The Cryptonomist",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Google bloqueia a ajuda do Gemini para quebrar a criptografia https://pt.cryptonomist.ch/2026/12/28/google-bloqueia-a-ajuda-do-gemini-para-quebrar-a-criptografia/",
+          "chars": 85
+        },
+        "bluesky": {
+          "text": "Google bloqueia a ajuda do Gemini para quebrar a criptografia https://pt.cryptonomist.ch/2026/12/28/google-bloqueia-a-ajuda-do-gemini-para-quebrar-a-criptografia/",
+          "chars": 162
+        }
+      }
+    },
+    {
+      "id": 3040,
+      "date": "2026-12-27",
+      "week_start": "2026-12-21",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 3,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3037,
+      "date": "2026-12-27",
+      "week_start": "2026-12-21",
+      "person_id": "yuen-yuen-ang",
+      "person": "Yuen Yuen Ang",
+      "is_ces": true,
+      "title": "Why China Is Repeating America's 1870s Boom and Crash | Yuen Yuen Ang",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=XSEPyRJmzWE",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 2,
+      "entity_sentiment": "positive",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Why China Is Repeating America's 1870s Boom and Crash | Yuen Yuen Ang https://www.youtube.com/watch?v=XSEPyRJmzWE",
+          "chars": 93
+        },
+        "bluesky": {
+          "text": "Why China Is Repeating America's 1870s Boom and Crash | Yuen Yuen Ang https://www.youtube.com/watch?v=XSEPyRJmzWE",
+          "chars": 113
+        }
+      }
+    },
+    {
+      "id": 3055,
+      "date": "2026-12-27",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Blade, Selene e Lestat: filmes de vampiros para cada tipo de fã",
+      "has_text": true,
+      "url": "https://www.uol.com.br/play/colunas/uol-play/2026/12/27/blade-selene-e-lestat-filmes-de-vampiros-para-cada-tipo-de-fa.htm",
+      "source": "UOL ",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Blade, Selene e Lestat: filmes de vampiros para cada tipo de fã https://www.uol.com.br/play/colunas/uol-play/2026/12/27/blade-selene-e-lestat-filmes-de-vampiros-para-cada-tipo-de-fa.htm",
+          "chars": 87
+        },
+        "bluesky": {
+          "text": "Blade, Selene e Lestat: filmes de vampiros para cada tipo de fã https://www.uol.com.br/play/colunas/uol-play/2026/12/27/blade-selene-e-lestat-filmes-de-vampiros-para-cada-tipo-de-fa.htm",
+          "chars": 185
+        }
+      }
+    },
+    {
+      "id": 3054,
+      "date": "2026-12-27",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Cultivating a Better Civic Education",
+      "has_text": true,
+      "url": "https://kirkcenter.org/reviews/cultivating-a-better-civic-education/",
+      "source": "University Bookman",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Cultivating a Better Civic Education https://kirkcenter.org/reviews/cultivating-a-better-civic-education/",
+          "chars": 60
+        },
+        "bluesky": {
+          "text": "Cultivating a Better Civic Education https://kirkcenter.org/reviews/cultivating-a-better-civic-education/",
+          "chars": 105
+        }
+      }
+    },
+    {
+      "id": 3053,
+      "date": "2026-12-27",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": null,
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3052,
+      "date": "2026-12-27",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Elias Zerhouni at the APN: Rallying global talent to build the Algeria of tomorrow",
+      "has_text": true,
+      "url": "https://www.jeune-independant.net/en/2026/12/27/elias-zerhouni-at-the-apn-rallying-global-talent-to-build-the-algeria-of-tomorrow/",
+      "source": "Le Jeune Independant",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Elias Zerhouni at the APN: Rallying global talent to build the Algeria of tomorrow https://www.jeune-independant.net/en/2026/12/27/elias-zerhouni-at-the-apn-rallying-global-talent-to-build-the-algeria-of-tomorrow/",
+          "chars": 106
+        },
+        "bluesky": {
+          "text": "Elias Zerhouni at the APN: Rallying global talent to build the Algeria of tomorrow https://www.jeune-independant.net/en/2026/12/27/elias-zerhouni-at-the-apn-rallying-global-talent-to-build-the-algeria-of-tomorrow/",
+          "chars": 213
+        }
+      }
+    },
+    {
+      "id": 3051,
+      "date": "2026-12-27",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "O nome que o mundo nos toma: uma leitura filosófica de A Viagem de Chihiro",
+      "has_text": true,
+      "url": "https://williamfrezze.blogspot.com/2026/12/o-nome-que-o-mundo-nos-toma-viagem-de-chihiro.html",
+      "source": "William Frezze | Blog Pessoal",
+      "source_type": "blog",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "O nome que o mundo nos toma: uma leitura filosófica de A Viagem de Chihiro https://williamfrezze.blogspot.com/2026/12/o-nome-que-o-mundo-nos-toma-viagem-de-chihiro.html",
+          "chars": 98
+        },
+        "bluesky": {
+          "text": "O nome que o mundo nos toma: uma leitura filosófica de A Viagem de Chihiro https://williamfrezze.blogspot.com/2026/12/o-nome-que-o-mundo-nos-toma-viagem-de-chihiro.html",
+          "chars": 168
+        }
+      }
+    },
+    {
+      "id": 3050,
+      "date": "2026-12-27",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "A billion reasons to be proud of the UW",
+      "has_text": true,
+      "url": "https://magazine.washington.edu/a-billion-reasons-to-be-proud-of-the-uw/",
+      "source": "University of Washington Magazine",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "A billion reasons to be proud of the UW https://magazine.washington.edu/a-billion-reasons-to-be-proud-of-the-uw/",
+          "chars": 63
+        },
+        "bluesky": {
+          "text": "A billion reasons to be proud of the UW https://magazine.washington.edu/a-billion-reasons-to-be-proud-of-the-uw/",
+          "chars": 112
+        }
+      }
+    },
+    {
+      "id": 3049,
+      "date": "2026-12-27",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Fouad Ajami, ’69, ’73, is a trusted voice on Middle East politics",
+      "has_text": true,
+      "url": "https://magazine.washington.edu/fouad-ajami-69-73-is-a-trusted-voice-on-middle-east-politics/",
+      "source": "University of Washington Magazine",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Fouad Ajami, ’69, ’73, is a trusted voice on Middle East politics https://magazine.washington.edu/fouad-ajami-69-73-is-a-trusted-voice-on-middle-east-politics/",
+          "chars": 89
+        },
+        "bluesky": {
+          "text": "Fouad Ajami, ’69, ’73, is a trusted voice on Middle East politics https://magazine.washington.edu/fouad-ajami-69-73-is-a-trusted-voice-on-middle-east-politics/",
+          "chars": 159
+        }
+      }
+    },
+    {
+      "id": 3048,
+      "date": "2026-12-27",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "UW research funding reaches an all-time high",
+      "has_text": true,
+      "url": "https://magazine.washington.edu/uw-research-funding-reaches-an-all-time-high/",
+      "source": "University of Washington Magazine",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "UW research funding reaches an all-time high https://magazine.washington.edu/uw-research-funding-reaches-an-all-time-high/",
+          "chars": 68
+        },
+        "bluesky": {
+          "text": "UW research funding reaches an all-time high https://magazine.washington.edu/uw-research-funding-reaches-an-all-time-high/",
+          "chars": 122
+        }
+      }
+    },
+    {
+      "id": 3047,
+      "date": "2026-12-27",
+      "week_start": "2026-12-21",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "UW tries new approaches to attract graduate students",
+      "has_text": true,
+      "url": "https://magazine.washington.edu/uw-tries-new-approaches-to-attract-graduate-students/",
+      "source": "University of Washington Magazine",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "UW tries new approaches to attract graduate students https://magazine.washington.edu/uw-tries-new-approaches-to-attract-graduate-students/",
+          "chars": 76
+        },
+        "bluesky": {
+          "text": "UW tries new approaches to attract graduate students https://magazine.washington.edu/uw-tries-new-approaches-to-attract-graduate-students/",
+          "chars": 138
+        }
+      }
+    },
+    {
+      "id": 3041,
+      "date": "2026-12-27",
+      "week_start": "2026-12-21",
+      "person_id": "dan-honig",
+      "person": "Dan Honig",
+      "is_ces": false,
+      "title": "Big Tech Has Undermined Democracy. Here’s How to Reverse the Trend. (re-index of 2026-11-27 story, already in digest)",
+      "has_text": true,
+      "url": "https://foreignpolicy.com/2026/11/27/big-tech-ai-democracy-erosion-public-trust-institutions-donald-trump/",
+      "source": "Foreign Policy",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Big Tech Has Undermined Democracy. Here’s How to Reverse the Trend. (re-index of 2026-11-27 story, already in digest) https://foreignpolicy.com/2026/11/27/big-tech-ai-democracy-erosion-public-trust-institutions-donald-trump/",
+          "chars": 141
+        },
+        "bluesky": {
+          "text": "Big Tech Has Undermined Democracy. Here’s How to Reverse the Trend. (re-index of 2026-11-27 story, already in digest) https://foreignpolicy.com/2026/11/27/big-tech-ai-democracy-erosion-public-trust-institutions-donald-trump/",
+          "chars": 224
+        }
+      }
+    },
+    {
+      "id": 3038,
+      "date": "2026-12-27",
+      "week_start": "2026-12-21",
+      "person_id": "andrew-perrin",
+      "person": "Andrew Perrin",
+      "is_ces": false,
+      "title": "Sciences sociales – Une IA classe à gauche près de 90 % des 180 311 résumés de recherche qu’elle juge politiques",
+      "has_text": true,
+      "url": "https://www.fdesouche.com/2026/12/27/sciences-sociales-ia-orientation-politique-gauche-james-manzi/",
+      "source": "Fdesouche",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "neutral",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Sciences sociales – Une IA classe à gauche près de 90 % des 180 311 résumés de recherche qu’elle juge politiques https://www.fdesouche.com/2026/12/27/sciences-sociales-ia-orientation-politique-gauche-james-manzi/",
+          "chars": 136
+        },
+        "bluesky": {
+          "text": "Sciences sociales – Une IA classe à gauche près de 90 % des 180 311 résumés de recherche qu’elle juge politiques https://www.fdesouche.com/2026/12/27/sciences-sociales-ia-orientation-politique-gauche-james-manzi/",
+          "chars": 212
+        }
+      }
+    },
     {
       "id": 3027,
       "date": "2026-12-27",
@@ -68,6 +509,32 @@
         "bluesky": {
           "text": "AI is giving people an extreme case of future shock (repeat pickup: forum repost, French podcast) https://igeek.gamer-geek-news.com/@feed/statuses/01MARYBJW5H709PXMQGQTCYT8V",
           "chars": 173
+        }
+      }
+    },
+    {
+      "id": 3042,
+      "date": "2026-12-26",
+      "week_start": "2026-12-21",
+      "person_id": "louis-hyman",
+      "person": "Louis Hyman",
+      "is_ces": true,
+      "title": "Claude Organized A 1,600-Person Conference #Shorts (repeat AI-news-channel pickup)",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=tGq_nDKv4AQ",
+      "source": "YouTube (AINEWS5Minutes)",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Claude Organized A 1,600-Person Conference #Shorts (repeat AI-news-channel pickup) https://www.youtube.com/watch?v=tGq_nDKv4AQ",
+          "chars": 106
+        },
+        "bluesky": {
+          "text": "Claude Organized A 1,600-Person Conference #Shorts (repeat AI-news-channel pickup) https://www.youtube.com/watch?v=tGq_nDKv4AQ",
+          "chars": 126
         }
       }
     },
