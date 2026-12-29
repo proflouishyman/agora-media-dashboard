@@ -221,29 +221,29 @@
     "photo_url": null,
     "categories": [],
     "is_ces": false,
-    "mentions_total": 214,
+    "mentions_total": 223,
     "mentions_in_digest": 0,
-    "reach_proxy": 249,
+    "reach_proxy": 259,
     "first_mention_date": "2026-09-14",
-    "last_mention_date": "2026-12-28",
+    "last_mention_date": "2026-12-29",
     "sentiment": {
       "positive": 0,
       "neutral": 0,
       "negative": 0,
-      "unknown": 214
+      "unknown": 223
     },
     "top_sources": [
       {
         "source": "Twitter",
-        "count": 37
+        "count": 38
       },
       {
         "source": "Youtube",
-        "count": 17
+        "count": 18
       },
       {
         "source": "Yahoo! News",
-        "count": 15
+        "count": 16
       },
       {
         "source": "Substack",
@@ -312,8 +312,8 @@
       },
       {
         "week_start": "2026-12-28",
-        "count": 4,
-        "reach": 5
+        "count": 13,
+        "reach": 15
       }
     ]
   },
@@ -543,14 +543,14 @@
       "Core Faculty"
     ],
     "is_ces": false,
-    "mentions_total": 87,
-    "mentions_in_digest": 26,
-    "reach_proxy": 430,
+    "mentions_total": 88,
+    "mentions_in_digest": 27,
+    "reach_proxy": 432,
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-17",
+    "last_mention_date": "2026-12-28",
     "sentiment": {
       "positive": 15,
-      "neutral": 8,
+      "neutral": 9,
       "negative": 0,
       "unknown": 64
     },
@@ -560,11 +560,11 @@
         "count": 53
       },
       {
-        "source": "YouTube",
-        "count": 4
+        "source": "Youtube",
+        "count": 5
       },
       {
-        "source": "Youtube",
+        "source": "YouTube",
         "count": 4
       },
       {
@@ -634,8 +634,8 @@
       },
       {
         "week_start": "2026-12-28",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 2
       }
     ]
   },
@@ -651,21 +651,21 @@
       "Core Faculty"
     ],
     "is_ces": true,
-    "mentions_total": 81,
-    "mentions_in_digest": 56,
-    "reach_proxy": 133,
+    "mentions_total": 83,
+    "mentions_in_digest": 58,
+    "reach_proxy": 136,
     "first_mention_date": "2026-07-04",
     "last_mention_date": "2026-12-28",
     "sentiment": {
       "positive": 5,
-      "neutral": 19,
+      "neutral": 20,
       "negative": 1,
-      "unknown": 56
+      "unknown": 57
     },
     "top_sources": [
       {
         "source": "Youtube",
-        "count": 13
+        "count": 14
       },
       {
         "source": "The New York Times",
@@ -742,8 +742,8 @@
       },
       {
         "week_start": "2026-12-28",
-        "count": 1,
-        "reach": 3
+        "count": 3,
+        "reach": 6
       }
     ]
   },
@@ -2255,16 +2255,16 @@
     "photo_url": null,
     "categories": [],
     "is_ces": false,
-    "mentions_total": 28,
+    "mentions_total": 29,
     "mentions_in_digest": 17,
-    "reach_proxy": 36,
+    "reach_proxy": 37,
     "first_mention_date": "2026-08-01",
-    "last_mention_date": "2026-12-25",
+    "last_mention_date": "2026-12-28",
     "sentiment": {
       "positive": 6,
       "neutral": 9,
       "negative": 0,
-      "unknown": 13
+      "unknown": 14
     },
     "top_sources": [
       {
@@ -2280,11 +2280,11 @@
         "count": 3
       },
       {
-        "source": "A L'Encontre",
-        "count": 1
+        "source": "Twitter",
+        "count": 2
       },
       {
-        "source": "Bambaram di Padida",
+        "source": "A L'Encontre",
         "count": 1
       }
     ],
@@ -2346,8 +2346,8 @@
       },
       {
         "week_start": "2026-12-28",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       }
     ]
   },
@@ -2363,16 +2363,16 @@
       "Continuing Faculty + Fellows"
     ],
     "is_ces": false,
-    "mentions_total": 27,
-    "mentions_in_digest": 14,
-    "reach_proxy": 47,
+    "mentions_total": 28,
+    "mentions_in_digest": 15,
+    "reach_proxy": 48,
     "first_mention_date": "2026-08-12",
-    "last_mention_date": "2026-12-14",
+    "last_mention_date": "2026-12-28",
     "sentiment": {
       "positive": 5,
       "neutral": 1,
       "negative": 0,
-      "unknown": 21
+      "unknown": 22
     },
     "top_sources": [
       {
@@ -2454,8 +2454,8 @@
       },
       {
         "week_start": "2026-12-28",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       }
     ]
   },

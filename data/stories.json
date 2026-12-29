@@ -1,7 +1,59 @@
 {
-  "generated_at": "2026-12-28T07:05:25-05:00",
-  "count": 3045,
+  "generated_at": "2026-12-29T07:05:16-05:00",
+  "count": 3059,
   "stories": [
+    {
+      "id": 3057,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "A U.S. Higher Education Journey: From Serendipity to the Fight for Transformative Oncology Therapies",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=CBZgTXQPJqg",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "A U.S. Higher Education Journey: From Serendipity to the Fight for Transformative Oncology Therapies https://www.youtube.com/watch?v=CBZgTXQPJqg",
+          "chars": 124
+        },
+        "bluesky": {
+          "text": "A U.S. Higher Education Journey: From Serendipity to the Fight for Transformative Oncology Therapies https://www.youtube.com/watch?v=CBZgTXQPJqg",
+          "chars": 144
+        }
+      }
+    },
+    {
+      "id": 3056,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "De \"Legend of Zelda\" a \"Star Wars\" e \"Frozen\": os filmes a não perder em 2027",
+      "has_text": true,
+      "url": "https://sapo.pt/artigo/de-legend-of-zelda-a-star-wars-e-frozen-os-filmes-a-nao-perder-em-2027-6b19531ffe173f2a741fac55",
+      "source": "SAPO",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "De \"Legend of Zelda\" a \"Star Wars\" e \"Frozen\": os filmes a não perder em 2027 https://sapo.pt/artigo/de-legend-of-zelda-a-star-wars-e-frozen-os-filmes-a-nao-perder-em-2027-6b19531ffe173f2a741fac55",
+          "chars": 101
+        },
+        "bluesky": {
+          "text": "De \"Legend of Zelda\" a \"Star Wars\" e \"Frozen\": os filmes a não perder em 2027 https://sapo.pt/artigo/de-legend-of-zelda-a-star-wars-e-frozen-os-filmes-a-nao-perder-em-2027-6b19531ffe173f2a741fac55",
+          "chars": 196
+        }
+      }
+    },
     {
       "id": 3039,
       "date": "2026-12-28",
@@ -18,6 +70,84 @@
       "entity_sentiment": "unknown",
       "in_digest": false,
       "share": null
+    },
+    {
+      "id": 3069,
+      "date": "2026-12-28",
+      "week_start": "2026-12-28",
+      "person_id": "hahrie-han",
+      "person": "Hahrie Han",
+      "is_ces": false,
+      "title": "Who Decides AI’s Future: Big Tech or the People?",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=Lz8aV4o3iwg",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 2,
+      "entity_sentiment": "neutral",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Who Decides AI’s Future: Big Tech or the People? https://www.youtube.com/watch?v=Lz8aV4o3iwg",
+          "chars": 72
+        },
+        "bluesky": {
+          "text": "Who Decides AI’s Future: Big Tech or the People? https://www.youtube.com/watch?v=Lz8aV4o3iwg",
+          "chars": 92
+        }
+      }
+    },
+    {
+      "id": 3068,
+      "date": "2026-12-28",
+      "week_start": "2026-12-28",
+      "person_id": "henry-farrell",
+      "person": "Henry Farrell",
+      "is_ces": true,
+      "title": "Who Decides AI’s Future: Big Tech or the People?",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=Lz8aV4o3iwg",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 2,
+      "entity_sentiment": "neutral",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Who Decides AI’s Future: Big Tech or the People? https://www.youtube.com/watch?v=Lz8aV4o3iwg",
+          "chars": 72
+        },
+        "bluesky": {
+          "text": "Who Decides AI’s Future: Big Tech or the People? https://www.youtube.com/watch?v=Lz8aV4o3iwg",
+          "chars": 92
+        }
+      }
+    },
+    {
+      "id": 3066,
+      "date": "2026-12-28",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Receita de semicondutores deve saltar 65% e chegar a US$ 2,9 trilhões em 2027",
+      "has_text": true,
+      "url": "https://itforum.com.br/noticias/receita-de-semicondutores-deve-saltar-65/",
+      "source": "IT Forum",
+      "source_type": "online news",
+      "similar_mention_count": 2,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Receita de semicondutores deve saltar 65% e chegar a US$ 2,9 trilhões em 2027 https://itforum.com.br/noticias/receita-de-semicondutores-deve-saltar-65/",
+          "chars": 101
+        },
+        "bluesky": {
+          "text": "Receita de semicondutores deve saltar 65% e chegar a US$ 2,9 trilhões em 2027 https://itforum.com.br/noticias/receita-de-semicondutores-deve-saltar-65/",
+          "chars": 151
+        }
+      }
     },
     {
       "id": 3043,
@@ -42,6 +172,222 @@
         "bluesky": {
           "text": "Brasil extradita suposto espião russo em troca por libertação de Lelê Villar https://www.bloomberglinea.com.br/brasil/brasil-extradita-suposto-espiao-russo-em-troca-por-libertacao-de-lele-villar/",
           "chars": 195
+        }
+      }
+    },
+    {
+      "id": 3067,
+      "date": "2026-12-28",
+      "week_start": "2026-12-28",
+      "person_id": "henry-farrell",
+      "person": "Henry Farrell",
+      "is_ces": true,
+      "title": "Henry Farrell says Nvidia chip smuggling will put export controls on Congress's January agenda",
+      "has_text": true,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXcXBzTXFCRi1ZUkZJejNnSHU1NUswaWJOek5MZ3ZCbzlRUzVsRzZkSFNwQS1JNWY3LUpXbU5GbGtaNE9KQkV4cTVWczhLVlprRnVrVU92VnZBZ1U?oc=5",
+      "source": "BigGo Finance",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Henry Farrell says Nvidia chip smuggling will put export controls on Congress's January agenda https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXcXBzTXFCRi1ZUkZJejNnSHU1NUswaWJOek5MZ3ZCbzlRUzVsRzZkSFNwQS1JNWY3LUpXbU5GbGtaNE9KQkV4cTVWczhLVlprRnVrVU92VnZBZ1U?oc=5",
+          "chars": 118
+        },
+        "bluesky": {
+          "text": "Henry Farrell says Nvidia chip smuggling will put export controls on Congress's January agenda https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXcXBzTXFCRi1ZUkZJejNnSHU1NUswaWJOek5MZ3ZCbzlRUzVsRzZkSFNwQS1JNWY3LUpXbU5GbGtaNE9KQkV4cTVWczhLVlprRnVrVU92VnZBZ1U?oc=5",
+          "chars": 264
+        }
+      }
+    },
+    {
+      "id": 3065,
+      "date": "2026-12-28",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "2026 Perspectives: Christie Henry, Director, Princeton University Press",
+      "has_text": true,
+      "url": "https://publishingperspectives.com/2026/12/2026-perspectives-christie-henry-director-princeton-university-press/",
+      "source": "Publishing Perspectives",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "2026 Perspectives: Christie Henry, Director, Princeton University Press https://publishingperspectives.com/2026/12/2026-perspectives-christie-henry-director-princeton-university-press/",
+          "chars": 95
+        },
+        "bluesky": {
+          "text": "2026 Perspectives: Christie Henry, Director, Princeton University Press https://publishingperspectives.com/2026/12/2026-perspectives-christie-henry-director-princeton-university-press/",
+          "chars": 184
+        }
+      }
+    },
+    {
+      "id": 3064,
+      "date": "2026-12-28",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3063,
+      "date": "2026-12-28",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Cera na corrente: como um lubrificante seco pode funcionar melhor que o óleo?",
+      "has_text": true,
+      "url": "https://revistaciclosul.com.br/2026/12/28/cera-na-corrente/",
+      "source": "Revista Ciclo Sul",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Cera na corrente: como um lubrificante seco pode funcionar melhor que o óleo? https://revistaciclosul.com.br/2026/12/28/cera-na-corrente/",
+          "chars": 101
+        },
+        "bluesky": {
+          "text": "Cera na corrente: como um lubrificante seco pode funcionar melhor que o óleo? https://revistaciclosul.com.br/2026/12/28/cera-na-corrente/",
+          "chars": 137
+        }
+      }
+    },
+    {
+      "id": 3062,
+      "date": "2026-12-28",
+      "week_start": "2026-12-28",
+      "person_id": "eliot-cohen",
+      "person": "Eliot Cohen",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3061,
+      "date": "2026-12-28",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "One dead, one hospitalized after Township of Hamilton crash",
+      "has_text": true,
+      "url": "https://www.yahoo.com/news/articles/one-dead-one-hospitalized-township-205340018.html",
+      "source": "Yahoo! News",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "One dead, one hospitalized after Township of Hamilton crash https://www.yahoo.com/news/articles/one-dead-one-hospitalized-township-205340018.html",
+          "chars": 83
+        },
+        "bluesky": {
+          "text": "One dead, one hospitalized after Township of Hamilton crash https://www.yahoo.com/news/articles/one-dead-one-hospitalized-township-205340018.html",
+          "chars": 145
+        }
+      }
+    },
+    {
+      "id": 3060,
+      "date": "2026-12-28",
+      "week_start": "2026-12-28",
+      "person_id": "peter-pomerantsev",
+      "person": "Peter Pomerantsev",
+      "is_ces": false,
+      "title": "Literackie podsumowanie 2026 roku",
+      "has_text": true,
+      "url": "https://kulturaliberalna.pl/2026/12/29/literackie-podsumowanie-2026/",
+      "source": "Kultura Liberalna",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Literackie podsumowanie 2026 roku https://kulturaliberalna.pl/2026/12/29/literackie-podsumowanie-2026/",
+          "chars": 57
+        },
+        "bluesky": {
+          "text": "Literackie podsumowanie 2026 roku https://kulturaliberalna.pl/2026/12/29/literackie-podsumowanie-2026/",
+          "chars": 102
+        }
+      }
+    },
+    {
+      "id": 3059,
+      "date": "2026-12-28",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Important: It is pronounced in specific progressive academic and urban hubs",
+      "has_text": true,
+      "url": "https://positivepoems.blogspot.com/2026/12/important-it-is-pronounced-in-specific.html",
+      "source": "Mostly",
+      "source_type": "blog",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Important: It is pronounced in specific progressive academic and urban hubs https://positivepoems.blogspot.com/2026/12/important-it-is-pronounced-in-specific.html",
+          "chars": 99
+        },
+        "bluesky": {
+          "text": "Important: It is pronounced in specific progressive academic and urban hubs https://positivepoems.blogspot.com/2026/12/important-it-is-pronounced-in-specific.html",
+          "chars": 162
+        }
+      }
+    },
+    {
+      "id": 3058,
+      "date": "2026-12-28",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Thomas Woodrow Wilson (Pinterest pin)",
+      "has_text": true,
+      "url": "https://ie.pinterest.com/pin/729935052161786260/",
+      "source": "Pinterest",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Thomas Woodrow Wilson (Pinterest pin) https://ie.pinterest.com/pin/729935052161786260/",
+          "chars": 61
+        },
+        "bluesky": {
+          "text": "Thomas Woodrow Wilson (Pinterest pin) https://ie.pinterest.com/pin/729935052161786260/",
+          "chars": 86
         }
       }
     },

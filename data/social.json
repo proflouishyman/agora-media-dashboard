@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-28T07:05:25-05:00",
-  "count": 114,
+  "generated_at": "2026-12-29T07:05:16-05:00",
+  "count": 115,
   "picks": [
+    {
+      "id": 133,
+      "mention_id": 3068,
+      "digest_date": "2026-12-28",
+      "person": "Henry Farrell, Hahrie Han",
+      "person_id": "henry-farrell-hahrie-han",
+      "person_ids": [
+        "henry-farrell-hahrie-han"
+      ],
+      "is_ces": false,
+      "punchy_title": "Farrell and Han tell Kara Swisher who should decide AI's future",
+      "headline": "Farrell and Han tell Kara Swisher who should decide AI's future",
+      "pull_quote": "Kara sits down with Johns Hopkins University professors Henry Farrell and Hahrie Han to examine who controls artificial intelligence and how ordinary people can have a voice in its future.",
+      "rationale": "Kara sits down with Johns Hopkins University professors Henry Farrell and Hahrie Han to examine who controls artificial intelligence and how ordinary people can have a voice in its future.",
+      "url": "https://www.youtube.com/watch?v=Lz8aV4o3iwg",
+      "story_url": "https://www.youtube.com/watch?v=Lz8aV4o3iwg",
+      "created_at": "2026-12-29 12:05:12",
+      "posts": [
+        {
+          "platform": "x",
+          "label": "X/Twitter",
+          "text": "Who gets a say in AI's future? Kara Swisher talks with Johns Hopkins professors Henry Farrell and Hahrie Han about power, regulation and democracy as the fight over AI data centers grows. https://www.youtube.com/watch?v=Lz8aV4o3iwg",
+          "chars": 231,
+          "char_limit": 280,
+          "compose_url": "https://twitter.com/intent/tweet?text=Who%20gets%20a%20say%20in%20AI%27s%20future%3F%20Kara%20Swisher%20talks%20with%20Johns%20Hopkins%20professors%20Henry%20Farrell%20and%20Hahrie%20Han%20about%20power%2C%20regulation%20and%20democracy%20as%20the%20fight%20over%20AI%20data%20centers%20grows.%20https%3A//www.youtube.com/watch%3Fv%3DLz8aV4o3iwg"
+        },
+        {
+          "platform": "bluesky",
+          "label": "Bluesky",
+          "text": "Who gets a say in AI's future? Kara Swisher talks with Johns Hopkins professors Henry Farrell and Hahrie Han about power, regulation and democracy as the fight over AI data centers grows. https://www.youtube.com/watch?v=Lz8aV4o3iwg",
+          "chars": 231,
+          "char_limit": 300,
+          "compose_url": "https://bsky.app/intent/compose?text=Who%20gets%20a%20say%20in%20AI%27s%20future%3F%20Kara%20Swisher%20talks%20with%20Johns%20Hopkins%20professors%20Henry%20Farrell%20and%20Hahrie%20Han%20about%20power%2C%20regulation%20and%20democracy%20as%20the%20fight%20over%20AI%20data%20centers%20grows.%20https%3A//www.youtube.com/watch%3Fv%3DLz8aV4o3iwg"
+        }
+      ]
+    },
     {
       "id": 132,
       "mention_id": 3007,
