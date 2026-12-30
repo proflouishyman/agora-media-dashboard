@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-29T07:05:16-05:00",
-  "count": 115,
+  "generated_at": "2026-12-30T07:05:59-05:00",
+  "count": 116,
   "picks": [
+    {
+      "id": 134,
+      "mention_id": 3070,
+      "digest_date": "2026-12-29",
+      "person": "Anne Applebaum",
+      "person_id": "anne-applebaum",
+      "person_ids": [
+        "anne-applebaum"
+      ],
+      "is_ces": false,
+      "punchy_title": "Anne Applebaum on the history behind Putin's war on Ukraine",
+      "headline": "Anne Applebaum on the history behind Putin's war on Ukraine",
+      "pull_quote": "Why does Vladimir Putin want to destroy Ukraine? And why has he continued a war that is so profoundly destructive to Russia itself?",
+      "rationale": "Why does Vladimir Putin want to destroy Ukraine? And why has he continued a war that is so profoundly destructive to Russia itself?",
+      "url": "https://www.youtube.com/watch?v=BiVPjXwFFwA",
+      "story_url": "https://www.youtube.com/watch?v=BiVPjXwFFwA",
+      "created_at": "2026-12-30 12:05:50",
+      "posts": [
+        {
+          "platform": "x",
+          "label": "X/Twitter",
+          "text": "Why does Putin want to destroy Ukraine? Anne Applebaum, senior fellow at the SNF Agora Institute, traces the historical roots of Russia's war, from Putin's Soviet and KGB years to today. https://www.youtube.com/watch?v=BiVPjXwFFwA",
+          "chars": 230,
+          "char_limit": 280,
+          "compose_url": "https://twitter.com/intent/tweet?text=Why%20does%20Putin%20want%20to%20destroy%20Ukraine%3F%20Anne%20Applebaum%2C%20senior%20fellow%20at%20the%20SNF%20Agora%20Institute%2C%20traces%20the%20historical%20roots%20of%20Russia%27s%20war%2C%20from%20Putin%27s%20Soviet%20and%20KGB%20years%20to%20today.%20https%3A//www.youtube.com/watch%3Fv%3DBiVPjXwFFwA"
+        },
+        {
+          "platform": "bluesky",
+          "label": "Bluesky",
+          "text": "Why does Putin want to destroy Ukraine? Anne Applebaum, senior fellow at the SNF Agora Institute, traces the historical roots of Russia's war, from Putin's Soviet and KGB years to today. https://www.youtube.com/watch?v=BiVPjXwFFwA",
+          "chars": 230,
+          "char_limit": 300,
+          "compose_url": "https://bsky.app/intent/compose?text=Why%20does%20Putin%20want%20to%20destroy%20Ukraine%3F%20Anne%20Applebaum%2C%20senior%20fellow%20at%20the%20SNF%20Agora%20Institute%2C%20traces%20the%20historical%20roots%20of%20Russia%27s%20war%2C%20from%20Putin%27s%20Soviet%20and%20KGB%20years%20to%20today.%20https%3A//www.youtube.com/watch%3Fv%3DBiVPjXwFFwA"
+        }
+      ]
+    },
     {
       "id": 133,
       "mention_id": 3068,

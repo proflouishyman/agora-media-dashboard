@@ -221,33 +221,33 @@
     "photo_url": null,
     "categories": [],
     "is_ces": false,
-    "mentions_total": 223,
+    "mentions_total": 264,
     "mentions_in_digest": 0,
-    "reach_proxy": 259,
+    "reach_proxy": 302,
     "first_mention_date": "2026-09-14",
-    "last_mention_date": "2026-12-29",
+    "last_mention_date": "2026-12-30",
     "sentiment": {
       "positive": 0,
       "neutral": 0,
       "negative": 0,
-      "unknown": 223
+      "unknown": 264
     },
     "top_sources": [
       {
         "source": "Twitter",
-        "count": 38
+        "count": 67
       },
       {
         "source": "Youtube",
-        "count": 18
+        "count": 19
       },
       {
         "source": "Yahoo! News",
-        "count": 16
+        "count": 17
       },
       {
         "source": "Substack",
-        "count": 7
+        "count": 8
       },
       {
         "source": "Medical Xpress",
@@ -312,8 +312,8 @@
       },
       {
         "week_start": "2026-12-28",
-        "count": 13,
-        "reach": 15
+        "count": 54,
+        "reach": 58
       }
     ]
   },
@@ -329,21 +329,21 @@
       "Continuing Faculty + Fellows"
     ],
     "is_ces": false,
-    "mentions_total": 194,
-    "mentions_in_digest": 69,
-    "reach_proxy": 2050,
+    "mentions_total": 198,
+    "mentions_in_digest": 70,
+    "reach_proxy": 2055,
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-27",
+    "last_mention_date": "2026-12-30",
     "sentiment": {
       "positive": 18,
       "neutral": 21,
       "negative": 9,
-      "unknown": 146
+      "unknown": 150
     },
     "top_sources": [
       {
         "source": "Twitter",
-        "count": 68
+        "count": 70
       },
       {
         "source": "Substack",
@@ -351,7 +351,7 @@
       },
       {
         "source": "Youtube",
-        "count": 13
+        "count": 14
       },
       {
         "source": "Gazeta Wyborcza",
@@ -420,8 +420,8 @@
       },
       {
         "week_start": "2026-12-28",
-        "count": 0,
-        "reach": 0
+        "count": 4,
+        "reach": 5
       }
     ]
   },
@@ -1509,16 +1509,16 @@
       "Core Faculty"
     ],
     "is_ces": true,
-    "mentions_total": 43,
+    "mentions_total": 44,
     "mentions_in_digest": 19,
-    "reach_proxy": 74,
+    "reach_proxy": 75,
     "first_mention_date": "2026-07-10",
-    "last_mention_date": "2026-12-26",
+    "last_mention_date": "2026-12-29",
     "sentiment": {
       "positive": 7,
       "neutral": 13,
       "negative": 0,
-      "unknown": 23
+      "unknown": 24
     },
     "top_sources": [
       {
@@ -1600,8 +1600,8 @@
       },
       {
         "week_start": "2026-12-28",
-        "count": 0,
-        "reach": 0
+        "count": 1,
+        "reach": 1
       }
     ]
   },
@@ -3100,6 +3100,114 @@
     ]
   },
   {
+    "id": "jeremy-wallace",
+    "name": "Jeremy Wallace",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Professor of China Studies at Johns Hopkins School of Advanced International Studies (SAIS)",
+    "profile_url": "https://snfagora.jhu.edu/directory/jeremy-wallace/",
+    "photo_url": null,
+    "categories": [
+      "Affiliated Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 16,
+    "mentions_in_digest": 8,
+    "reach_proxy": 30,
+    "first_mention_date": "2026-08-14",
+    "last_mention_date": "2026-12-29",
+    "sentiment": {
+      "positive": 1,
+      "neutral": 4,
+      "negative": 0,
+      "unknown": 11
+    },
+    "top_sources": [
+      {
+        "source": "Youtube",
+        "count": 5
+      },
+      {
+        "source": "Dissent Magazine",
+        "count": 3
+      },
+      {
+        "source": "The New Republic",
+        "count": 2
+      },
+      {
+        "source": "Twitter",
+        "count": 2
+      },
+      {
+        "source": "Carbon Brief",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 1,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 5,
+        "reach": 13
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-28",
+        "count": 1,
+        "reach": 1
+      }
+    ]
+  },
+  {
     "id": "denise-dresser",
     "name": "Denise Dresser",
     "kind": "faculty",
@@ -3194,114 +3302,6 @@
         "week_start": "2026-12-14",
         "count": 0,
         "reach": 0
-      },
-      {
-        "week_start": "2026-12-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-28",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "jeremy-wallace",
-    "name": "Jeremy Wallace",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Professor of China Studies at Johns Hopkins School of Advanced International Studies (SAIS)",
-    "profile_url": "https://snfagora.jhu.edu/directory/jeremy-wallace/",
-    "photo_url": null,
-    "categories": [
-      "Affiliated Faculty"
-    ],
-    "is_ces": false,
-    "mentions_total": 15,
-    "mentions_in_digest": 8,
-    "reach_proxy": 29,
-    "first_mention_date": "2026-08-14",
-    "last_mention_date": "2026-12-16",
-    "sentiment": {
-      "positive": 1,
-      "neutral": 4,
-      "negative": 0,
-      "unknown": 10
-    },
-    "top_sources": [
-      {
-        "source": "Youtube",
-        "count": 5
-      },
-      {
-        "source": "Dissent Magazine",
-        "count": 3
-      },
-      {
-        "source": "The New Republic",
-        "count": 2
-      },
-      {
-        "source": "Twitter",
-        "count": 2
-      },
-      {
-        "source": "Carbon Brief",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 1,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 5,
-        "reach": 13
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-14",
-        "count": 1,
-        "reach": 1
       },
       {
         "week_start": "2026-12-21",
@@ -7968,6 +7968,104 @@
     ]
   },
   {
+    "id": "andrew-perrin",
+    "name": "Andrew Perrin",
+    "kind": "unmatched",
+    "tracked": false,
+    "title": "",
+    "profile_url": null,
+    "photo_url": "images/people/andrew-perrin.jpg",
+    "categories": [],
+    "is_ces": false,
+    "mentions_total": 3,
+    "mentions_in_digest": 2,
+    "reach_proxy": 3,
+    "first_mention_date": "2026-09-30",
+    "last_mention_date": "2026-12-29",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 0,
+      "unknown": 1
+    },
+    "top_sources": [
+      {
+        "source": "BREIZH-INFO",
+        "count": 1
+      },
+      {
+        "source": "Fdesouche",
+        "count": 1
+      },
+      {
+        "source": "The Johns Hopkins News-Letter",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-12-28",
+        "count": 1,
+        "reach": 1
+      }
+    ]
+  },
+  {
     "id": "higher-education",
     "name": "Higher Education",
     "kind": "unmatched",
@@ -9211,100 +9309,6 @@
         "week_start": "2026-12-21",
         "count": 0,
         "reach": 0
-      },
-      {
-        "week_start": "2026-12-28",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "andrew-perrin",
-    "name": "Andrew Perrin",
-    "kind": "unmatched",
-    "tracked": false,
-    "title": "",
-    "profile_url": null,
-    "photo_url": "images/people/andrew-perrin.jpg",
-    "categories": [],
-    "is_ces": false,
-    "mentions_total": 2,
-    "mentions_in_digest": 2,
-    "reach_proxy": 2,
-    "first_mention_date": "2026-09-30",
-    "last_mention_date": "2026-12-27",
-    "sentiment": {
-      "positive": 0,
-      "neutral": 2,
-      "negative": 0,
-      "unknown": 0
-    },
-    "top_sources": [
-      {
-        "source": "Fdesouche",
-        "count": 1
-      },
-      {
-        "source": "The Johns Hopkins News-Letter",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-21",
-        "count": 1,
-        "reach": 1
       },
       {
         "week_start": "2026-12-28",

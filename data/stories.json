@@ -1,7 +1,976 @@
 {
-  "generated_at": "2026-12-29T07:05:16-05:00",
-  "count": 3059,
+  "generated_at": "2026-12-30T07:05:59-05:00",
+  "count": 3107,
   "stories": [
+    {
+      "id": 3074,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "Fazer os cubanos passar fome, levá-los ao desespero e derrubar Fidel: o memorando secreto da América que antecipou 66 anos de cerco à ilha",
+      "has_text": true,
+      "url": "https://cnnportugal.iol.pt/cuba/donald-trump/fazer-os-cubanos-passar-fome-leva-los-ao-desespero-e-derrubar-fidel-o-memorando-secreto-da-america-que-antecipou-66-anos-de-cerco-a-ilha/20271230/6b33ded4d34e6bd88742cd91",
+      "source": "CNN Portugal",
+      "source_type": "online news",
+      "similar_mention_count": 2,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Fazer os cubanos passar fome, levá-los ao desespero e derrubar Fidel: o memorando secreto da América que antecipou 66 anos de cerco à ilha https://cnnportugal.iol.pt/cuba/donald-trump/fazer-os-cubanos-passar-fome-leva-los-ao-desespero-e-derrubar-fidel-o-memorando-secreto-da-america-que-antecipou-66-anos-de-cerco-a-ilha/20271230/6b33ded4d34e6bd88742cd91",
+          "chars": 162
+        },
+        "bluesky": {
+          "text": "Fazer os cubanos passar fome, levá-los ao desespero e derrubar Fidel: o memorando … https://cnnportugal.iol.pt/cuba/donald-trump/fazer-os-cubanos-passar-fome-leva-los-ao-desespero-e-derrubar-fidel-o-memorando-secreto-da-america-que-antecipou-66-anos-de-cerco-a-ilha/20271230/6b33ded4d34e6bd88742cd91",
+          "chars": 299
+        }
+      }
+    },
+    {
+      "id": 3091,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3090,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3089,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3080,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Homeschooling Is on the Rise",
+      "has_text": true,
+      "url": "https://amgreatness.com/2026/12/30/homeschooling-is-on-the-rise/",
+      "source": "American Greatness",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Homeschooling Is on the Rise https://amgreatness.com/2026/12/30/homeschooling-is-on-the-rise/",
+          "chars": 52
+        },
+        "bluesky": {
+          "text": "Homeschooling Is on the Rise https://amgreatness.com/2026/12/30/homeschooling-is-on-the-rise/",
+          "chars": 93
+        }
+      }
+    },
+    {
+      "id": 3079,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Honolulu Ethics Commission appoints Sandy Ma as new Executive Director and Legal Counsel",
+      "has_text": true,
+      "url": "https://www.europesays.com/unitedstates/245897/",
+      "source": "EUROPE SAYS",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Honolulu Ethics Commission appoints Sandy Ma as new Executive Director and Legal Counsel https://www.europesays.com/unitedstates/245897/",
+          "chars": 112
+        },
+        "bluesky": {
+          "text": "Honolulu Ethics Commission appoints Sandy Ma as new Executive Director and Legal Counsel https://www.europesays.com/unitedstates/245897/",
+          "chars": 136
+        }
+      }
+    },
+    {
+      "id": 3078,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Then & Now: A regional plan to reckon with AI is moving forward, with some pushback",
+      "has_text": true,
+      "url": "https://cardinalnews.org/2026/12/30/then-now-a-regional-plan-to-reckon-with-ai-is-moving-forward-with-some-pushback/",
+      "source": "Cardinal News",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Then & Now: A regional plan to reckon with AI is moving forward, with some pushback https://cardinalnews.org/2026/12/30/then-now-a-regional-plan-to-reckon-with-ai-is-moving-forward-with-some-pushback/",
+          "chars": 107
+        },
+        "bluesky": {
+          "text": "Then & Now: A regional plan to reckon with AI is moving forward, with some pushback https://cardinalnews.org/2026/12/30/then-now-a-regional-plan-to-reckon-with-ai-is-moving-forward-with-some-pushback/",
+          "chars": 200
+        }
+      }
+    },
+    {
+      "id": 3076,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3075,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3077,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Tela quente: os filmes mais aguardados de 2027",
+      "has_text": true,
+      "url": "https://vogue.globo.com/cultura/filmes/noticia/2026/12/tela-quente-os-filmes-mais-aguardados-de-2027.ghtml",
+      "source": "Vogue Brasil",
+      "source_type": "online news",
+      "similar_mention_count": 3,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Tela quente: os filmes mais aguardados de 2027 https://vogue.globo.com/cultura/filmes/noticia/2026/12/tela-quente-os-filmes-mais-aguardados-de-2027.ghtml",
+          "chars": 70
+        },
+        "bluesky": {
+          "text": "Tela quente: os filmes mais aguardados de 2027 https://vogue.globo.com/cultura/filmes/noticia/2026/12/tela-quente-os-filmes-mais-aguardados-de-2027.ghtml",
+          "chars": 153
+        }
+      }
+    },
+    {
+      "id": 3117,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3116,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3115,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3114,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3113,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3112,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3111,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3110,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3109,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3108,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3107,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3106,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3105,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3104,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3103,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3102,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3101,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3100,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3099,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3098,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3097,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3096,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3095,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3094,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3093,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3092,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3088,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Cuba & Her Useful Idiots Can Pack Sand",
+      "has_text": true,
+      "url": "https://cdrsalamander.substack.com/p/cuba-and-her-useful-idiots-can-pack",
+      "source": "Substack",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Cuba & Her Useful Idiots Can Pack Sand https://cdrsalamander.substack.com/p/cuba-and-her-useful-idiots-can-pack",
+          "chars": 62
+        },
+        "bluesky": {
+          "text": "Cuba & Her Useful Idiots Can Pack Sand https://cdrsalamander.substack.com/p/cuba-and-her-useful-idiots-can-pack",
+          "chars": 111
+        }
+      }
+    },
+    {
+      "id": 3087,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "ANTHONY HOPKINS: o que a voz disse às 11h de 29/12/1975",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=NxR73rFjaNA",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "ANTHONY HOPKINS: o que a voz disse às 11h de 29/12/1975 https://www.youtube.com/watch?v=NxR73rFjaNA",
+          "chars": 79
+        },
+        "bluesky": {
+          "text": "ANTHONY HOPKINS: o que a voz disse às 11h de 29/12/1975 https://www.youtube.com/watch?v=NxR73rFjaNA",
+          "chars": 99
+        }
+      }
+    },
+    {
+      "id": 3086,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Quem é o espião russo extraditado em troca da jogadora Lelê Villar e mais 5",
+      "has_text": true,
+      "url": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/29/quem-e-o-espiao-russo-extraditado-pelo-brasil-em-troca-de-lele-villar.ghtm",
+      "source": "UOL ",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Quem é o espião russo extraditado em troca da jogadora Lelê Villar e mais 5 https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/29/quem-e-o-espiao-russo-extraditado-pelo-brasil-em-troca-de-lele-villar.ghtm",
+          "chars": 99
+        },
+        "bluesky": {
+          "text": "Quem é o espião russo extraditado em troca da jogadora Lelê Villar e mais 5 https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/29/quem-e-o-espiao-russo-extraditado-pelo-brasil-em-troca-de-lele-villar.ghtm",
+          "chars": 220
+        }
+      }
+    },
+    {
+      "id": 3085,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Diesel spills on Route 42 after tractor-trailer crash",
+      "has_text": true,
+      "url": "https://www.yahoo.com/news/articles/diesel-spills-route-42-tractor-153459352.html",
+      "source": "Yahoo! News",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Diesel spills on Route 42 after tractor-trailer crash https://www.yahoo.com/news/articles/diesel-spills-route-42-tractor-153459352.html",
+          "chars": 77
+        },
+        "bluesky": {
+          "text": "Diesel spills on Route 42 after tractor-trailer crash https://www.yahoo.com/news/articles/diesel-spills-route-42-tractor-153459352.html",
+          "chars": 135
+        }
+      }
+    },
+    {
+      "id": 3084,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "50 film sull’ateismo che hanno il coraggio di interrogare il cielo",
+      "has_text": true,
+      "url": "https://blogs.indiecinema.it/film-sullateismo/",
+      "source": "Indiecinema",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "50 film sull’ateismo che hanno il coraggio di interrogare il cielo https://blogs.indiecinema.it/film-sullateismo/",
+          "chars": 90
+        },
+        "bluesky": {
+          "text": "50 film sull’ateismo che hanno il coraggio di interrogare il cielo https://blogs.indiecinema.it/film-sullateismo/",
+          "chars": 113
+        }
+      }
+    },
+    {
+      "id": 3083,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Jefferson names leader of Delaware’s first medical school",
+      "has_text": true,
+      "url": "https://delawarebusinesstimes.com/news/medical-school-dean-named/",
+      "source": "Delaware Business Times",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Jefferson names leader of Delaware’s first medical school https://delawarebusinesstimes.com/news/medical-school-dean-named/",
+          "chars": 81
+        },
+        "bluesky": {
+          "text": "Jefferson names leader of Delaware’s first medical school https://delawarebusinesstimes.com/news/medical-school-dean-named/",
+          "chars": 123
+        }
+      }
+    },
+    {
+      "id": 3082,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Webcam: a fita-cola afinal tinha razão",
+      "has_text": true,
+      "url": "https://xadas5.pt/webcam-luz-fita-cola/",
+      "source": "Xa das 5",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Webcam: a fita-cola afinal tinha razão https://xadas5.pt/webcam-luz-fita-cola/",
+          "chars": 62
+        },
+        "bluesky": {
+          "text": "Webcam: a fita-cola afinal tinha razão https://xadas5.pt/webcam-luz-fita-cola/",
+          "chars": 78
+        }
+      }
+    },
+    {
+      "id": 3081,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "World Sports Summit Apresenta Inaugural World Sports Cities Index, Identificando África como a Região com as Oportunidades de Investimento Desportivo Mais Imediatas",
+      "has_text": true,
+      "url": "https://africancollaborationsgroupacg.africa-newsroom.com/press/world-sports-summit-unveils-inaugural-world-sports-cities-index-identifying-africa-as-the-region-with-the-most-immediate-sport-investment-opportunities?lang=pt",
+      "source": "Africa Newsroom",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "World Sports Summit Apresenta Inaugural World Sports Cities Index, Identificando África como a Região com as Oportunidades de Investimento Desportivo Mais Imediatas https://africancollaborationsgroupacg.africa-newsroom.com/press/world-sports-summit-unveils-inaugural-world-sports-cities-index-identifying-africa-as-the-region-with-the-most-immediate-sport-investment-opportunities?lang=pt",
+          "chars": 188
+        },
+        "bluesky": {
+          "text": "World Sports Summit Apresenta Inaugural World Sports Cities Index, Identif… https://africancollaborationsgroupacg.africa-newsroom.com/press/world-sports-summit-unveils-inaugural-world-sports-cities-index-identifying-africa-as-the-region-with-the-most-immediate-sport-investment-opportunities?lang=pt",
+          "chars": 299
+        }
+      }
+    },
+    {
+      "id": 3073,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "louis-hyman",
+      "person": "Louis Hyman",
+      "is_ces": true,
+      "title": "When AI Makes the Future Feel Too Fast to Manage (repeat pickup: MIT Tech Review future-shock story, digested 2026-12-24)",
+      "has_text": true,
+      "url": "https://aigrowthstack.medium.com/when-ai-makes-the-future-feel-too-fast-to-manage-2dd6935a431e",
+      "source": "Medium",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "When AI Makes the Future Feel Too Fast to Manage (repeat pickup: MIT Tech Review future-shock story, digested 2026-12-24) https://aigrowthstack.medium.com/when-ai-makes-the-future-feel-too-fast-to-manage-2dd6935a431e",
+          "chars": 145
+        },
+        "bluesky": {
+          "text": "When AI Makes the Future Feel Too Fast to Manage (repeat pickup: MIT Tech Review future-shock story, digested 2026-12-24) https://aigrowthstack.medium.com/when-ai-makes-the-future-feel-too-fast-to-manage-2dd6935a431e",
+          "chars": 216
+        }
+      }
+    },
+    {
+      "id": 3072,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "jeremy-wallace",
+      "person": "Jeremy Wallace",
+      "is_ces": false,
+      "title": "China Takes The Wheel (repeat pickup: Dissent repost, digested 2026-12-16)",
+      "has_text": true,
+      "url": "https://popularresistance.org/china-takes-the-wheel/",
+      "source": "PopularResistance.Org",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "China Takes The Wheel (repeat pickup: Dissent repost, digested 2026-12-16) https://popularresistance.org/china-takes-the-wheel/",
+          "chars": 98
+        },
+        "bluesky": {
+          "text": "China Takes The Wheel (repeat pickup: Dissent repost, digested 2026-12-16) https://popularresistance.org/china-takes-the-wheel/",
+          "chars": 127
+        }
+      }
+    },
+    {
+      "id": 3071,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "andrew-perrin",
+      "person": "Andrew Perrin",
+      "is_ces": false,
+      "title": "L’université penche à gauche, et une étude d’Oxford le chiffre (repeat pickup: Oxford left-lean study, digested 2026-12-27)",
+      "has_text": true,
+      "url": "https://www.breizh-info.com/2026/12/30/266623/luniversite-penche-a-gauche-et-une-etude-doxford-le-chiffre/",
+      "source": "BREIZH-INFO",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "L’université penche à gauche, et une étude d’Oxford le chiffre (repeat pickup: Oxford left-lean study, digested 2026-12-27) https://www.breizh-info.com/2026/12/30/266623/luniversite-penche-a-gauche-et-une-etude-doxford-le-chiffre/",
+          "chars": 147
+        },
+        "bluesky": {
+          "text": "L’université penche à gauche, et une étude d’Oxford le chiffre (repeat pickup: Oxford left-lean study, digested 2026-12-27) https://www.breizh-info.com/2026/12/30/266623/luniversite-penche-a-gauche-et-une-etude-doxford-le-chiffre/",
+          "chars": 230
+        }
+      }
+    },
+    {
+      "id": 3070,
+      "date": "2026-12-29",
+      "week_start": "2026-12-28",
+      "person_id": "anne-applebaum",
+      "person": "Anne Applebaum",
+      "is_ces": false,
+      "title": "Why Putin Wants to Destroy Ukraine: The History Behind Russia’s War | Anne Applebaum",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=BiVPjXwFFwA",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Why Putin Wants to Destroy Ukraine: The History Behind Russia’s War | Anne Applebaum https://www.youtube.com/watch?v=BiVPjXwFFwA",
+          "chars": 108
+        },
+        "bluesky": {
+          "text": "Why Putin Wants to Destroy Ukraine: The History Behind Russia’s War | Anne Applebaum https://www.youtube.com/watch?v=BiVPjXwFFwA",
+          "chars": 128
+        }
+      }
+    },
     {
       "id": 3057,
       "date": "2026-12-29",
