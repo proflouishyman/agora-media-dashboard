@@ -1,7 +1,154 @@
 {
-  "generated_at": "2026-12-30T07:05:59-05:00",
-  "count": 3107,
+  "generated_at": "2026-12-31T07:05:45-05:00",
+  "count": 3127,
   "stories": [
+    {
+      "id": 3119,
+      "date": "2026-12-31",
+      "week_start": "2026-12-28",
+      "person_id": "dylan-selterman",
+      "person": "Dylan Selterman",
+      "is_ces": false,
+      "title": "Dylan Selterman, psicólogo de la Universidad Johns Hopkins, sobre lo que ocurre mientras dormimos: “Creo que la gente lo",
+      "has_text": true,
+      "url": "https://www.clarin.com/estados-unidos/dylan-selterman-psicologo-universidad-johns-hopkins-ocurre-dormimos-creo-gente-subestima_0_KkqG2D0Qsz.html",
+      "source": "Clarin",
+      "source_type": "online news",
+      "similar_mention_count": 2,
+      "entity_sentiment": "positive",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Dylan Selterman, psicólogo de la Universidad Johns Hopkins, sobre lo que ocurre mientras dormimos: “Creo que la gente lo https://www.clarin.com/estados-unidos/dylan-selterman-psicologo-universidad-johns-hopkins-ocurre-dormimos-creo-gente-subestima_0_KkqG2D0Qsz.html",
+          "chars": 144
+        },
+        "bluesky": {
+          "text": "Dylan Selterman, psicólogo de la Universidad Johns Hopkins, sobre lo que ocurre mientras dormimos: “Creo que la gente lo https://www.clarin.com/estados-unidos/dylan-selterman-psicologo-universidad-johns-hopkins-ocurre-dormimos-creo-gente-subestima_0_KkqG2D0Qsz.html",
+          "chars": 265
+        }
+      }
+    },
+    {
+      "id": 3122,
+      "date": "2026-12-31",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3137,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "namesake-noise-match-agora-johns-hopkins",
+      "person": "Namesake/noise match: Agora, Johns Hopkins",
+      "is_ces": false,
+      "title": "Câmbio manual está desaparecendo, mas ainda conquista motoristas; entenda por quê",
+      "has_text": true,
+      "url": "https://www.infomoney.com.br/business/global/cambio-manual-esta-desaparecendo-mas-ainda-conquista-motoristas-entenda-por-que/",
+      "source": "InfoMoney",
+      "source_type": "online news",
+      "similar_mention_count": 3,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Câmbio manual está desaparecendo, mas ainda conquista motoristas; entenda por quê https://www.infomoney.com.br/business/global/cambio-manual-esta-desaparecendo-mas-ainda-conquista-motoristas-entenda-por-que/",
+          "chars": 105
+        },
+        "bluesky": {
+          "text": "Câmbio manual está desaparecendo, mas ainda conquista motoristas; entenda por quê https://www.infomoney.com.br/business/global/cambio-manual-esta-desaparecendo-mas-ainda-conquista-motoristas-entenda-por-que/",
+          "chars": 207
+        }
+      }
+    },
+    {
+      "id": 3118,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "snf-agora-institute",
+      "person": "SNF Agora Institute",
+      "is_ces": false,
+      "title": "‘I Have Myself To Fight For’: Can The American Dream Survive?",
+      "has_text": true,
+      "url": "https://www.yahoo.com/news/us/articles/myself-fight-american-dream-survive-150054086.html",
+      "source": "Yahoo! News",
+      "source_type": "online news",
+      "similar_mention_count": 3,
+      "entity_sentiment": "unknown",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "‘I Have Myself To Fight For’: Can The American Dream Survive? https://www.yahoo.com/news/us/articles/myself-fight-american-dream-survive-150054086.html",
+          "chars": 85
+        },
+        "bluesky": {
+          "text": "‘I Have Myself To Fight For’: Can The American Dream Survive? https://www.yahoo.com/news/us/articles/myself-fight-american-dream-survive-150054086.html",
+          "chars": 151
+        }
+      }
+    },
+    {
+      "id": 3121,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "henry-farrell",
+      "person": "Henry Farrell",
+      "is_ces": true,
+      "title": "LinkedIn post promoting Kara Swisher podcast with Han and Farrell (repeat: digested 2026-12-29)",
+      "has_text": true,
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7544051983440195584",
+      "source": "LinkedIn",
+      "source_type": "social network",
+      "similar_mention_count": 2,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "LinkedIn post promoting Kara Swisher podcast with Han and Farrell (repeat: digested 2026-12-29) https://www.linkedin.com/feed/update/urn:li:share:7544051983440195584",
+          "chars": 119
+        },
+        "bluesky": {
+          "text": "LinkedIn post promoting Kara Swisher podcast with Han and Farrell (repeat: digested 2026-12-29) https://www.linkedin.com/feed/update/urn:li:share:7544051983440195584",
+          "chars": 165
+        }
+      }
+    },
+    {
+      "id": 3120,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "hahrie-han",
+      "person": "Hahrie Han",
+      "is_ces": false,
+      "title": "LinkedIn post promoting Kara Swisher podcast with Han and Farrell (repeat: digested 2026-12-29)",
+      "has_text": true,
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7544051983440195584",
+      "source": "LinkedIn",
+      "source_type": "social network",
+      "similar_mention_count": 2,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "LinkedIn post promoting Kara Swisher podcast with Han and Farrell (repeat: digested 2026-12-29) https://www.linkedin.com/feed/update/urn:li:share:7544051983440195584",
+          "chars": 119
+        },
+        "bluesky": {
+          "text": "LinkedIn post promoting Kara Swisher podcast with Han and Farrell (repeat: digested 2026-12-29) https://www.linkedin.com/feed/update/urn:li:share:7544051983440195584",
+          "chars": 165
+        }
+      }
+    },
     {
       "id": 3074,
       "date": "2026-12-30",
@@ -27,6 +174,325 @@
           "chars": 299
         }
       }
+    },
+    {
+      "id": 3136,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "namesake-noise-match-higher-education-johns-hopkins",
+      "person": "Namesake/noise match: Higher Education, Johns Hopkins",
+      "is_ces": false,
+      "title": "From Durham University (ENG) Via The Brighter Side of News: [Astronomy, Astrophysics & Cosmology/Stellar Research/Planetray Science] ‘Our universe may not be the best place for intelligent life’",
+      "has_text": true,
+      "url": "https://sciencesprings.wordpress.com/2026/12/30/from-durham-university-eng-via-the-brighter-side-of-news-astronomy-astrophysics-cosmology-stellar-research-planetray-science-our-universe-may-not-be-the-best-place-for-intelligent-li/",
+      "source": "sciencesprings",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "From Durham University (ENG) Via The Brighter Side of News: [Astronomy, Astrophysics & Cosmology/Stellar Research/Planetray Science] ‘Our universe may not be the best place for intelligent life’ https://sciencesprings.wordpress.com/2026/12/30/from-durham-university-eng-via-the-brighter-side-of-news-astronomy-astrophysics-cosmology-stellar-research-planetray-science-our-universe-may-not-be-the-best-place-for-intelligent-li/",
+          "chars": 218
+        },
+        "bluesky": {
+          "text": "From Durham University (ENG) Via The Brighter Side of News: [Astro… https://sciencesprings.wordpress.com/2026/12/30/from-durham-university-eng-via-the-brighter-side-of-news-astronomy-astrophysics-cosmology-stellar-research-planetray-science-our-universe-may-not-be-the-best-place-for-intelligent-li/",
+          "chars": 299
+        }
+      }
+    },
+    {
+      "id": 3135,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "namesake-noise-match-johns-hopkins-university-president",
+      "person": "Namesake/noise match: Johns Hopkins, University President",
+      "is_ces": false,
+      "title": "Inside Lars Tiffany’s final year and the extension that wasn’t",
+      "has_text": true,
+      "url": "https://www.cavalierdaily.com/article/2026/12/inside-lars-tiffanys-final-year-and-the-extension-that-wasnt",
+      "source": "The Cavalier Daily",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Inside Lars Tiffany’s final year and the extension that wasn’t https://www.cavalierdaily.com/article/2026/12/inside-lars-tiffanys-final-year-and-the-extension-that-wasnt",
+          "chars": 86
+        },
+        "bluesky": {
+          "text": "Inside Lars Tiffany’s final year and the extension that wasn’t https://www.cavalierdaily.com/article/2026/12/inside-lars-tiffanys-final-year-and-the-extension-that-wasnt",
+          "chars": 169
+        }
+      }
+    },
+    {
+      "id": 3134,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "namesake-noise-match-agora-johns-hopkins",
+      "person": "Namesake/noise match: agora, Johns Hopkins",
+      "is_ces": false,
+      "title": "Telescópio da NASA registra 76 possíveis passagens de cometas diante de uma única estrela em 106 dias",
+      "has_text": true,
+      "url": "https://socientifica.com.br/telescopio-da-nasa-registra-76-possiveis-passagens-de-cometas-diante-de-uma-unica-estrela-em-106-dias/",
+      "source": "Socientifica",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Telescópio da NASA registra 76 possíveis passagens de cometas diante de uma única estrela em 106 dias https://socientifica.com.br/telescopio-da-nasa-registra-76-possiveis-passagens-de-cometas-diante-de-uma-unica-estrela-em-106-dias/",
+          "chars": 125
+        },
+        "bluesky": {
+          "text": "Telescópio da NASA registra 76 possíveis passagens de cometas diante de uma única estrela em 106 dias https://socientifica.com.br/telescopio-da-nasa-registra-76-possiveis-passagens-de-cometas-diante-de-uma-unica-estrela-em-106-dias/",
+          "chars": 232
+        }
+      }
+    },
+    {
+      "id": 3133,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "namesake-noise-match-agora-johns-hopkins",
+      "person": "Namesake/noise match: Agora, Johns Hopkins",
+      "is_ces": false,
+      "title": "Segundo um novo estudo, as Cataratas de Sangue da Antártida podem abrigar descendentes de antigas formas de vida do mar",
+      "has_text": true,
+      "url": "https://oantagonista.com.br/ladooa/entretenimento/segundo-um-novo-estudo-as-cataratas-de-sangue-da-antartida-podem-abrigar-descendentes-de-antigas-formas-de-vida-do-mar/",
+      "source": "Oantagonista",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Segundo um novo estudo, as Cataratas de Sangue da Antártida podem abrigar descendentes de antigas formas de vida do mar https://oantagonista.com.br/ladooa/entretenimento/segundo-um-novo-estudo-as-cataratas-de-sangue-da-antartida-podem-abrigar-descendentes-de-antigas-formas-de-vida-do-mar/",
+          "chars": 143
+        },
+        "bluesky": {
+          "text": "Segundo um novo estudo, as Cataratas de Sangue da Antártida podem abrigar descendentes de antigas formas de vida do mar https://oantagonista.com.br/ladooa/entretenimento/segundo-um-novo-estudo-as-cataratas-de-sangue-da-antartida-podem-abrigar-descendentes-de-antigas-formas-de-vida-do-mar/",
+          "chars": 289
+        }
+      }
+    },
+    {
+      "id": 3132,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "namesake-noise-match-agora-hopkins",
+      "person": "Namesake/noise match: Agora, Hopkins",
+      "is_ces": false,
+      "title": "PA man charged after breaking into Cherry Hill home, attacking woman",
+      "has_text": true,
+      "url": "https://www.yahoo.com/news/articles/pa-man-charged-breaking-cherry-174551219.html",
+      "source": "Yahoo! News",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "PA man charged after breaking into Cherry Hill home, attacking woman https://www.yahoo.com/news/articles/pa-man-charged-breaking-cherry-174551219.html",
+          "chars": 92
+        },
+        "bluesky": {
+          "text": "PA man charged after breaking into Cherry Hill home, attacking woman https://www.yahoo.com/news/articles/pa-man-charged-breaking-cherry-174551219.html",
+          "chars": 150
+        }
+      }
+    },
+    {
+      "id": 3131,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "namesake-noise-match-hopkins-sara-johnson",
+      "person": "Namesake/noise match: Hopkins, Sara Johnson",
+      "is_ces": false,
+      "title": "🎇 I’ve always preferred New Year’s Eve to Christmas. Philly makes it easy to see why. | Things to do",
+      "has_text": true,
+      "url": "https://www.inquirer.com/things-to-do/philadelphia-new-years-eve-fireworks-mummers-parade-things-to-do-2027-20261230.html",
+      "source": "The Philadelphia Inquirer",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "🎇 I’ve always preferred New Year’s Eve to Christmas. Philly makes it easy to see why. | Things to do https://www.inquirer.com/things-to-do/philadelphia-new-years-eve-fireworks-mummers-parade-things-to-do-2027-20261230.html",
+          "chars": 124
+        },
+        "bluesky": {
+          "text": "🎇 I’ve always preferred New Year’s Eve to Christmas. Philly makes it easy to see why. | Things to do https://www.inquirer.com/things-to-do/philadelphia-new-years-eve-fireworks-mummers-parade-things-to-do-2027-20261230.html",
+          "chars": 222
+        }
+      }
+    },
+    {
+      "id": 3130,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "namesake-noise-match-johns-hopkins-agora",
+      "person": "Namesake/noise match: Johns Hopkins, agora",
+      "is_ces": false,
+      "title": "Gastos com I.A. devem chegar a US$ 4 trilhões",
+      "has_text": true,
+      "url": "https://grandesnomesdapropaganda.com.br/mercado/gastos-com-i-a-devem-chegar-a-us-4-trilhoes/",
+      "source": "Grandes Nomes da Propaganda",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Gastos com I.A. devem chegar a US$ 4 trilhões https://grandesnomesdapropaganda.com.br/mercado/gastos-com-i-a-devem-chegar-a-us-4-trilhoes/",
+          "chars": 69
+        },
+        "bluesky": {
+          "text": "Gastos com I.A. devem chegar a US$ 4 trilhões https://grandesnomesdapropaganda.com.br/mercado/gastos-com-i-a-devem-chegar-a-us-4-trilhoes/",
+          "chars": 138
+        }
+      }
+    },
+    {
+      "id": 3129,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "namesake-noise-match-higher-education-johns-hopkins",
+      "person": "Namesake/noise match: higher education, Johns Hopkins",
+      "is_ces": false,
+      "title": "WSU School of Medicine Graduate Named Associate Dean of New Delaware Medical College",
+      "has_text": true,
+      "url": "https://www.archyde.com/wsu-school-medicine-graduate-named-associate-dean-delaware-medical/",
+      "source": "ARCHYDE",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "WSU School of Medicine Graduate Named Associate Dean of New Delaware Medical College https://www.archyde.com/wsu-school-medicine-graduate-named-associate-dean-delaware-medical/",
+          "chars": 108
+        },
+        "bluesky": {
+          "text": "WSU School of Medicine Graduate Named Associate Dean of New Delaware Medical College https://www.archyde.com/wsu-school-medicine-graduate-named-associate-dean-delaware-medical/",
+          "chars": 176
+        }
+      }
+    },
+    {
+      "id": 3128,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "namesake-noise-match-agora-johns-hopkins",
+      "person": "Namesake/noise match: Agora, Johns Hopkins",
+      "is_ces": false,
+      "title": "Como ficou o asteroide que a NASA atingiu de propósito?",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=TUEh_0u1X1Q",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Como ficou o asteroide que a NASA atingiu de propósito? https://www.youtube.com/watch?v=TUEh_0u1X1Q",
+          "chars": 79
+        },
+        "bluesky": {
+          "text": "Como ficou o asteroide que a NASA atingiu de propósito? https://www.youtube.com/watch?v=TUEh_0u1X1Q",
+          "chars": 99
+        }
+      }
+    },
+    {
+      "id": 3127,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3126,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3125,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3124,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3123,
+      "date": "2026-12-30",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
     },
     {
       "id": 3091,

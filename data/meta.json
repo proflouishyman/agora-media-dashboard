@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T07:05:59-05:00",
-  "generated_date": "2026-12-30",
+  "generated_at": "2026-12-31T07:05:45-05:00",
+  "generated_date": "2026-12-31",
   "pipeline_live_since": "2026-07-31",
   "db_snapshot": {
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-30",
+    "last_mention_date": "2026-12-31",
     "observed_dates": [
       "2026-07-02",
       "2026-07-03",
@@ -186,10 +186,11 @@
       "2026-12-27",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ],
-    "total_mentions": 3107,
-    "total_raw_documents": 19650,
+    "total_mentions": 3127,
+    "total_raw_documents": 19675,
     "total_tracked_people": 100,
     "total_ces_people": 17
   },
@@ -197,19 +198,19 @@
     "all": {
       "label": "SNF Agora Institute",
       "people": 100,
-      "mentions": 3107
+      "mentions": 3127
     },
     "ces": {
       "label": "Center for Economy and Society",
       "people": 17,
-      "mentions": 224
+      "mentions": 225
     }
   },
   "data_quality": {
-    "mentions_missing_url": 515,
+    "mentions_missing_url": 521,
     "mentions_no_text_captured": 90,
-    "mentions_sentiment_unknown": 2638,
-    "mentions_shareable": 2573,
+    "mentions_sentiment_unknown": 2657,
+    "mentions_shareable": 2587,
     "unmatched_persons": [
       {
         "person": "Johns Hopkins",
@@ -221,7 +222,7 @@
       },
       {
         "person": "unknown",
-        "mentions": 264
+        "mentions": 270
       },
       {
         "person": "Namesake/noise match: Johns Hopkins, higher education",
@@ -233,11 +234,11 @@
       },
       {
         "person": "Namesake/noise match: higher education, Johns Hopkins",
-        "mentions": 61
+        "mentions": 62
       },
       {
         "person": "Namesake/noise match: Higher Education, Johns Hopkins",
-        "mentions": 39
+        "mentions": 40
       },
       {
         "person": "Namesake/noise match: Hopkins, agora",
@@ -245,7 +246,7 @@
       },
       {
         "person": "Namesake/noise match: Johns Hopkins, agora",
-        "mentions": 32
+        "mentions": 33
       },
       {
         "person": "None (keyword noise)",
@@ -269,7 +270,7 @@
       },
       {
         "person": "Namesake/noise match: agora, Johns Hopkins",
-        "mentions": 17
+        "mentions": 18
       },
       {
         "person": "Unattributed (institutional keyword only)",
@@ -281,7 +282,7 @@
       },
       {
         "person": "Namesake/noise match: Agora, Hopkins",
-        "mentions": 12
+        "mentions": 13
       },
       {
         "person": "Namesake/noise match: Johns Hopkins, NIH funding",
@@ -289,11 +290,15 @@
       },
       {
         "person": "Namesake/noise match: Johns Hopkins, University President",
-        "mentions": 11
+        "mentions": 12
       },
       {
         "person": "none (generic Hopkins/agora match)",
         "mentions": 11
+      },
+      {
+        "person": "Namesake/noise match: Agora, Johns Hopkins",
+        "mentions": 10
       },
       {
         "person": "Namesake/noise match: Hopkins, Agora",
@@ -306,10 +311,6 @@
       {
         "person": "(false positive)",
         "mentions": 8
-      },
-      {
-        "person": "Namesake/noise match: Agora, Johns Hopkins",
-        "mentions": 7
       },
       {
         "person": "Namesake/noise match: Johns Hopkins, federal research funding",
@@ -693,6 +694,10 @@
       },
       {
         "person": "Namesake/noise match: Hopkins, Johns Hopkins, Stavros Niarchos Foundation Agora Institute",
+        "mentions": 1
+      },
+      {
+        "person": "Namesake/noise match: Hopkins, Sara Johnson",
         "mentions": 1
       },
       {
