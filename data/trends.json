@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-31T07:05:45-05:00",
+  "generated_at": "2027-01-01T07:05:06-05:00",
   "window": {
     "start": "2026-07-02",
-    "end": "2026-12-31"
+    "end": "2027-01-01"
   },
   "scopes": {
     "all": {
       "totals": {
-        "mentions": 3127,
-        "in_digest": 607,
-        "reach_proxy": 15843,
+        "mentions": 3153,
+        "in_digest": 609,
+        "reach_proxy": 15880,
         "people_covered": 242,
         "people_tracked": 100,
-        "sources": 1139,
+        "sources": 1143,
         "negative": 18
       },
       "deltas": {
@@ -1314,8 +1314,15 @@
         },
         {
           "date": "2026-12-31",
-          "count": 2,
-          "reach": 3,
+          "count": 19,
+          "reach": 26,
+          "in_digest": 2,
+          "observed": true
+        },
+        {
+          "date": "2027-01-01",
+          "count": 9,
+          "reach": 14,
           "in_digest": 1,
           "observed": true
         }
@@ -1661,23 +1668,23 @@
         },
         {
           "week_start": "2026-12-28",
-          "count": 87,
-          "reach": 103,
-          "in_digest": 7,
+          "count": 113,
+          "reach": 140,
+          "in_digest": 9,
           "people": 19,
           "sentiment": {
             "positive": 1,
-            "neutral": 2,
+            "neutral": 4,
             "negative": 0,
-            "unknown": 84
+            "unknown": 108
           }
         }
       ],
       "sentiment": {
         "positive": 170,
-        "neutral": 282,
+        "neutral": 284,
         "negative": 18,
-        "unknown": 2657
+        "unknown": 2681
       },
       "top_people": [
         {
@@ -1697,8 +1704,8 @@
         {
           "person_id": "unknown",
           "name": "unknown",
-          "count": 270,
-          "reach": 308,
+          "count": 292,
+          "reach": 338,
           "is_ces": false
         },
         {
@@ -1711,8 +1718,8 @@
         {
           "person_id": "snf-agora-institute",
           "name": "SNF Agora Institute",
-          "count": 150,
-          "reach": 1356,
+          "count": 152,
+          "reach": 1358,
           "is_ces": false
         },
         {
@@ -1754,20 +1761,20 @@
       "top_sources": [
         {
           "source": "Twitter",
-          "count": 521,
-          "reach": 6448,
+          "count": 534,
+          "reach": 6461,
           "is_other": false
         },
         {
           "source": "Youtube",
-          "count": 323,
-          "reach": 339,
+          "count": 327,
+          "reach": 343,
           "is_other": false
         },
         {
           "source": "LinkedIn",
-          "count": 91,
-          "reach": 98,
+          "count": 92,
+          "reach": 99,
           "is_other": false
         },
         {
@@ -1802,27 +1809,27 @@
         },
         {
           "source": "Other",
-          "count": 1899,
-          "reach": 8610,
+          "count": 1907,
+          "reach": 8629,
           "is_other": true
         }
       ],
       "source_types": [
         {
           "source_type": "online news",
-          "count": 1783
+          "count": 1790
         },
         {
           "source_type": "social network",
-          "count": 578
+          "count": 583
         },
         {
           "source_type": "blog",
-          "count": 109
+          "count": 110
         },
         {
           "source_type": "unresolved",
-          "count": 657
+          "count": 670
         }
       ],
       "negative_stories": [
@@ -1873,8 +1880,8 @@
           "positive": 0,
           "neutral": 0,
           "negative": 0,
-          "unknown": 270,
-          "total": 270
+          "unknown": 292,
+          "total": 292
         },
         {
           "row_label": "Anne Applebaum",
@@ -1891,10 +1898,10 @@
           "person_id": "snf-agora-institute",
           "is_ces": false,
           "positive": 28,
-          "neutral": 42,
+          "neutral": 43,
           "negative": 3,
-          "unknown": 77,
-          "total": 150
+          "unknown": 78,
+          "total": 152
         },
         {
           "row_label": "Hahrie Han",
@@ -2061,10 +2068,10 @@
           "person_id": "eliot-cohen",
           "is_ces": false,
           "positive": 6,
-          "neutral": 9,
+          "neutral": 10,
           "negative": 0,
           "unknown": 14,
-          "total": 29
+          "total": 30
         },
         {
           "row_label": "Peter Pomerantsev",
@@ -2157,6 +2164,16 @@
           "total": 15
         },
         {
+          "row_label": "Dylan Selterman",
+          "person_id": "dylan-selterman",
+          "is_ces": false,
+          "positive": 1,
+          "neutral": 5,
+          "negative": 0,
+          "unknown": 9,
+          "total": 15
+        },
+        {
           "row_label": "Leah Wright",
           "person_id": "leah-wright",
           "is_ces": false,
@@ -2175,16 +2192,6 @@
           "negative": 0,
           "unknown": 5,
           "total": 15
-        },
-        {
-          "row_label": "Dylan Selterman",
-          "person_id": "dylan-selterman",
-          "is_ces": false,
-          "positive": 1,
-          "neutral": 5,
-          "negative": 0,
-          "unknown": 8,
-          "total": 14
         },
         {
           "row_label": "Emily White",
@@ -4271,34 +4278,34 @@
         {
           "row_label": "online news",
           "positive": 58,
-          "neutral": 171,
+          "neutral": 172,
           "negative": 6,
-          "unknown": 1548,
-          "total": 1783
+          "unknown": 1554,
+          "total": 1790
         },
         {
           "row_label": "social network",
           "positive": 76,
           "neutral": 88,
           "negative": 1,
-          "unknown": 413,
-          "total": 578
+          "unknown": 418,
+          "total": 583
         },
         {
           "row_label": "blog",
           "positive": 10,
-          "neutral": 11,
+          "neutral": 12,
           "negative": 1,
           "unknown": 87,
-          "total": 109
+          "total": 110
         },
         {
           "row_label": "unresolved",
           "positive": 26,
           "neutral": 12,
           "negative": 10,
-          "unknown": 609,
-          "total": 657
+          "unknown": 622,
+          "total": 670
         }
       ],
       "sentiment_examples": {
@@ -7585,6 +7592,13 @@
         },
         {
           "date": "2026-12-31",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": true
+        },
+        {
+          "date": "2027-01-01",
           "count": 0,
           "reach": 0,
           "in_digest": 0,

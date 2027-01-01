@@ -1,7 +1,230 @@
 {
-  "generated_at": "2026-12-31T07:05:45-05:00",
-  "count": 3127,
+  "generated_at": "2027-01-01T07:05:06-05:00",
+  "count": 3153,
   "stories": [
+    {
+      "id": 3142,
+      "date": "2027-01-01",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Como a América Latina volta a se dividir por causa dos EUA e de Cuba",
+      "has_text": true,
+      "url": "https://www.bbc.com/portuguese/articles/cr1eeg8p91xjo",
+      "source": "BBC News Brasil",
+      "source_type": "online news",
+      "similar_mention_count": 6,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Como a América Latina volta a se dividir por causa dos EUA e de Cuba https://www.bbc.com/portuguese/articles/cr1eeg8p91xjo",
+          "chars": 92
+        },
+        "bluesky": {
+          "text": "Como a América Latina volta a se dividir por causa dos EUA e de Cuba https://www.bbc.com/portuguese/articles/cr1eeg8p91xjo",
+          "chars": 122
+        }
+      }
+    },
+    {
+      "id": 3157,
+      "date": "2027-01-01",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3156,
+      "date": "2027-01-01",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3155,
+      "date": "2027-01-01",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3154,
+      "date": "2027-01-01",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3153,
+      "date": "2027-01-01",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3152,
+      "date": "2027-01-01",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3151,
+      "date": "2027-01-01",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3138,
+      "date": "2027-01-01",
+      "week_start": "2026-12-28",
+      "person_id": "snf-agora-institute",
+      "person": "SNF Agora Institute",
+      "is_ces": false,
+      "title": "Young voters rejected Trump and MAGA, and now it is time to deliver",
+      "has_text": true,
+      "url": "https://lasvegassun.com/news/2027/jan/01/young-voters-rejected-trump-and-maga-and-now-it-is/",
+      "source": "Las Vegas Sun",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "neutral",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Young voters rejected Trump and MAGA, and now it is time to deliver https://lasvegassun.com/news/2027/jan/01/young-voters-rejected-trump-and-maga-and-now-it-is/",
+          "chars": 91
+        },
+        "bluesky": {
+          "text": "Young voters rejected Trump and MAGA, and now it is time to deliver https://lasvegassun.com/news/2027/jan/01/young-voters-rejected-trump-and-maga-and-now-it-is/",
+          "chars": 160
+        }
+      }
+    },
+    {
+      "id": 3143,
+      "date": "2026-12-31",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Anthony Hopkins celebra 51 anos sem bebidas alcoólicas: ‘Um dia de cada vez’",
+      "has_text": true,
+      "url": "https://oglobo.globo.com/cultura/noticia/2026/12/31/anthony-hopkins-celebra-51-anos-sem-bebidas-alcoolicas-um-dia-de-cada-vez.ghtml",
+      "source": "O Globo",
+      "source_type": "online news",
+      "similar_mention_count": 4,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Anthony Hopkins celebra 51 anos sem bebidas alcoólicas: ‘Um dia de cada vez’ https://oglobo.globo.com/cultura/noticia/2026/12/31/anthony-hopkins-celebra-51-anos-sem-bebidas-alcoolicas-um-dia-de-cada-vez.ghtml",
+          "chars": 100
+        },
+        "bluesky": {
+          "text": "Anthony Hopkins celebra 51 anos sem bebidas alcoólicas: ‘Um dia de cada vez’ https://oglobo.globo.com/cultura/noticia/2026/12/31/anthony-hopkins-celebra-51-anos-sem-bebidas-alcoolicas-um-dia-de-cada-vez.ghtml",
+          "chars": 208
+        }
+      }
+    },
+    {
+      "id": 3140,
+      "date": "2026-12-31",
+      "week_start": "2026-12-28",
+      "person_id": "dylan-selterman",
+      "person": "Dylan Selterman",
+      "is_ces": false,
+      "title": "Dylan Selterman, psicólogo de la Universidad Johns Hopkins, sobre lo que ocurre mientras dormimos: \"Creo que la gente lo subestima\"",
+      "has_text": true,
+      "url": "https://mediavox.com.ar/articulo/2026/12/dylan-selterman-psicologo-de-la-universidad-johns-hopkins-sobre-lo-que-ocurre-mientras-dormimos-creo-que-la-gente-lo-subestima.php",
+      "source": "Radio VOX",
+      "source_type": "online news",
+      "similar_mention_count": 4,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Dylan Selterman, psicólogo de la Universidad Johns Hopkins, sobre lo que ocurre mientras dormimos: \"Creo que la gente lo subestima\" https://mediavox.com.ar/articulo/2026/12/dylan-selterman-psicologo-de-la-universidad-johns-hopkins-sobre-lo-que-ocurre-mientras-dormimos-creo-que-la-gente-lo-subestima.php",
+          "chars": 155
+        },
+        "bluesky": {
+          "text": "Dylan Selterman, psicólogo de la Universidad Johns Hopkins, sobre lo que ocurre mientras dormimos: \"Creo que la gente lo subes… https://mediavox.com.ar/articulo/2026/12/dylan-selterman-psicologo-de-la-universidad-johns-hopkins-sobre-lo-que-ocurre-mientras-dormimos-creo-que-la-gente-lo-subestima.php",
+          "chars": 299
+        }
+      }
+    },
     {
       "id": 3119,
       "date": "2026-12-31",
@@ -25,6 +248,342 @@
         "bluesky": {
           "text": "Dylan Selterman, psicólogo de la Universidad Johns Hopkins, sobre lo que ocurre mientras dormimos: “Creo que la gente lo https://www.clarin.com/estados-unidos/dylan-selterman-psicologo-universidad-johns-hopkins-ocurre-dormimos-creo-gente-subestima_0_KkqG2D0Qsz.html",
           "chars": 265
+        }
+      }
+    },
+    {
+      "id": 3163,
+      "date": "2026-12-31",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3162,
+      "date": "2026-12-31",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3161,
+      "date": "2026-12-31",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3160,
+      "date": "2026-12-31",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3159,
+      "date": "2026-12-31",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3158,
+      "date": "2026-12-31",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "(no text) Twitter post",
+      "has_text": true,
+      "url": null,
+      "source": "Twitter",
+      "source_type": null,
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": null
+    },
+    {
+      "id": 3150,
+      "date": "2026-12-31",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Embry‑Riddle Aeronautical University: SFL Spotlight",
+      "has_text": true,
+      "url": "https://www.sflorg.com/2026/12/sfls12312601.html",
+      "source": "Scientific Frontline",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Embry‑Riddle Aeronautical University: SFL Spotlight https://www.sflorg.com/2026/12/sfls12312601.html",
+          "chars": 75
+        },
+        "bluesky": {
+          "text": "Embry‑Riddle Aeronautical University: SFL Spotlight https://www.sflorg.com/2026/12/sfls12312601.html",
+          "chars": 100
+        }
+      }
+    },
+    {
+      "id": 3149,
+      "date": "2026-12-31",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Em 30 de dezembro, NIST deprecia P-256 e Ed25519 e antecipa fim em oito anos. De 2035 para 2027",
+      "has_text": true,
+      "url": "https://cryptoid.com.br/assinatura-eletronica-e-digital/p-256-ed25519-nist-depreciacao-2027/",
+      "source": "CryptoID",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Em 30 de dezembro, NIST deprecia P-256 e Ed25519 e antecipa fim em oito anos. De 2035 para 2027 https://cryptoid.com.br/assinatura-eletronica-e-digital/p-256-ed25519-nist-depreciacao-2027/",
+          "chars": 119
+        },
+        "bluesky": {
+          "text": "Em 30 de dezembro, NIST deprecia P-256 e Ed25519 e antecipa fim em oito anos. De 2035 para 2027 https://cryptoid.com.br/assinatura-eletronica-e-digital/p-256-ed25519-nist-depreciacao-2027/",
+          "chars": 188
+        }
+      }
+    },
+    {
+      "id": 3148,
+      "date": "2026-12-31",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Woodbury resident dead after being struck by car in West Deptford",
+      "has_text": true,
+      "url": "https://www.yahoo.com/news/articles/woodbury-resident-dead-being-struck-134856292.html",
+      "source": "Yahoo! News",
+      "source_type": "online news",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Woodbury resident dead after being struck by car in West Deptford https://www.yahoo.com/news/articles/woodbury-resident-dead-being-struck-134856292.html",
+          "chars": 89
+        },
+        "bluesky": {
+          "text": "Woodbury resident dead after being struck by car in West Deptford https://www.yahoo.com/news/articles/woodbury-resident-dead-being-struck-134856292.html",
+          "chars": 152
+        }
+      }
+    },
+    {
+      "id": 3147,
+      "date": "2026-12-31",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Universidades desligam detector de IA #shorts",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=pMa7RU4ZD_I",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Universidades desligam detector de IA #shorts https://www.youtube.com/watch?v=pMa7RU4ZD_I",
+          "chars": 69
+        },
+        "bluesky": {
+          "text": "Universidades desligam detector de IA #shorts https://www.youtube.com/watch?v=pMa7RU4ZD_I",
+          "chars": 89
+        }
+      }
+    },
+    {
+      "id": 3146,
+      "date": "2026-12-31",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "Will Dems impeach Trump over Cuba? | On Balance Full Show",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=EhGK15ncTSQ",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "Will Dems impeach Trump over Cuba? | On Balance Full Show https://www.youtube.com/watch?v=EhGK15ncTSQ",
+          "chars": 81
+        },
+        "bluesky": {
+          "text": "Will Dems impeach Trump over Cuba? | On Balance Full Show https://www.youtube.com/watch?v=EhGK15ncTSQ",
+          "chars": 101
+        }
+      }
+    },
+    {
+      "id": 3145,
+      "date": "2026-12-31",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "E Se Tirassem o Seu Fígado Agora? O Que Colocam no Lugar",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=DTb1Nu8x5ww",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "E Se Tirassem o Seu Fígado Agora? O Que Colocam no Lugar https://www.youtube.com/watch?v=DTb1Nu8x5ww",
+          "chars": 80
+        },
+        "bluesky": {
+          "text": "E Se Tirassem o Seu Fígado Agora? O Que Colocam no Lugar https://www.youtube.com/watch?v=DTb1Nu8x5ww",
+          "chars": 100
+        }
+      }
+    },
+    {
+      "id": 3144,
+      "date": "2026-12-31",
+      "week_start": "2026-12-28",
+      "person_id": "unknown",
+      "person": "unknown",
+      "is_ces": false,
+      "title": "The Citation Race: Total citations by university (2006-09 to 2021-24) | 8-Bit Bar Chart Race",
+      "has_text": true,
+      "url": "https://www.youtube.com/watch?v=GCOVX6Lc8hw",
+      "source": "Youtube",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "The Citation Race: Total citations by university (2006-09 to 2021-24) | 8-Bit Bar Chart Race https://www.youtube.com/watch?v=GCOVX6Lc8hw",
+          "chars": 116
+        },
+        "bluesky": {
+          "text": "The Citation Race: Total citations by university (2006-09 to 2021-24) | 8-Bit Bar Chart Race https://www.youtube.com/watch?v=GCOVX6Lc8hw",
+          "chars": 136
+        }
+      }
+    },
+    {
+      "id": 3141,
+      "date": "2026-12-31",
+      "week_start": "2026-12-28",
+      "person_id": "snf-agora-institute",
+      "person": "SNF Agora Institute",
+      "is_ces": false,
+      "title": "(LinkedIn) Thank-you post tagging SNF Agora Institute among many supporting orgs",
+      "has_text": true,
+      "url": "https://www.linkedin.com/feed/update/urn:li:share:7544412284324978688",
+      "source": "LinkedIn",
+      "source_type": "social network",
+      "similar_mention_count": 1,
+      "entity_sentiment": "unknown",
+      "in_digest": false,
+      "share": {
+        "x": {
+          "text": "(LinkedIn) Thank-you post tagging SNF Agora Institute among many supporting orgs https://www.linkedin.com/feed/update/urn:li:share:7544412284324978688",
+          "chars": 104
+        },
+        "bluesky": {
+          "text": "(LinkedIn) Thank-you post tagging SNF Agora Institute among many supporting orgs https://www.linkedin.com/feed/update/urn:li:share:7544412284324978688",
+          "chars": 150
+        }
+      }
+    },
+    {
+      "id": 3139,
+      "date": "2026-12-31",
+      "week_start": "2026-12-28",
+      "person_id": "eliot-cohen",
+      "person": "Eliot Cohen",
+      "is_ces": false,
+      "title": "Donald Trump has failed to create a \"President John Kennedy Moment\". His illegal attack on Cuba will not cause regime change. Impeach Trump NOW!",
+      "has_text": true,
+      "url": "https://oneturkeyrun.blogspot.com/2026/12/donald-trump-has-failed-to-create.html",
+      "source": "Maine Writer",
+      "source_type": "blog",
+      "similar_mention_count": 1,
+      "entity_sentiment": "neutral",
+      "in_digest": true,
+      "share": {
+        "x": {
+          "text": "Donald Trump has failed to create a \"President John Kennedy Moment\". His illegal attack on Cuba will not cause regime change. Impeach Trump NOW! https://oneturkeyrun.blogspot.com/2026/12/donald-trump-has-failed-to-create.html",
+          "chars": 168
+        },
+        "bluesky": {
+          "text": "Donald Trump has failed to create a \"President John Kennedy Moment\". His illegal attack on Cuba will not cause regime change. Impeach Trump NOW! https://oneturkeyrun.blogspot.com/2026/12/donald-trump-has-failed-to-create.html",
+          "chars": 225
         }
       }
     },
