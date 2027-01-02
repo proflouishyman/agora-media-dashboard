@@ -221,29 +221,29 @@
     "photo_url": null,
     "categories": [],
     "is_ces": false,
-    "mentions_total": 292,
+    "mentions_total": 337,
     "mentions_in_digest": 0,
-    "reach_proxy": 338,
+    "reach_proxy": 383,
     "first_mention_date": "2026-09-14",
-    "last_mention_date": "2027-01-01",
+    "last_mention_date": "2027-01-02",
     "sentiment": {
       "positive": 0,
       "neutral": 0,
       "negative": 0,
-      "unknown": 292
+      "unknown": 337
     },
     "top_sources": [
       {
         "source": "Twitter",
-        "count": 86
+        "count": 121
       },
       {
         "source": "Youtube",
-        "count": 23
+        "count": 25
       },
       {
         "source": "Yahoo! News",
-        "count": 18
+        "count": 19
       },
       {
         "source": "Substack",
@@ -312,8 +312,8 @@
       },
       {
         "week_start": "2026-12-28",
-        "count": 82,
-        "reach": 94
+        "count": 127,
+        "reach": 139
       }
     ]
   },
@@ -329,16 +329,16 @@
       "Continuing Faculty + Fellows"
     ],
     "is_ces": false,
-    "mentions_total": 198,
+    "mentions_total": 199,
     "mentions_in_digest": 70,
-    "reach_proxy": 2055,
+    "reach_proxy": 2056,
     "first_mention_date": "2026-07-02",
-    "last_mention_date": "2026-12-30",
+    "last_mention_date": "2027-01-01",
     "sentiment": {
       "positive": 18,
       "neutral": 21,
       "negative": 9,
-      "unknown": 150
+      "unknown": 151
     },
     "top_sources": [
       {
@@ -420,8 +420,8 @@
       },
       {
         "week_start": "2026-12-28",
-        "count": 4,
-        "reach": 5
+        "count": 5,
+        "reach": 6
       }
     ]
   },
@@ -3424,6 +3424,114 @@
     ]
   },
   {
+    "id": "emily-white",
+    "name": "Emily White",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "SNF Agora Fellow, Impact Concerts & Data",
+    "profile_url": "https://snfagora.jhu.edu/directory/emily-white/",
+    "photo_url": "images/people/emily-white.jpeg",
+    "categories": [
+      "Continuing Faculty + Fellows"
+    ],
+    "is_ces": false,
+    "mentions_total": 15,
+    "mentions_in_digest": 3,
+    "reach_proxy": 15,
+    "first_mention_date": "2026-07-17",
+    "last_mention_date": "2027-01-02",
+    "sentiment": {
+      "positive": 2,
+      "neutral": 0,
+      "negative": 0,
+      "unknown": 13
+    },
+    "top_sources": [
+      {
+        "source": "WAND-TV",
+        "count": 9
+      },
+      {
+        "source": "The Berkshire Edge",
+        "count": 2
+      },
+      {
+        "source": "LinkedIn",
+        "count": 1
+      },
+      {
+        "source": "Substack (Friday Power Lunch)",
+        "count": 1
+      },
+      {
+        "source": "Youtube",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 2,
+        "reach": 2
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-28",
+        "count": 1,
+        "reach": 1
+      }
+    ]
+  },
+  {
     "id": "leah-wright",
     "name": "Leah Wright",
     "kind": "faculty",
@@ -3621,114 +3729,6 @@
         "week_start": "2026-12-07",
         "count": 0,
         "reach": 0
-      },
-      {
-        "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-28",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "emily-white",
-    "name": "Emily White",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "SNF Agora Fellow, Impact Concerts & Data",
-    "profile_url": "https://snfagora.jhu.edu/directory/emily-white/",
-    "photo_url": "images/people/emily-white.jpeg",
-    "categories": [
-      "Continuing Faculty + Fellows"
-    ],
-    "is_ces": false,
-    "mentions_total": 14,
-    "mentions_in_digest": 3,
-    "reach_proxy": 14,
-    "first_mention_date": "2026-07-17",
-    "last_mention_date": "2026-12-11",
-    "sentiment": {
-      "positive": 2,
-      "neutral": 0,
-      "negative": 0,
-      "unknown": 12
-    },
-    "top_sources": [
-      {
-        "source": "WAND-TV",
-        "count": 8
-      },
-      {
-        "source": "The Berkshire Edge",
-        "count": 2
-      },
-      {
-        "source": "LinkedIn",
-        "count": 1
-      },
-      {
-        "source": "Substack (Friday Power Lunch)",
-        "count": 1
-      },
-      {
-        "source": "Youtube",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 2,
-        "reach": 2
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 1,
-        "reach": 1
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 1,
-        "reach": 1
       },
       {
         "week_start": "2026-12-14",
@@ -5988,6 +5988,106 @@
     ]
   },
   {
+    "id": "max-cohen",
+    "name": "Max Cohen",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Visiting Graduate Scholar",
+    "profile_url": "https://snfagora.jhu.edu/directory/max-cohen/",
+    "photo_url": null,
+    "categories": [
+      "Postdoctoral + Student Fellows"
+    ],
+    "is_ces": false,
+    "mentions_total": 7,
+    "mentions_in_digest": 0,
+    "reach_proxy": 11,
+    "first_mention_date": "2026-07-07",
+    "last_mention_date": "2027-01-01",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 5,
+      "negative": 0,
+      "unknown": 2
+    },
+    "top_sources": [
+      {
+        "source": "Blog (Indie Cinema)",
+        "count": 3
+      },
+      {
+        "source": "Indiecinema",
+        "count": 3
+      },
+      {
+        "source": "Twitter",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-28",
+        "count": 1,
+        "reach": 1
+      }
+    ]
+  },
+  {
     "id": "namesake-noise-match-johns-hopkins-federal-research-funding",
     "name": "Namesake/noise match: Johns Hopkins, federal research funding",
     "kind": "unmatched",
@@ -6241,106 +6341,6 @@
       },
       {
         "source": "TugaTech",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-28",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "max-cohen",
-    "name": "Max Cohen",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Visiting Graduate Scholar",
-    "profile_url": "https://snfagora.jhu.edu/directory/max-cohen/",
-    "photo_url": null,
-    "categories": [
-      "Postdoctoral + Student Fellows"
-    ],
-    "is_ces": false,
-    "mentions_total": 6,
-    "mentions_in_digest": 0,
-    "reach_proxy": 10,
-    "first_mention_date": "2026-07-07",
-    "last_mention_date": "2026-07-18",
-    "sentiment": {
-      "positive": 0,
-      "neutral": 5,
-      "negative": 0,
-      "unknown": 1
-    },
-    "top_sources": [
-      {
-        "source": "Blog (Indie Cinema)",
-        "count": 3
-      },
-      {
-        "source": "Indiecinema",
-        "count": 2
-      },
-      {
-        "source": "Twitter",
         "count": 1
       }
     ],
@@ -9788,6 +9788,102 @@
         "week_start": "2026-12-28",
         "count": 0,
         "reach": 0
+      }
+    ]
+  },
+  {
+    "id": "nadia-brown",
+    "name": "Nadia Brown",
+    "kind": "faculty",
+    "tracked": true,
+    "title": "Professor of Government, chair of the Women’s and Gender Studies Program at Georgetown University",
+    "profile_url": "https://snfagora.jhu.edu/directory/nadia-brown/",
+    "photo_url": "images/people/nadia-brown.jpg",
+    "categories": [
+      "Affiliated Faculty"
+    ],
+    "is_ces": false,
+    "mentions_total": 2,
+    "mentions_in_digest": 2,
+    "reach_proxy": 2,
+    "first_mention_date": "2026-11-06",
+    "last_mention_date": "2027-01-01",
+    "sentiment": {
+      "positive": 0,
+      "neutral": 0,
+      "negative": 1,
+      "unknown": 1
+    },
+    "top_sources": [
+      {
+        "source": "Abril.com",
+        "count": 1
+      },
+      {
+        "source": "Terra",
+        "count": 1
+      }
+    ],
+    "weekly": [
+      {
+        "week_start": "2026-10-12",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-19",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-10-26",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-02",
+        "count": 1,
+        "reach": 1
+      },
+      {
+        "week_start": "2026-11-09",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-16",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-23",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-11-30",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-07",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-14",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-21",
+        "count": 0,
+        "reach": 0
+      },
+      {
+        "week_start": "2026-12-28",
+        "count": 1,
+        "reach": 1
       }
     ]
   },
@@ -15068,98 +15164,6 @@
         "week_start": "2026-11-02",
         "count": 0,
         "reach": 0
-      },
-      {
-        "week_start": "2026-11-09",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-16",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-23",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-30",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-07",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-14",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-21",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-12-28",
-        "count": 0,
-        "reach": 0
-      }
-    ]
-  },
-  {
-    "id": "nadia-brown",
-    "name": "Nadia Brown",
-    "kind": "faculty",
-    "tracked": true,
-    "title": "Professor of Government, chair of the Women’s and Gender Studies Program at Georgetown University",
-    "profile_url": "https://snfagora.jhu.edu/directory/nadia-brown/",
-    "photo_url": "images/people/nadia-brown.jpg",
-    "categories": [
-      "Affiliated Faculty"
-    ],
-    "is_ces": false,
-    "mentions_total": 1,
-    "mentions_in_digest": 1,
-    "reach_proxy": 1,
-    "first_mention_date": "2026-11-06",
-    "last_mention_date": "2026-11-06",
-    "sentiment": {
-      "positive": 0,
-      "neutral": 0,
-      "negative": 0,
-      "unknown": 1
-    },
-    "top_sources": [
-      {
-        "source": "Abril.com",
-        "count": 1
-      }
-    ],
-    "weekly": [
-      {
-        "week_start": "2026-10-12",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-19",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-10-26",
-        "count": 0,
-        "reach": 0
-      },
-      {
-        "week_start": "2026-11-02",
-        "count": 1,
-        "reach": 1
       },
       {
         "week_start": "2026-11-09",

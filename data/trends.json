@@ -1,19 +1,19 @@
 {
-  "generated_at": "2027-01-01T07:05:06-05:00",
+  "generated_at": "2027-01-02T07:05:16-05:00",
   "window": {
     "start": "2026-07-02",
-    "end": "2027-01-01"
+    "end": "2027-01-02"
   },
   "scopes": {
     "all": {
       "totals": {
-        "mentions": 3153,
-        "in_digest": 609,
-        "reach_proxy": 15880,
+        "mentions": 3202,
+        "in_digest": 610,
+        "reach_proxy": 15929,
         "people_covered": 242,
         "people_tracked": 100,
-        "sources": 1143,
-        "negative": 18
+        "sources": 1149,
+        "negative": 19
       },
       "deltas": {
         "week_start": "2026-12-21",
@@ -1321,9 +1321,16 @@
         },
         {
           "date": "2027-01-01",
-          "count": 9,
-          "reach": 14,
-          "in_digest": 1,
+          "count": 41,
+          "reach": 46,
+          "in_digest": 2,
+          "observed": true
+        },
+        {
+          "date": "2027-01-02",
+          "count": 17,
+          "reach": 17,
+          "in_digest": 0,
           "observed": true
         }
       ],
@@ -1668,23 +1675,23 @@
         },
         {
           "week_start": "2026-12-28",
-          "count": 113,
-          "reach": 140,
-          "in_digest": 9,
-          "people": 19,
+          "count": 162,
+          "reach": 189,
+          "in_digest": 10,
+          "people": 22,
           "sentiment": {
             "positive": 1,
             "neutral": 4,
-            "negative": 0,
-            "unknown": 108
+            "negative": 1,
+            "unknown": 156
           }
         }
       ],
       "sentiment": {
         "positive": 170,
         "neutral": 284,
-        "negative": 18,
-        "unknown": 2681
+        "negative": 19,
+        "unknown": 2729
       },
       "top_people": [
         {
@@ -1704,15 +1711,15 @@
         {
           "person_id": "unknown",
           "name": "unknown",
-          "count": 292,
-          "reach": 338,
+          "count": 337,
+          "reach": 383,
           "is_ces": false
         },
         {
           "person_id": "anne-applebaum",
           "name": "Anne Applebaum",
-          "count": 198,
-          "reach": 2055,
+          "count": 199,
+          "reach": 2056,
           "is_ces": false
         },
         {
@@ -1761,14 +1768,14 @@
       "top_sources": [
         {
           "source": "Twitter",
-          "count": 534,
-          "reach": 6461,
+          "count": 569,
+          "reach": 6496,
           "is_other": false
         },
         {
           "source": "Youtube",
-          "count": 327,
-          "reach": 343,
+          "count": 329,
+          "reach": 345,
           "is_other": false
         },
         {
@@ -1809,19 +1816,19 @@
         },
         {
           "source": "Other",
-          "count": 1907,
-          "reach": 8629,
+          "count": 1919,
+          "reach": 8641,
           "is_other": true
         }
       ],
       "source_types": [
         {
           "source_type": "online news",
-          "count": 1790
+          "count": 1801
         },
         {
           "source_type": "social network",
-          "count": 583
+          "count": 586
         },
         {
           "source_type": "blog",
@@ -1829,10 +1836,11 @@
         },
         {
           "source_type": "unresolved",
-          "count": 670
+          "count": 705
         }
       ],
       "negative_stories": [
+        3188,
         2272,
         1987,
         1937,
@@ -1880,8 +1888,8 @@
           "positive": 0,
           "neutral": 0,
           "negative": 0,
-          "unknown": 292,
-          "total": 292
+          "unknown": 337,
+          "total": 337
         },
         {
           "row_label": "Anne Applebaum",
@@ -1890,8 +1898,8 @@
           "positive": 18,
           "neutral": 21,
           "negative": 9,
-          "unknown": 150,
-          "total": 198
+          "unknown": 151,
+          "total": 199
         },
         {
           "row_label": "SNF Agora Institute",
@@ -2174,6 +2182,16 @@
           "total": 15
         },
         {
+          "row_label": "Emily White",
+          "person_id": "emily-white",
+          "is_ces": false,
+          "positive": 2,
+          "neutral": 0,
+          "negative": 0,
+          "unknown": 13,
+          "total": 15
+        },
+        {
           "row_label": "Leah Wright",
           "person_id": "leah-wright",
           "is_ces": false,
@@ -2192,16 +2210,6 @@
           "negative": 0,
           "unknown": 5,
           "total": 15
-        },
-        {
-          "row_label": "Emily White",
-          "person_id": "emily-white",
-          "is_ces": false,
-          "positive": 2,
-          "neutral": 0,
-          "negative": 0,
-          "unknown": 12,
-          "total": 14
         },
         {
           "row_label": "Unattributed (institutional keyword only)",
@@ -2414,6 +2422,16 @@
           "total": 7
         },
         {
+          "row_label": "Max Cohen",
+          "person_id": "max-cohen",
+          "is_ces": false,
+          "positive": 0,
+          "neutral": 5,
+          "negative": 0,
+          "unknown": 2,
+          "total": 7
+        },
+        {
           "row_label": "Namesake/noise match: Johns Hopkins, federal research funding",
           "person_id": "namesake-noise-match-johns-hopkins-federal-research-funding",
           "is_ces": false,
@@ -2441,16 +2459,6 @@
           "neutral": 0,
           "negative": 0,
           "unknown": 6,
-          "total": 6
-        },
-        {
-          "row_label": "Max Cohen",
-          "person_id": "max-cohen",
-          "is_ces": false,
-          "positive": 0,
-          "neutral": 5,
-          "negative": 0,
-          "unknown": 1,
           "total": 6
         },
         {
@@ -2790,6 +2798,16 @@
           "positive": 0,
           "neutral": 1,
           "negative": 0,
+          "unknown": 1,
+          "total": 2
+        },
+        {
+          "row_label": "Nadia Brown",
+          "person_id": "nadia-brown",
+          "is_ces": false,
+          "positive": 0,
+          "neutral": 0,
+          "negative": 1,
           "unknown": 1,
           "total": 2
         },
@@ -3366,16 +3384,6 @@
         {
           "row_label": "Max Cohen (namesake: character in Aronofsky film Pi)",
           "person_id": "max-cohen-namesake-character-in-aronofsky-film-pi",
-          "is_ces": false,
-          "positive": 0,
-          "neutral": 0,
-          "negative": 0,
-          "unknown": 1,
-          "total": 1
-        },
-        {
-          "row_label": "Nadia Brown",
-          "person_id": "nadia-brown",
           "is_ces": false,
           "positive": 0,
           "neutral": 0,
@@ -4279,17 +4287,17 @@
           "row_label": "online news",
           "positive": 58,
           "neutral": 172,
-          "negative": 6,
-          "unknown": 1554,
-          "total": 1790
+          "negative": 7,
+          "unknown": 1564,
+          "total": 1801
         },
         {
           "row_label": "social network",
           "positive": 76,
           "neutral": 88,
           "negative": 1,
-          "unknown": 418,
-          "total": 583
+          "unknown": 421,
+          "total": 586
         },
         {
           "row_label": "blog",
@@ -4304,13 +4312,23 @@
           "positive": 26,
           "neutral": 12,
           "negative": 10,
-          "unknown": 622,
-          "total": 670
+          "unknown": 657,
+          "total": 705
         }
       ],
       "sentiment_examples": {
         "negative": {
           "stories": [
+            {
+              "id": 3188,
+              "person": "Nadia Brown",
+              "person_id": "nadia-brown",
+              "is_ces": false,
+              "title": "Vitórias eleitorais históricas levam novos rostos ao poder com início dos trabalhos do Congresso dos EUA",
+              "url": "https://www.terra.com.br/noticias/mundo/vitorias-eleitorais-historicas-levam-novos-rostos-ao-poder-com-inicio-dos-trabalhos-do-congresso-dos-eua,bb02404601c7ca2c5b4e273433358af926cf840o.html",
+              "source": "Terra",
+              "date": "2027-01-01"
+            },
             {
               "id": 2272,
               "person": "Anne Applebaum",
@@ -4494,43 +4512,43 @@
           ],
           "top_keyphrases": [
             {
-              "keyphrase": "american journalist glenn greenwald",
+              "keyphrase": "cargo na segunda",
               "count": 1
             },
             {
-              "keyphrase": "anne applebaum nista v sorodu",
+              "keyphrase": "eleitores negros neste",
               "count": 1
             },
             {
-              "keyphrase": "applebaum dejansko povedala",
+              "keyphrase": "eleições pioneiras",
               "count": 1
             },
             {
-              "keyphrase": "applebaum govori",
+              "keyphrase": "estrategista democrata",
               "count": 1
             },
             {
-              "keyphrase": "applebaum ni",
+              "keyphrase": "estrategista político",
               "count": 1
             },
             {
-              "keyphrase": "applebaum vprašal",
+              "keyphrase": "estrategista republicano",
               "count": 1
             },
             {
-              "keyphrase": "bi bil potreben dogodek",
+              "keyphrase": "liderança diferente",
               "count": 1
             },
             {
-              "keyphrase": "bi prav",
+              "keyphrase": "liderança política norte",
               "count": 1
             },
             {
-              "keyphrase": "bi raketni napad spremljal vdor",
+              "keyphrase": "maior influência política",
               "count": 1
             },
             {
-              "keyphrase": "bi sploh prebudili javnost",
+              "keyphrase": "mulheres negras",
               "count": 1
             }
           ]
@@ -7599,6 +7617,13 @@
         },
         {
           "date": "2027-01-01",
+          "count": 0,
+          "reach": 0,
+          "in_digest": 0,
+          "observed": true
+        },
+        {
+          "date": "2027-01-02",
           "count": 0,
           "reach": 0,
           "in_digest": 0,
